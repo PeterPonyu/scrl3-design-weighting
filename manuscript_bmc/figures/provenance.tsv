@@ -1,0 +1,847 @@
+figure	panel	label	value	file	json_path
+Fig1	c	in vivo, GA, fate B: TV of one draw (dot)	0.07950143495784757	results/protocol/confirmation/analysis.json	datasets.invivo.A.groups.B.GA.tv_one_draw
+Fig1	c	in vivo, GA, fate Baso: TV of one draw (dot)	0.03704818386333583	results/protocol/confirmation/analysis.json	datasets.invivo.A.groups.Baso.GA.tv_one_draw
+Fig1	c	in vivo, GA, fate DC: TV of one draw (dot)	0.05650815022272263	results/protocol/confirmation/analysis.json	datasets.invivo.A.groups.DC.GA.tv_one_draw
+Fig1	c	in vivo, GA, fate Ery: TV of one draw (dot)	0.19067719589676393	results/protocol/confirmation/analysis.json	datasets.invivo.A.groups.Ery.GA.tv_one_draw
+Fig1	c	in vivo, GA, fate Mono: TV of one draw (dot)	0.03502350256403306	results/protocol/confirmation/analysis.json	datasets.invivo.A.groups.Mono.GA.tv_one_draw
+Fig1	c	in vivo, GA, fate NK: TV of one draw (dot)	0.031319009202065914	results/protocol/confirmation/analysis.json	datasets.invivo.A.groups.NK.GA.tv_one_draw
+Fig1	c	in vivo, GA, fate Neu: TV of one draw (dot)	0.03283661525562449	results/protocol/confirmation/analysis.json	datasets.invivo.A.groups.Neu.GA.tv_one_draw
+Fig1	c	in vivo, GA, fate T: TV of one draw (dot)	0.07030575482379331	results/protocol/confirmation/analysis.json	datasets.invivo.A.groups.T.GA.tv_one_draw
+Fig1	c	in vivo, GA: mean over 8 fates (bar)	0.06665248084827335	results/protocol/confirmation/analysis.json	mean over fates of datasets.invivo.A.groups.*.GA.tv_one_draw
+Fig1	c	in vivo, GA-w, fate B: TV of one draw (dot)	0.040579403229305075	results/protocol/confirmation/analysis.json	datasets.invivo.A.groups.B.GA-w.tv_one_draw
+Fig1	c	in vivo, GA-w, fate Baso: TV of one draw (dot)	0.04073851082944563	results/protocol/confirmation/analysis.json	datasets.invivo.A.groups.Baso.GA-w.tv_one_draw
+Fig1	c	in vivo, GA-w, fate DC: TV of one draw (dot)	0.02981529687502796	results/protocol/confirmation/analysis.json	datasets.invivo.A.groups.DC.GA-w.tv_one_draw
+Fig1	c	in vivo, GA-w, fate Ery: TV of one draw (dot)	0.05212004057979105	results/protocol/confirmation/analysis.json	datasets.invivo.A.groups.Ery.GA-w.tv_one_draw
+Fig1	c	in vivo, GA-w, fate Mono: TV of one draw (dot)	0.022352092274988036	results/protocol/confirmation/analysis.json	datasets.invivo.A.groups.Mono.GA-w.tv_one_draw
+Fig1	c	in vivo, GA-w, fate NK: TV of one draw (dot)	0.026920220049879883	results/protocol/confirmation/analysis.json	datasets.invivo.A.groups.NK.GA-w.tv_one_draw
+Fig1	c	in vivo, GA-w, fate Neu: TV of one draw (dot)	0.02362118260190536	results/protocol/confirmation/analysis.json	datasets.invivo.A.groups.Neu.GA-w.tv_one_draw
+Fig1	c	in vivo, GA-w, fate T: TV of one draw (dot)	0.03747018145946623	results/protocol/confirmation/analysis.json	datasets.invivo.A.groups.T.GA-w.tv_one_draw
+Fig1	c	in vivo, GA-w: mean over 8 fates (bar)	0.034202115987476155	results/protocol/confirmation/analysis.json	mean over fates of datasets.invivo.A.groups.*.GA-w.tv_one_draw
+Fig1	c	in vivo, twin, fate B: TV of one draw (dot)	0.02386889528614702	results/protocol/confirmation/analysis.json	datasets.invivo.A.groups.B.twin.tv_one_draw
+Fig1	c	in vivo, twin, fate Baso: TV of one draw (dot)	0.014951297979927865	results/protocol/confirmation/analysis.json	datasets.invivo.A.groups.Baso.twin.tv_one_draw
+Fig1	c	in vivo, twin, fate DC: TV of one draw (dot)	0.021972362130747464	results/protocol/confirmation/analysis.json	datasets.invivo.A.groups.DC.twin.tv_one_draw
+Fig1	c	in vivo, twin, fate Ery: TV of one draw (dot)	0.03925003714018254	results/protocol/confirmation/analysis.json	datasets.invivo.A.groups.Ery.twin.tv_one_draw
+Fig1	c	in vivo, twin, fate Mono: TV of one draw (dot)	0.020150651016591727	results/protocol/confirmation/analysis.json	datasets.invivo.A.groups.Mono.twin.tv_one_draw
+Fig1	c	in vivo, twin, fate NK: TV of one draw (dot)	0.01606825986710013	results/protocol/confirmation/analysis.json	datasets.invivo.A.groups.NK.twin.tv_one_draw
+Fig1	c	in vivo, twin, fate Neu: TV of one draw (dot)	0.026170567852233744	results/protocol/confirmation/analysis.json	datasets.invivo.A.groups.Neu.twin.tv_one_draw
+Fig1	c	in vivo, twin, fate T: TV of one draw (dot)	0.015010505328608134	results/protocol/confirmation/analysis.json	datasets.invivo.A.groups.T.twin.tv_one_draw
+Fig1	c	in vivo, twin: mean over 8 fates (bar)	0.02218032207519233	results/protocol/confirmation/analysis.json	mean over fates of datasets.invivo.A.groups.*.twin.tv_one_draw
+Fig1	c	cytokine, GA, fate Ba: TV of one draw (dot)	0.03617194427564096	results/protocol/confirmation/analysis.json	datasets.cytokine.A.groups.Ba.GA.tv_one_draw
+Fig1	c	cytokine, GA, fate Er: TV of one draw (dot)	0.04420826235243532	results/protocol/confirmation/analysis.json	datasets.cytokine.A.groups.Er.GA.tv_one_draw
+Fig1	c	cytokine, GA, fate Ma: TV of one draw (dot)	0.014675983013234193	results/protocol/confirmation/analysis.json	datasets.cytokine.A.groups.Ma.GA.tv_one_draw
+Fig1	c	cytokine, GA, fate Mk: TV of one draw (dot)	0.041499487121066214	results/protocol/confirmation/analysis.json	datasets.cytokine.A.groups.Mk.GA.tv_one_draw
+Fig1	c	cytokine, GA, fate Mo: TV of one draw (dot)	0.11463405370302222	results/protocol/confirmation/analysis.json	datasets.cytokine.A.groups.Mo.GA.tv_one_draw
+Fig1	c	cytokine, GA, fate Neu: TV of one draw (dot)	0.07224046323940635	results/protocol/confirmation/analysis.json	datasets.cytokine.A.groups.Neu.GA.tv_one_draw
+Fig1	c	cytokine, GA, fate cDC: TV of one draw (dot)	0.012943896885419708	results/protocol/confirmation/analysis.json	datasets.cytokine.A.groups.cDC.GA.tv_one_draw
+Fig1	c	cytokine, GA, fate pDC1: TV of one draw (dot)	0.03126691401161339	results/protocol/confirmation/analysis.json	datasets.cytokine.A.groups.pDC1.GA.tv_one_draw
+Fig1	c	cytokine, GA: mean over 8 fates (bar)	0.045955125575229794	results/protocol/confirmation/analysis.json	mean over fates of datasets.cytokine.A.groups.*.GA.tv_one_draw
+Fig1	c	cytokine, GA-w, fate Ba: TV of one draw (dot)	0.025224550425134662	results/protocol/confirmation/analysis.json	datasets.cytokine.A.groups.Ba.GA-w.tv_one_draw
+Fig1	c	cytokine, GA-w, fate Er: TV of one draw (dot)	0.023425625840246416	results/protocol/confirmation/analysis.json	datasets.cytokine.A.groups.Er.GA-w.tv_one_draw
+Fig1	c	cytokine, GA-w, fate Ma: TV of one draw (dot)	0.01637098831774013	results/protocol/confirmation/analysis.json	datasets.cytokine.A.groups.Ma.GA-w.tv_one_draw
+Fig1	c	cytokine, GA-w, fate Mk: TV of one draw (dot)	0.023704137521060594	results/protocol/confirmation/analysis.json	datasets.cytokine.A.groups.Mk.GA-w.tv_one_draw
+Fig1	c	cytokine, GA-w, fate Mo: TV of one draw (dot)	0.024846828092912585	results/protocol/confirmation/analysis.json	datasets.cytokine.A.groups.Mo.GA-w.tv_one_draw
+Fig1	c	cytokine, GA-w, fate Neu: TV of one draw (dot)	0.022461656078234776	results/protocol/confirmation/analysis.json	datasets.cytokine.A.groups.Neu.GA-w.tv_one_draw
+Fig1	c	cytokine, GA-w, fate cDC: TV of one draw (dot)	0.012973068849884339	results/protocol/confirmation/analysis.json	datasets.cytokine.A.groups.cDC.GA-w.tv_one_draw
+Fig1	c	cytokine, GA-w, fate pDC1: TV of one draw (dot)	0.02449287732043214	results/protocol/confirmation/analysis.json	datasets.cytokine.A.groups.pDC1.GA-w.tv_one_draw
+Fig1	c	cytokine, GA-w: mean over 8 fates (bar)	0.021687466555705706	results/protocol/confirmation/analysis.json	mean over fates of datasets.cytokine.A.groups.*.GA-w.tv_one_draw
+Fig1	c	cytokine, twin, fate Ba: TV of one draw (dot)	0.013613142791115314	results/protocol/confirmation/analysis.json	datasets.cytokine.A.groups.Ba.twin.tv_one_draw
+Fig1	c	cytokine, twin, fate Er: TV of one draw (dot)	0.013397729118781352	results/protocol/confirmation/analysis.json	datasets.cytokine.A.groups.Er.twin.tv_one_draw
+Fig1	c	cytokine, twin, fate Ma: TV of one draw (dot)	0.009980968021651666	results/protocol/confirmation/analysis.json	datasets.cytokine.A.groups.Ma.twin.tv_one_draw
+Fig1	c	cytokine, twin, fate Mk: TV of one draw (dot)	0.01149498531559131	results/protocol/confirmation/analysis.json	datasets.cytokine.A.groups.Mk.twin.tv_one_draw
+Fig1	c	cytokine, twin, fate Mo: TV of one draw (dot)	0.022809857725938115	results/protocol/confirmation/analysis.json	datasets.cytokine.A.groups.Mo.twin.tv_one_draw
+Fig1	c	cytokine, twin, fate Neu: TV of one draw (dot)	0.016051886358580948	results/protocol/confirmation/analysis.json	datasets.cytokine.A.groups.Neu.twin.tv_one_draw
+Fig1	c	cytokine, twin, fate cDC: TV of one draw (dot)	0.009423363944698665	results/protocol/confirmation/analysis.json	datasets.cytokine.A.groups.cDC.twin.tv_one_draw
+Fig1	c	cytokine, twin, fate pDC1: TV of one draw (dot)	0.01054767965358879	results/protocol/confirmation/analysis.json	datasets.cytokine.A.groups.pDC1.twin.tv_one_draw
+Fig1	c	cytokine, twin: mean over 8 fates (bar)	0.01341495161624327	results/protocol/confirmation/analysis.json	mean over fates of datasets.cytokine.A.groups.*.twin.tv_one_draw
+Fig1	c	LSK, GA, fate Baso/Eos: TV of one draw (dot)	0.014753579787795089	results/protocol/confirmation/analysis.json	datasets.ctm_lsk.A.groups."Baso/Eos".GA.tv_one_draw
+Fig1	c	LSK, GA, fate Ccr7_DC: TV of one draw (dot)	0.010268249899921438	results/protocol/confirmation/analysis.json	datasets.ctm_lsk.A.groups.Ccr7_DC.GA.tv_one_draw
+Fig1	c	LSK, GA, fate Ery/Meg: TV of one draw (dot)	0.12262463490183075	results/protocol/confirmation/analysis.json	datasets.ctm_lsk.A.groups."Ery/Meg".GA.tv_one_draw
+Fig1	c	LSK, GA, fate Lym: TV of one draw (dot)	0.07038191447098076	results/protocol/confirmation/analysis.json	datasets.ctm_lsk.A.groups.Lym.GA.tv_one_draw
+Fig1	c	LSK, GA, fate Mono: TV of one draw (dot)	0.19091063217296678	results/protocol/confirmation/analysis.json	datasets.ctm_lsk.A.groups.Mono.GA.tv_one_draw
+Fig1	c	LSK, GA, fate Neutro: TV of one draw (dot)	0.06371886051704384	results/protocol/confirmation/analysis.json	datasets.ctm_lsk.A.groups.Neutro.GA.tv_one_draw
+Fig1	c	LSK, GA, fate pDC: TV of one draw (dot)	0.015820091055436167	results/protocol/confirmation/analysis.json	datasets.ctm_lsk.A.groups.pDC.GA.tv_one_draw
+Fig1	c	LSK, GA: mean over 7 fates (bar)	0.06978256611513926	results/protocol/confirmation/analysis.json	mean over fates of datasets.ctm_lsk.A.groups.*.GA.tv_one_draw
+Fig1	c	LSK, GA-w, fate Baso/Eos: TV of one draw (dot)	0.013924367253168424	results/protocol/confirmation/analysis.json	datasets.ctm_lsk.A.groups."Baso/Eos".GA-w.tv_one_draw
+Fig1	c	LSK, GA-w, fate Ccr7_DC: TV of one draw (dot)	0.013722159232104507	results/protocol/confirmation/analysis.json	datasets.ctm_lsk.A.groups.Ccr7_DC.GA-w.tv_one_draw
+Fig1	c	LSK, GA-w, fate Ery/Meg: TV of one draw (dot)	0.03999392916903696	results/protocol/confirmation/analysis.json	datasets.ctm_lsk.A.groups."Ery/Meg".GA-w.tv_one_draw
+Fig1	c	LSK, GA-w, fate Lym: TV of one draw (dot)	0.04658283764040006	results/protocol/confirmation/analysis.json	datasets.ctm_lsk.A.groups.Lym.GA-w.tv_one_draw
+Fig1	c	LSK, GA-w, fate Mono: TV of one draw (dot)	0.0596539130055774	results/protocol/confirmation/analysis.json	datasets.ctm_lsk.A.groups.Mono.GA-w.tv_one_draw
+Fig1	c	LSK, GA-w, fate Neutro: TV of one draw (dot)	0.03255453702358163	results/protocol/confirmation/analysis.json	datasets.ctm_lsk.A.groups.Neutro.GA-w.tv_one_draw
+Fig1	c	LSK, GA-w, fate pDC: TV of one draw (dot)	0.018659904026469904	results/protocol/confirmation/analysis.json	datasets.ctm_lsk.A.groups.pDC.GA-w.tv_one_draw
+Fig1	c	LSK, GA-w: mean over 7 fates (bar)	0.032155949621476984	results/protocol/confirmation/analysis.json	mean over fates of datasets.ctm_lsk.A.groups.*.GA-w.tv_one_draw
+Fig1	c	LSK, twin, fate Baso/Eos: TV of one draw (dot)	0.0072383395986843025	results/protocol/confirmation/analysis.json	datasets.ctm_lsk.A.groups."Baso/Eos".twin.tv_one_draw
+Fig1	c	LSK, twin, fate Ccr7_DC: TV of one draw (dot)	0.008728347767346696	results/protocol/confirmation/analysis.json	datasets.ctm_lsk.A.groups.Ccr7_DC.twin.tv_one_draw
+Fig1	c	LSK, twin, fate Ery/Meg: TV of one draw (dot)	0.011762627534606584	results/protocol/confirmation/analysis.json	datasets.ctm_lsk.A.groups."Ery/Meg".twin.tv_one_draw
+Fig1	c	LSK, twin, fate Lym: TV of one draw (dot)	0.009937271350733504	results/protocol/confirmation/analysis.json	datasets.ctm_lsk.A.groups.Lym.twin.tv_one_draw
+Fig1	c	LSK, twin, fate Mono: TV of one draw (dot)	0.050489347802769924	results/protocol/confirmation/analysis.json	datasets.ctm_lsk.A.groups.Mono.twin.tv_one_draw
+Fig1	c	LSK, twin, fate Neutro: TV of one draw (dot)	0.01902664822670148	results/protocol/confirmation/analysis.json	datasets.ctm_lsk.A.groups.Neutro.twin.tv_one_draw
+Fig1	c	LSK, twin, fate pDC: TV of one draw (dot)	0.008188722270922091	results/protocol/confirmation/analysis.json	datasets.ctm_lsk.A.groups.pDC.twin.tv_one_draw
+Fig1	c	LSK, twin: mean over 7 fates (bar)	0.01648161493596637	results/protocol/confirmation/analysis.json	mean over fates of datasets.ctm_lsk.A.groups.*.twin.tv_one_draw
+Fig1	c	iEP, GA, fate reprogramming: TV of one draw (dot)	0.3073160332963914	results/protocol/confirmation/analysis.json	datasets.ctm_iep.A.groups.reprogramming.GA.tv_one_draw
+Fig1	c	iEP, GA, fate dead-end: TV of one draw (dot)	0.15660281943214185	results/protocol/confirmation/analysis.json	datasets.ctm_iep.A.groups.dead-end.GA.tv_one_draw
+Fig1	c	iEP, GA: mean over 2 fates (bar)	0.23195942636426664	results/protocol/confirmation/analysis.json	mean over fates of datasets.ctm_iep.A.groups.*.GA.tv_one_draw
+Fig1	c	iEP, GA-w, fate reprogramming: TV of one draw (dot)	0.055320837458567244	results/protocol/confirmation/analysis.json	datasets.ctm_iep.A.groups.reprogramming.GA-w.tv_one_draw
+Fig1	c	iEP, GA-w, fate dead-end: TV of one draw (dot)	0.03552882218713636	results/protocol/confirmation/analysis.json	datasets.ctm_iep.A.groups.dead-end.GA-w.tv_one_draw
+Fig1	c	iEP, GA-w: mean over 2 fates (bar)	0.0454248298228518	results/protocol/confirmation/analysis.json	mean over fates of datasets.ctm_iep.A.groups.*.GA-w.tv_one_draw
+Fig1	c	iEP, twin, fate reprogramming: TV of one draw (dot)	0.0033633530991765705	results/protocol/confirmation/analysis.json	datasets.ctm_iep.A.groups.reprogramming.twin.tv_one_draw
+Fig1	c	iEP, twin, fate dead-end: TV of one draw (dot)	0.0029187081608382293	results/protocol/confirmation/analysis.json	datasets.ctm_iep.A.groups.dead-end.twin.tv_one_draw
+Fig1	c	iEP, twin: mean over 2 fates (bar)	0.0031410306300074	results/protocol/confirmation/analysis.json	mean over fates of datasets.ctm_iep.A.groups.*.twin.tv_one_draw
+Fig1	c	CREST, GA, fate DA: TV of one draw (dot)	0.1076599750663116	results/protocol/confirmation/analysis.json	datasets.crest.A.groups.DA.GA.tv_one_draw
+Fig1	c	CREST, GA, fate GABABI: TV of one draw (dot)	0.07444973293656419	results/protocol/confirmation/analysis.json	datasets.crest.A.groups.GABABI.GA.tv_one_draw
+Fig1	c	CREST, GA, fate GABABL1: TV of one draw (dot)	0.08561445439433679	results/protocol/confirmation/analysis.json	datasets.crest.A.groups.GABABL1.GA.tv_one_draw
+Fig1	c	CREST, GA, fate GABABL2: TV of one draw (dot)	0.0683930475941532	results/protocol/confirmation/analysis.json	datasets.crest.A.groups.GABABL2.GA.tv_one_draw
+Fig1	c	CREST, GA, fate GABABL4: TV of one draw (dot)	0.20707021228724634	results/protocol/confirmation/analysis.json	datasets.crest.A.groups.GABABL4.GA.tv_one_draw
+Fig1	c	CREST, GA, fate GABAUnk: TV of one draw (dot)	0.07431957310550143	results/protocol/confirmation/analysis.json	datasets.crest.A.groups.GABAUnk.GA.tv_one_draw
+Fig1	c	CREST, GA, fate GLUAL1: TV of one draw (dot)	0.07528183500472714	results/protocol/confirmation/analysis.json	datasets.crest.A.groups.GLUAL1.GA.tv_one_draw
+Fig1	c	CREST, GA, fate GLUBM1: TV of one draw (dot)	0.12820589639058744	results/protocol/confirmation/analysis.json	datasets.crest.A.groups.GLUBM1.GA.tv_one_draw
+Fig1	c	CREST, GA, fate GLUBM2: TV of one draw (dot)	0.07797991805541955	results/protocol/confirmation/analysis.json	datasets.crest.A.groups.GLUBM2.GA.tv_one_draw
+Fig1	c	CREST, GA, fate GLUFP: TV of one draw (dot)	0.07644734284959989	results/protocol/confirmation/analysis.json	datasets.crest.A.groups.GLUFP.GA.tv_one_draw
+Fig1	c	CREST, GA, fate GLUMHB1: TV of one draw (dot)	0.07726769119407027	results/protocol/confirmation/analysis.json	datasets.crest.A.groups.GLUMHB1.GA.tv_one_draw
+Fig1	c	CREST, GA: mean over 11 fates (bar)	0.0956990617162289	results/protocol/confirmation/analysis.json	mean over fates of datasets.crest.A.groups.*.GA.tv_one_draw
+Fig1	c	CREST, GA-w, fate DA: TV of one draw (dot)	0.08341655436776853	results/protocol/confirmation/analysis.json	datasets.crest.A.groups.DA.GA-w.tv_one_draw
+Fig1	c	CREST, GA-w, fate GABABI: TV of one draw (dot)	0.08453280406960989	results/protocol/confirmation/analysis.json	datasets.crest.A.groups.GABABI.GA-w.tv_one_draw
+Fig1	c	CREST, GA-w, fate GABABL1: TV of one draw (dot)	0.10773929684222526	results/protocol/confirmation/analysis.json	datasets.crest.A.groups.GABABL1.GA-w.tv_one_draw
+Fig1	c	CREST, GA-w, fate GABABL2: TV of one draw (dot)	0.0837648305850327	results/protocol/confirmation/analysis.json	datasets.crest.A.groups.GABABL2.GA-w.tv_one_draw
+Fig1	c	CREST, GA-w, fate GABABL4: TV of one draw (dot)	0.1264922820329107	results/protocol/confirmation/analysis.json	datasets.crest.A.groups.GABABL4.GA-w.tv_one_draw
+Fig1	c	CREST, GA-w, fate GABAUnk: TV of one draw (dot)	0.08689238731043918	results/protocol/confirmation/analysis.json	datasets.crest.A.groups.GABAUnk.GA-w.tv_one_draw
+Fig1	c	CREST, GA-w, fate GLUAL1: TV of one draw (dot)	0.08525194719350504	results/protocol/confirmation/analysis.json	datasets.crest.A.groups.GLUAL1.GA-w.tv_one_draw
+Fig1	c	CREST, GA-w, fate GLUBM1: TV of one draw (dot)	0.08702327109194402	results/protocol/confirmation/analysis.json	datasets.crest.A.groups.GLUBM1.GA-w.tv_one_draw
+Fig1	c	CREST, GA-w, fate GLUBM2: TV of one draw (dot)	0.06633638004930256	results/protocol/confirmation/analysis.json	datasets.crest.A.groups.GLUBM2.GA-w.tv_one_draw
+Fig1	c	CREST, GA-w, fate GLUFP: TV of one draw (dot)	0.10190240052072608	results/protocol/confirmation/analysis.json	datasets.crest.A.groups.GLUFP.GA-w.tv_one_draw
+Fig1	c	CREST, GA-w, fate GLUMHB1: TV of one draw (dot)	0.06850331658922049	results/protocol/confirmation/analysis.json	datasets.crest.A.groups.GLUMHB1.GA-w.tv_one_draw
+Fig1	c	CREST, GA-w: mean over 11 fates (bar)	0.08925958824115313	results/protocol/confirmation/analysis.json	mean over fates of datasets.crest.A.groups.*.GA-w.tv_one_draw
+Fig1	c	CREST, twin, fate DA: TV of one draw (dot)	0.07006162824450665	results/protocol/confirmation/analysis.json	datasets.crest.A.groups.DA.twin.tv_one_draw
+Fig1	c	CREST, twin, fate GABABI: TV of one draw (dot)	0.08960827639341529	results/protocol/confirmation/analysis.json	datasets.crest.A.groups.GABABI.twin.tv_one_draw
+Fig1	c	CREST, twin, fate GABABL1: TV of one draw (dot)	0.08928884718248702	results/protocol/confirmation/analysis.json	datasets.crest.A.groups.GABABL1.twin.tv_one_draw
+Fig1	c	CREST, twin, fate GABABL2: TV of one draw (dot)	0.09423920506850055	results/protocol/confirmation/analysis.json	datasets.crest.A.groups.GABABL2.twin.tv_one_draw
+Fig1	c	CREST, twin, fate GABABL4: TV of one draw (dot)	0.08628402180915733	results/protocol/confirmation/analysis.json	datasets.crest.A.groups.GABABL4.twin.tv_one_draw
+Fig1	c	CREST, twin, fate GABAUnk: TV of one draw (dot)	0.06577762485619658	results/protocol/confirmation/analysis.json	datasets.crest.A.groups.GABAUnk.twin.tv_one_draw
+Fig1	c	CREST, twin, fate GLUAL1: TV of one draw (dot)	0.07352096181523789	results/protocol/confirmation/analysis.json	datasets.crest.A.groups.GLUAL1.twin.tv_one_draw
+Fig1	c	CREST, twin, fate GLUBM1: TV of one draw (dot)	0.07606003143701588	results/protocol/confirmation/analysis.json	datasets.crest.A.groups.GLUBM1.twin.tv_one_draw
+Fig1	c	CREST, twin, fate GLUBM2: TV of one draw (dot)	0.07165088874364174	results/protocol/confirmation/analysis.json	datasets.crest.A.groups.GLUBM2.twin.tv_one_draw
+Fig1	c	CREST, twin, fate GLUFP: TV of one draw (dot)	0.08333814085894953	results/protocol/confirmation/analysis.json	datasets.crest.A.groups.GLUFP.twin.tv_one_draw
+Fig1	c	CREST, twin, fate GLUMHB1: TV of one draw (dot)	0.07410181852620508	results/protocol/confirmation/analysis.json	datasets.crest.A.groups.GLUMHB1.twin.tv_one_draw
+Fig1	c	CREST, twin: mean over 11 fates (bar)	0.0794483131759376	results/protocol/confirmation/analysis.json	mean over fates of datasets.crest.A.groups.*.twin.tv_one_draw
+Fig1	c	cord blood, GA, fate Mast cell: TV of one draw (dot)	0.08273232345077064	results/protocol/confirmation/analysis.json	datasets.cordblood.A.groups."Mast cell".GA.tv_one_draw
+Fig1	c	cord blood, GA, fate Monocyte: TV of one draw (dot)	0.00925298773965678	results/protocol/confirmation/analysis.json	datasets.cordblood.A.groups.Monocyte.GA.tv_one_draw
+Fig1	c	cord blood, GA, fate DC: TV of one draw (dot)	0.0059423784348489215	results/protocol/confirmation/analysis.json	datasets.cordblood.A.groups.DC.GA.tv_one_draw
+Fig1	c	cord blood, GA: mean over 3 fates (bar)	0.03264256320842545	results/protocol/confirmation/analysis.json	mean over fates of datasets.cordblood.A.groups.*.GA.tv_one_draw
+Fig1	c	cord blood, GA-w, fate Mast cell: TV of one draw (dot)	0.026629533644645237	results/protocol/confirmation/analysis.json	datasets.cordblood.A.groups."Mast cell".GA-w.tv_one_draw
+Fig1	c	cord blood, GA-w, fate Monocyte: TV of one draw (dot)	0.004996798602135128	results/protocol/confirmation/analysis.json	datasets.cordblood.A.groups.Monocyte.GA-w.tv_one_draw
+Fig1	c	cord blood, GA-w, fate DC: TV of one draw (dot)	0.006662542897747277	results/protocol/confirmation/analysis.json	datasets.cordblood.A.groups.DC.GA-w.tv_one_draw
+Fig1	c	cord blood, GA-w: mean over 3 fates (bar)	0.012762958381509216	results/protocol/confirmation/analysis.json	mean over fates of datasets.cordblood.A.groups.*.GA-w.tv_one_draw
+Fig1	c	cord blood, twin, fate Mast cell: TV of one draw (dot)	0.007613627765637996	results/protocol/confirmation/analysis.json	datasets.cordblood.A.groups."Mast cell".twin.tv_one_draw
+Fig1	c	cord blood, twin, fate Monocyte: TV of one draw (dot)	0.00821517529131765	results/protocol/confirmation/analysis.json	datasets.cordblood.A.groups.Monocyte.twin.tv_one_draw
+Fig1	c	cord blood, twin, fate DC: TV of one draw (dot)	0.002557996857340373	results/protocol/confirmation/analysis.json	datasets.cordblood.A.groups.DC.twin.tv_one_draw
+Fig1	c	cord blood, twin: mean over 3 fates (bar)	0.00612893330476534	results/protocol/confirmation/analysis.json	mean over fates of datasets.cordblood.A.groups.*.twin.tv_one_draw
+Fig1	c	transplant, GA, fate Mk: TV of one draw (dot)	0.22453425831185148	results/protocol/confirmation/analysis.json	datasets.rodriguez.A.groups.Mk.GA.tv_one_draw
+Fig1	c	transplant, GA, fate Ery: TV of one draw (dot)	0.07123642514815641	results/protocol/confirmation/analysis.json	datasets.rodriguez.A.groups.Ery.GA.tv_one_draw
+Fig1	c	transplant, GA, fate GM: TV of one draw (dot)	0.0329312063479326	results/protocol/confirmation/analysis.json	datasets.rodriguez.A.groups.GM.GA.tv_one_draw
+Fig1	c	transplant, GA, fate Ba: TV of one draw (dot)	0.0454131464479933	results/protocol/confirmation/analysis.json	datasets.rodriguez.A.groups.Ba.GA.tv_one_draw
+Fig1	c	transplant, GA, fate preB: TV of one draw (dot)	0.060075906065780414	results/protocol/confirmation/analysis.json	datasets.rodriguez.A.groups.preB.GA.tv_one_draw
+Fig1	c	transplant, GA, fate preDC: TV of one draw (dot)	0.10173824338972837	results/protocol/confirmation/analysis.json	datasets.rodriguez.A.groups.preDC.GA.tv_one_draw
+Fig1	c	transplant, GA: mean over 6 fates (bar)	0.08932153095190709	results/protocol/confirmation/analysis.json	mean over fates of datasets.rodriguez.A.groups.*.GA.tv_one_draw
+Fig1	c	transplant, GA-w, fate Mk: TV of one draw (dot)	0.04983913463275689	results/protocol/confirmation/analysis.json	datasets.rodriguez.A.groups.Mk.GA-w.tv_one_draw
+Fig1	c	transplant, GA-w, fate Ery: TV of one draw (dot)	0.029738697275994874	results/protocol/confirmation/analysis.json	datasets.rodriguez.A.groups.Ery.GA-w.tv_one_draw
+Fig1	c	transplant, GA-w, fate GM: TV of one draw (dot)	0.01996579009350335	results/protocol/confirmation/analysis.json	datasets.rodriguez.A.groups.GM.GA-w.tv_one_draw
+Fig1	c	transplant, GA-w, fate Ba: TV of one draw (dot)	0.025471275267136672	results/protocol/confirmation/analysis.json	datasets.rodriguez.A.groups.Ba.GA-w.tv_one_draw
+Fig1	c	transplant, GA-w, fate preB: TV of one draw (dot)	0.05670360990283387	results/protocol/confirmation/analysis.json	datasets.rodriguez.A.groups.preB.GA-w.tv_one_draw
+Fig1	c	transplant, GA-w, fate preDC: TV of one draw (dot)	0.03275804758272651	results/protocol/confirmation/analysis.json	datasets.rodriguez.A.groups.preDC.GA-w.tv_one_draw
+Fig1	c	transplant, GA-w: mean over 6 fates (bar)	0.0357460924591587	results/protocol/confirmation/analysis.json	mean over fates of datasets.rodriguez.A.groups.*.GA-w.tv_one_draw
+Fig1	c	transplant, twin, fate Mk: TV of one draw (dot)	0.016492217608363318	results/protocol/confirmation/analysis.json	datasets.rodriguez.A.groups.Mk.twin.tv_one_draw
+Fig1	c	transplant, twin, fate Ery: TV of one draw (dot)	0.017338820401110736	results/protocol/confirmation/analysis.json	datasets.rodriguez.A.groups.Ery.twin.tv_one_draw
+Fig1	c	transplant, twin, fate GM: TV of one draw (dot)	0.020578586992377926	results/protocol/confirmation/analysis.json	datasets.rodriguez.A.groups.GM.twin.tv_one_draw
+Fig1	c	transplant, twin, fate Ba: TV of one draw (dot)	0.011390047419864954	results/protocol/confirmation/analysis.json	datasets.rodriguez.A.groups.Ba.twin.tv_one_draw
+Fig1	c	transplant, twin, fate preB: TV of one draw (dot)	0.011791843621233556	results/protocol/confirmation/analysis.json	datasets.rodriguez.A.groups.preB.twin.tv_one_draw
+Fig1	c	transplant, twin, fate preDC: TV of one draw (dot)	0.011804014315829947	results/protocol/confirmation/analysis.json	datasets.rodriguez.A.groups.preDC.twin.tv_one_draw
+Fig1	c	transplant, twin: mean over 6 fates (bar)	0.014899255059796739	results/protocol/confirmation/analysis.json	mean over fates of datasets.rodriguez.A.groups.*.twin.tv_one_draw
+Fig2	a	rule limit 0.25	0.25	code/protocol_b.py	rule S
+Fig2	a	rule limit 0.5	0.5	code/protocol_b.py	rule S
+Fig2	a	Exact, in vivo, e_S	0.01619003652460219	results/prep/analysis.json	analyses."E1|GA".datasets.invivo.e_S.value
+Fig2	a	Exact, in vivo, e_S, 95% lower	-0.04033666056466134	results/prep/analysis.json	analyses."E1|GA".datasets.invivo.e_S.ci95[0]
+Fig2	a	Exact, in vivo, e_S, 95% upper	0.07271673361386571	results/prep/analysis.json	analyses."E1|GA".datasets.invivo.e_S.ci95[1]
+Fig2	a	Exact, cytokine, e_S	0.022884627626455746	results/prep/analysis.json	analyses."E1|GA".datasets.cytokine.e_S.value
+Fig2	a	Exact, cytokine, e_S, 95% lower	-0.006714634824667935	results/prep/analysis.json	analyses."E1|GA".datasets.cytokine.e_S.ci95[0]
+Fig2	a	Exact, cytokine, e_S, 95% upper	0.05248389007757943	results/prep/analysis.json	analyses."E1|GA".datasets.cytokine.e_S.ci95[1]
+Fig2	a	Exact, LSK, e_S	-0.025934493810011047	results/prep/analysis.json	analyses."E1|GA".datasets.ctm_lsk.e_S.value
+Fig2	a	Exact, LSK, e_S, 95% lower	-0.0662229087888189	results/prep/analysis.json	analyses."E1|GA".datasets.ctm_lsk.e_S.ci95[0]
+Fig2	a	Exact, LSK, e_S, 95% upper	0.014353921168796795	results/prep/analysis.json	analyses."E1|GA".datasets.ctm_lsk.e_S.ci95[1]
+Fig2	a	Exact, iEP, e_S	0.03520933519340364	results/prep/analysis.json	analyses."E1|GA".datasets.ctm_iep.e_S.value
+Fig2	a	Exact, iEP, e_S, 95% lower	0.018805001102942517	results/prep/analysis.json	analyses."E1|GA".datasets.ctm_iep.e_S.ci95[0]
+Fig2	a	Exact, iEP, e_S, 95% upper	0.051613669283864766	results/prep/analysis.json	analyses."E1|GA".datasets.ctm_iep.e_S.ci95[1]
+Fig2	a	Exact, CREST, e_S	0.15056953986174496	results/prep/analysis.json	analyses."E1|GA".datasets.crest.e_S.value
+Fig2	a	Exact, CREST, e_S, 95% lower	-0.008973864402681081	results/prep/analysis.json	analyses."E1|GA".datasets.crest.e_S.ci95[0]
+Fig2	a	Exact, CREST, e_S, 95% upper	0.31011294412617096	results/prep/analysis.json	analyses."E1|GA".datasets.crest.e_S.ci95[1]
+Fig2	a	Exact, cord blood, e_S	0.047032945251332337	results/prep/analysis.json	analyses."E1|GA".datasets.cordblood.e_S.value
+Fig2	a	Exact, cord blood, e_S, 95% lower	-0.06339450333944131	results/prep/analysis.json	analyses."E1|GA".datasets.cordblood.e_S.ci95[0]
+Fig2	a	Exact, cord blood, e_S, 95% upper	0.15746039384210597	results/prep/analysis.json	analyses."E1|GA".datasets.cordblood.e_S.ci95[1]
+Fig2	a	Exact, transplant, e_S	0.06838020143291007	results/prep/analysis.json	analyses."E1|GA".datasets.rodriguez.e_S.value
+Fig2	a	Exact, transplant, e_S, 95% lower	0.03715901961955926	results/prep/analysis.json	analyses."E1|GA".datasets.rodriguez.e_S.ci95[0]
+Fig2	a	Exact, transplant, e_S, 95% upper	0.09960138324626089	results/prep/analysis.json	analyses."E1|GA".datasets.rodriguez.e_S.ci95[1]
+Fig2	a	Exact, mean e_S	0.04099199844125464	results/prep/analysis.json	analyses."E1|GA".across.S.mean
+Fig2	a	Exact, one-sided 95% upper	0.08965912172173171	results/prep/analysis.json	analyses."E1|GA".across.S.upper
+Fig2	a	Locked approximate, in vivo, e_S	0.003863818910160053	results/protocol/confirmation/analysis.json	datasets.invivo.A.GA-w.e_S.value
+Fig2	a	Locked approximate, in vivo, e_S, 95% lower	-0.054347685680920146	results/protocol/confirmation/analysis.json	datasets.invivo.A.GA-w.e_S.ci95[0]
+Fig2	a	Locked approximate, in vivo, e_S, 95% upper	0.06207532350124026	results/protocol/confirmation/analysis.json	datasets.invivo.A.GA-w.e_S.ci95[1]
+Fig2	a	Locked approximate, cytokine, e_S	0.02042710858590662	results/protocol/confirmation/analysis.json	datasets.cytokine.A.GA-w.e_S.value
+Fig2	a	Locked approximate, cytokine, e_S, 95% lower	-0.011071924543202091	results/protocol/confirmation/analysis.json	datasets.cytokine.A.GA-w.e_S.ci95[0]
+Fig2	a	Locked approximate, cytokine, e_S, 95% upper	0.051926141715015334	results/protocol/confirmation/analysis.json	datasets.cytokine.A.GA-w.e_S.ci95[1]
+Fig2	a	Locked approximate, LSK, e_S	-0.01755111890109203	results/protocol/confirmation/analysis.json	datasets.ctm_lsk.A.GA-w.e_S.value
+Fig2	a	Locked approximate, LSK, e_S, 95% lower	-0.055481446594483966	results/protocol/confirmation/analysis.json	datasets.ctm_lsk.A.GA-w.e_S.ci95[0]
+Fig2	a	Locked approximate, LSK, e_S, 95% upper	0.020379208792299913	results/protocol/confirmation/analysis.json	datasets.ctm_lsk.A.GA-w.e_S.ci95[1]
+Fig2	a	Locked approximate, iEP, e_S	0.033914765010764236	results/protocol/confirmation/analysis.json	datasets.ctm_iep.A.GA-w.e_S.value
+Fig2	a	Locked approximate, iEP, e_S, 95% lower	0.017311097222642496	results/protocol/confirmation/analysis.json	datasets.ctm_iep.A.GA-w.e_S.ci95[0]
+Fig2	a	Locked approximate, iEP, e_S, 95% upper	0.05051843279888597	results/protocol/confirmation/analysis.json	datasets.ctm_iep.A.GA-w.e_S.ci95[1]
+Fig2	a	Locked approximate, CREST, e_S	0.2088328892672508	results/protocol/confirmation/analysis.json	datasets.crest.A.GA-w.e_S.value
+Fig2	a	Locked approximate, CREST, e_S, 95% lower	-0.13332099259059088	results/protocol/confirmation/analysis.json	datasets.crest.A.GA-w.e_S.ci95[0]
+Fig2	a	Locked approximate, CREST, e_S, 95% upper	0.5509867711250924	results/protocol/confirmation/analysis.json	datasets.crest.A.GA-w.e_S.ci95[1]
+Fig2	a	Locked approximate, cord blood, e_S	0.049167621869133524	results/protocol/confirmation/analysis.json	datasets.cordblood.A.GA-w.e_S.value
+Fig2	a	Locked approximate, cord blood, e_S, 95% lower	-0.07389026826521407	results/protocol/confirmation/analysis.json	datasets.cordblood.A.GA-w.e_S.ci95[0]
+Fig2	a	Locked approximate, cord blood, e_S, 95% upper	0.17222551200348113	results/protocol/confirmation/analysis.json	datasets.cordblood.A.GA-w.e_S.ci95[1]
+Fig2	a	Locked approximate, transplant, e_S	0.08059269637664579	results/protocol/confirmation/analysis.json	datasets.rodriguez.A.GA-w.e_S.value
+Fig2	a	Locked approximate, transplant, e_S, 95% lower	0.047417813234019356	results/protocol/confirmation/analysis.json	datasets.rodriguez.A.GA-w.e_S.ci95[0]
+Fig2	a	Locked approximate, transplant, e_S, 95% upper	0.11376757951927222	results/protocol/confirmation/analysis.json	datasets.rodriguez.A.GA-w.e_S.ci95[1]
+Fig2	a	Locked approximate, mean e_S	0.017964439094974482	results/protocol/confirmation/analysis.json	across_design_A.S.mean
+Fig2	a	Locked approximate, one-sided 95% upper	0.04270809424163807	results/protocol/confirmation/analysis.json	across_design_A.S.upper
+Fig2	b	rule limit 1.0	1.0	code/protocol_b.py	rule P
+Fig2	b	Exact, in vivo, q	0.17448090251781895	results/prep/analysis.json	analyses."E1|GA".datasets.invivo.q.value
+Fig2	b	Exact, in vivo, q, 95% lower	0.11689132216024117	results/prep/analysis.json	analyses."E1|GA".datasets.invivo.q.ci95[0]
+Fig2	b	Exact, in vivo, q, 95% upper	0.23207048287539672	results/prep/analysis.json	analyses."E1|GA".datasets.invivo.q.ci95[1]
+Fig2	b	Exact, cytokine, q	0.10542381681315756	results/prep/analysis.json	analyses."E1|GA".datasets.cytokine.q.value
+Fig2	b	Exact, cytokine, q, 95% lower	0.0730038494957112	results/prep/analysis.json	analyses."E1|GA".datasets.cytokine.q.ci95[0]
+Fig2	b	Exact, cytokine, q, 95% upper	0.1378437841306039	results/prep/analysis.json	analyses."E1|GA".datasets.cytokine.q.ci95[1]
+Fig2	b	Exact, LSK, q	0.1814719409791646	results/prep/analysis.json	analyses."E1|GA".datasets.ctm_lsk.q.value
+Fig2	b	Exact, LSK, q, 95% lower	0.13462691635394358	results/prep/analysis.json	analyses."E1|GA".datasets.ctm_lsk.q.ci95[0]
+Fig2	b	Exact, LSK, q, 95% upper	0.22831696560438564	results/prep/analysis.json	analyses."E1|GA".datasets.ctm_lsk.q.ci95[1]
+Fig2	b	Exact, iEP, q	0.006642703640986549	results/prep/analysis.json	analyses."E1|GA".datasets.ctm_iep.q.value
+Fig2	b	Exact, iEP, q, 95% lower	0.00112395439192323	results/prep/analysis.json	analyses."E1|GA".datasets.ctm_iep.q.ci95[0]
+Fig2	b	Exact, iEP, q, 95% upper	0.012161452890049869	results/prep/analysis.json	analyses."E1|GA".datasets.ctm_iep.q.ci95[1]
+Fig2	b	Exact, CREST, q	0.2694249950022212	results/prep/analysis.json	analyses."E1|GA".datasets.crest.q.value
+Fig2	b	Exact, CREST, q, 95% lower	0.14907489832584425	results/prep/analysis.json	analyses."E1|GA".datasets.crest.q.ci95[0]
+Fig2	b	Exact, CREST, q, 95% upper	0.3897750916785982	results/prep/analysis.json	analyses."E1|GA".datasets.crest.q.ci95[1]
+Fig2	b	Exact, cord blood, q	0.17757066841703284	results/prep/analysis.json	analyses."E1|GA".datasets.cordblood.q.value
+Fig2	b	Exact, cord blood, q, 95% lower	-0.08038089147377975	results/prep/analysis.json	analyses."E1|GA".datasets.cordblood.q.ci95[0]
+Fig2	b	Exact, cord blood, q, 95% upper	0.4355222283078454	results/prep/analysis.json	analyses."E1|GA".datasets.cordblood.q.ci95[1]
+Fig2	b	Exact, transplant, q	0.06024982195767707	results/prep/analysis.json	analyses."E1|GA".datasets.rodriguez.q.value
+Fig2	b	Exact, transplant, q, 95% lower	0.04329620001194971	results/prep/analysis.json	analyses."E1|GA".datasets.rodriguez.q.ci95[0]
+Fig2	b	Exact, transplant, q, 95% upper	0.07720344390340443	results/prep/analysis.json	analyses."E1|GA".datasets.rodriguez.q.ci95[1]
+Fig2	b	Exact, mean q	0.15250250456173028	results/prep/analysis.json	analyses."E1|GA".across.P.mean
+Fig2	b	Exact, one-sided 95% upper	0.2252613264422575	results/prep/analysis.json	analyses."E1|GA".across.P.upper
+Fig2	b	Locked approximate, in vivo, q	0.1783135712502251	results/protocol/confirmation/analysis.json	datasets.invivo.A.GA-w.q.value
+Fig2	b	Locked approximate, in vivo, q, 95% lower	0.10323637192739933	results/protocol/confirmation/analysis.json	datasets.invivo.A.GA-w.q.ci95[0]
+Fig2	b	Locked approximate, in vivo, q, 95% upper	0.25339077057305087	results/protocol/confirmation/analysis.json	datasets.invivo.A.GA-w.q.ci95[1]
+Fig2	b	Locked approximate, cytokine, q	0.11332746994262081	results/protocol/confirmation/analysis.json	datasets.cytokine.A.GA-w.q.value
+Fig2	b	Locked approximate, cytokine, q, 95% lower	0.07946510282864117	results/protocol/confirmation/analysis.json	datasets.cytokine.A.GA-w.q.ci95[0]
+Fig2	b	Locked approximate, cytokine, q, 95% upper	0.14718983705660046	results/protocol/confirmation/analysis.json	datasets.cytokine.A.GA-w.q.ci95[1]
+Fig2	b	Locked approximate, LSK, q	0.18399249039978333	results/protocol/confirmation/analysis.json	datasets.ctm_lsk.A.GA-w.q.value
+Fig2	b	Locked approximate, LSK, q, 95% lower	0.1360353475830831	results/protocol/confirmation/analysis.json	datasets.ctm_lsk.A.GA-w.q.ci95[0]
+Fig2	b	Locked approximate, LSK, q, 95% upper	0.23194963321648354	results/protocol/confirmation/analysis.json	datasets.ctm_lsk.A.GA-w.q.ci95[1]
+Fig2	b	Locked approximate, iEP, q	0.007288652168499458	results/protocol/confirmation/analysis.json	datasets.ctm_iep.A.GA-w.q.value
+Fig2	b	Locked approximate, iEP, q, 95% lower	0.0010993648794555303	results/protocol/confirmation/analysis.json	datasets.ctm_iep.A.GA-w.q.ci95[0]
+Fig2	b	Locked approximate, iEP, q, 95% upper	0.013477939457543386	results/protocol/confirmation/analysis.json	datasets.ctm_iep.A.GA-w.q.ci95[1]
+Fig2	b	Locked approximate, CREST, q	0.5908350759783946	results/protocol/confirmation/analysis.json	datasets.crest.A.GA-w.q.value
+Fig2	b	Locked approximate, CREST, q, 95% lower	0.07210379350323481	results/protocol/confirmation/analysis.json	datasets.crest.A.GA-w.q.ci95[0]
+Fig2	b	Locked approximate, CREST, q, 95% upper	1.1095663584535544	results/protocol/confirmation/analysis.json	datasets.crest.A.GA-w.q.ci95[1]
+Fig2	b	Locked approximate, cord blood, q	0.1948616315935177	results/protocol/confirmation/analysis.json	datasets.cordblood.A.GA-w.q.value
+Fig2	b	Locked approximate, cord blood, q, 95% lower	-0.08950830350693292	results/protocol/confirmation/analysis.json	datasets.cordblood.A.GA-w.q.ci95[0]
+Fig2	b	Locked approximate, cord blood, q, 95% upper	0.47923156669396827	results/protocol/confirmation/analysis.json	datasets.cordblood.A.GA-w.q.ci95[1]
+Fig2	b	Locked approximate, transplant, q	0.04839443544135801	results/protocol/confirmation/analysis.json	datasets.rodriguez.A.GA-w.q.value
+Fig2	b	Locked approximate, transplant, q, 95% lower	0.02259817862030899	results/protocol/confirmation/analysis.json	datasets.rodriguez.A.GA-w.q.ci95[0]
+Fig2	b	Locked approximate, transplant, q, 95% upper	0.07419069226240703	results/protocol/confirmation/analysis.json	datasets.rodriguez.A.GA-w.q.ci95[1]
+Fig2	b	Locked approximate, mean q	0.1355567630709293	results/protocol/confirmation/analysis.json	across_design_A.P.mean
+Fig2	b	Locked approximate, one-sided 95% upper	0.21038136845990446	results/protocol/confirmation/analysis.json	across_design_A.P.upper
+Fig2	c	rule limit 0.01	0.01	code/protocol_b.py	rule K
+Fig2	c	rule limit 0.02	0.02	code/protocol_b.py	rule K
+Fig2	c	Exact, in vivo, loss	-0.08686824094914442	results/prep/analysis.json	analyses."E1|GA".datasets.invivo.loss.value
+Fig2	c	Exact, in vivo, loss, 95% lower	-0.13459563454099155	results/prep/analysis.json	analyses."E1|GA".datasets.invivo.loss.ci95[0]
+Fig2	c	Exact, in vivo, loss, 95% upper	-0.039140847357297275	results/prep/analysis.json	analyses."E1|GA".datasets.invivo.loss.ci95[1]
+Fig2	c	Exact, cytokine, loss	-0.014315884017818374	results/prep/analysis.json	analyses."E1|GA".datasets.cytokine.loss.value
+Fig2	c	Exact, cytokine, loss, 95% lower	-0.01760588458255623	results/prep/analysis.json	analyses."E1|GA".datasets.cytokine.loss.ci95[0]
+Fig2	c	Exact, cytokine, loss, 95% upper	-0.011025883453080518	results/prep/analysis.json	analyses."E1|GA".datasets.cytokine.loss.ci95[1]
+Fig2	c	Exact, LSK, loss	-0.059096234304899554	results/prep/analysis.json	analyses."E1|GA".datasets.ctm_lsk.loss.value
+Fig2	c	Exact, LSK, loss, 95% lower	-0.0835802141595046	results/prep/analysis.json	analyses."E1|GA".datasets.ctm_lsk.loss.ci95[0]
+Fig2	c	Exact, LSK, loss, 95% upper	-0.034612254450294505	results/prep/analysis.json	analyses."E1|GA".datasets.ctm_lsk.loss.ci95[1]
+Fig2	c	Exact, iEP, loss	-0.3720108228657386	results/prep/analysis.json	analyses."E1|GA".datasets.ctm_iep.loss.value
+Fig2	c	Exact, iEP, loss, 95% lower	-0.4125942441757659	results/prep/analysis.json	analyses."E1|GA".datasets.ctm_iep.loss.ci95[0]
+Fig2	c	Exact, iEP, loss, 95% upper	-0.3314274015557113	results/prep/analysis.json	analyses."E1|GA".datasets.ctm_iep.loss.ci95[1]
+Fig2	c	Exact, CREST, loss	0.01144843989527274	results/prep/analysis.json	analyses."E1|GA".datasets.crest.loss.value
+Fig2	c	Exact, CREST, loss, 95% lower	-0.0020343934099183135	results/prep/analysis.json	analyses."E1|GA".datasets.crest.loss.ci95[0]
+Fig2	c	Exact, CREST, loss, 95% upper	0.024931273200463795	results/prep/analysis.json	analyses."E1|GA".datasets.crest.loss.ci95[1]
+Fig2	c	Exact, cord blood, loss	0.06549253359851058	results/prep/analysis.json	analyses."E1|GA".datasets.cordblood.loss.value
+Fig2	c	Exact, cord blood, loss, 95% lower	0.033832618746409006	results/prep/analysis.json	analyses."E1|GA".datasets.cordblood.loss.ci95[0]
+Fig2	c	Exact, cord blood, loss, 95% upper	0.09715244845061216	results/prep/analysis.json	analyses."E1|GA".datasets.cordblood.loss.ci95[1]
+Fig2	c	Exact, transplant, loss	-0.02036473722660628	results/prep/analysis.json	analyses."E1|GA".datasets.rodriguez.loss.value
+Fig2	c	Exact, transplant, loss, 95% lower	-0.04839240932866051	results/prep/analysis.json	analyses."E1|GA".datasets.rodriguez.loss.ci95[0]
+Fig2	c	Exact, transplant, loss, 95% upper	0.00766293487544795	results/prep/analysis.json	analyses."E1|GA".datasets.rodriguez.loss.ci95[1]
+Fig2	c	Exact, mean loss	-0.07589170144063627	results/prep/analysis.json	analyses."E1|GA".across.K.mean
+Fig2	c	Exact, one-sided 95% upper	0.051284560918227765	results/prep/analysis.json	analyses."E1|GA".across.K.upper
+Fig2	c	Locked approximate, in vivo, loss	-0.0682973968708253	results/protocol/confirmation/analysis.json	datasets.invivo.A.GA-w.loss.value
+Fig2	c	Locked approximate, in vivo, loss, 95% lower	-0.11051337537751046	results/protocol/confirmation/analysis.json	datasets.invivo.A.GA-w.loss.ci95[0]
+Fig2	c	Locked approximate, in vivo, loss, 95% upper	-0.026081418364140123	results/protocol/confirmation/analysis.json	datasets.invivo.A.GA-w.loss.ci95[1]
+Fig2	c	Locked approximate, cytokine, loss	-0.014737530353478039	results/protocol/confirmation/analysis.json	datasets.cytokine.A.GA-w.loss.value
+Fig2	c	Locked approximate, cytokine, loss, 95% lower	-0.018202567044613246	results/protocol/confirmation/analysis.json	datasets.cytokine.A.GA-w.loss.ci95[0]
+Fig2	c	Locked approximate, cytokine, loss, 95% upper	-0.011272493662342833	results/protocol/confirmation/analysis.json	datasets.cytokine.A.GA-w.loss.ci95[1]
+Fig2	c	Locked approximate, LSK, loss	-0.06414449112938625	results/protocol/confirmation/analysis.json	datasets.ctm_lsk.A.GA-w.loss.value
+Fig2	c	Locked approximate, LSK, loss, 95% lower	-0.08997573846043977	results/protocol/confirmation/analysis.json	datasets.ctm_lsk.A.GA-w.loss.ci95[0]
+Fig2	c	Locked approximate, LSK, loss, 95% upper	-0.03831324379833274	results/protocol/confirmation/analysis.json	datasets.ctm_lsk.A.GA-w.loss.ci95[1]
+Fig2	c	Locked approximate, iEP, loss	-0.37113059340894955	results/protocol/confirmation/analysis.json	datasets.ctm_iep.A.GA-w.loss.value
+Fig2	c	Locked approximate, iEP, loss, 95% lower	-0.4125341681906055	results/protocol/confirmation/analysis.json	datasets.ctm_iep.A.GA-w.loss.ci95[0]
+Fig2	c	Locked approximate, iEP, loss, 95% upper	-0.3297270186272936	results/protocol/confirmation/analysis.json	datasets.ctm_iep.A.GA-w.loss.ci95[1]
+Fig2	c	Locked approximate, CREST, loss	-0.023070677006401915	results/protocol/confirmation/analysis.json	datasets.crest.A.GA-w.loss.value
+Fig2	c	Locked approximate, CREST, loss, 95% lower	-0.047264181585931944	results/protocol/confirmation/analysis.json	datasets.crest.A.GA-w.loss.ci95[0]
+Fig2	c	Locked approximate, CREST, loss, 95% upper	0.0011228275731281143	results/protocol/confirmation/analysis.json	datasets.crest.A.GA-w.loss.ci95[1]
+Fig2	c	Locked approximate, cord blood, loss	0.06863896281072122	results/protocol/confirmation/analysis.json	datasets.cordblood.A.GA-w.loss.value
+Fig2	c	Locked approximate, cord blood, loss, 95% lower	0.03425979444907573	results/protocol/confirmation/analysis.json	datasets.cordblood.A.GA-w.loss.ci95[0]
+Fig2	c	Locked approximate, cord blood, loss, 95% upper	0.10301813117236672	results/protocol/confirmation/analysis.json	datasets.cordblood.A.GA-w.loss.ci95[1]
+Fig2	c	Locked approximate, transplant, loss	-0.020340496651402324	results/protocol/confirmation/analysis.json	datasets.rodriguez.A.GA-w.loss.value
+Fig2	c	Locked approximate, transplant, loss, 95% lower	-0.05444400080630038	results/protocol/confirmation/analysis.json	datasets.rodriguez.A.GA-w.loss.ci95[0]
+Fig2	c	Locked approximate, transplant, loss, 95% upper	0.013763007503495735	results/protocol/confirmation/analysis.json	datasets.rodriguez.A.GA-w.loss.ci95[1]
+Fig2	c	Locked approximate, mean loss	-0.08993420979038358	results/protocol/confirmation/analysis.json	across_design_A.K.mean
+Fig2	c	Locked approximate, one-sided 95% upper	0.06888813190835463	results/protocol/confirmation/analysis.json	across_design_A.K.upper
+Fig3	a	rule limit 0.25	0.25	code/protocol_b.py	rule S
+Fig3	a	rule limit 0.5	0.5	code/protocol_b.py	rule S
+Fig3	a	E1|GA: mean of 6	0.04099199844125464	results/prep/analysis.json	analyses."E1|GA".across.S.mean
+Fig3	a	E1|GA: one-sided 95% upper	0.08965912172173171	results/prep/analysis.json	analyses."E1|GA".across.S.upper
+Fig3	a	E2_0.5|GA: mean of 6	0.1907408447023251	results/prep/analysis.json	analyses."E2_0.5|GA".across.S.mean
+Fig3	a	E2_0.5|GA: one-sided 95% upper	0.24148899830619863	results/prep/analysis.json	analyses."E2_0.5|GA".across.S.upper
+Fig3	a	E2_0.75|GA: mean of 6	0.10666419103378784	results/prep/analysis.json	analyses."E2_0.75|GA".across.S.mean
+Fig3	a	E2_0.75|GA: one-sided 95% upper	0.1640331468443907	results/prep/analysis.json	analyses."E2_0.75|GA".across.S.upper
+Fig3	a	E2_1.25|GA: mean of 6	0.02185334261585378	results/prep/analysis.json	analyses."E2_1.25|GA".across.S.mean
+Fig3	a	E2_1.25|GA: one-sided 95% upper	0.056674079264164526	results/prep/analysis.json	analyses."E2_1.25|GA".across.S.upper
+Fig3	a	E2_1.5|GA: mean of 6	0.06796801228842489	results/prep/analysis.json	analyses."E2_1.5|GA".across.S.mean
+Fig3	a	E2_1.5|GA: one-sided 95% upper	0.14691919731178454	results/prep/analysis.json	analyses."E2_1.5|GA".across.S.upper
+Fig3	a	E13_0.5|GA: mean of 6	0.24670840736640853	results/prep/analysis.json	analyses."E13_0.5|GA".across.S.mean
+Fig3	a	E13_0.5|GA: one-sided 95% upper	0.29107196574632616	results/prep/analysis.json	analyses."E13_0.5|GA".across.S.upper
+Fig3	a	E13_0.75|GA: mean of 6	0.08221755275884052	results/prep/analysis.json	analyses."E13_0.75|GA".across.S.mean
+Fig3	a	E13_0.75|GA: one-sided 95% upper	0.1162275699315593	results/prep/analysis.json	analyses."E13_0.75|GA".across.S.upper
+Fig3	a	E13_1.0|GA: mean of 6	0.04099318748496479	results/prep/analysis.json	analyses."E13_1.0|GA".across.S.mean
+Fig3	a	E13_1.0|GA: one-sided 95% upper	0.08967044219193387	results/prep/analysis.json	analyses."E13_1.0|GA".across.S.upper
+Fig3	a	E13_1.25|GA: mean of 6	0.032355252355379845	results/prep/analysis.json	analyses."E13_1.25|GA".across.S.mean
+Fig3	a	E13_1.25|GA: one-sided 95% upper	0.0956236905195477	results/prep/analysis.json	analyses."E13_1.25|GA".across.S.upper
+Fig3	a	E13_1.5|GA: mean of 6	0.05612027738688999	results/prep/analysis.json	analyses."E13_1.5|GA".across.S.mean
+Fig3	a	E13_1.5|GA: one-sided 95% upper	0.14858155041837856	results/prep/analysis.json	analyses."E13_1.5|GA".across.S.upper
+Fig3	a	E3_0.1|GA: mean of 6	0.07402883465661733	results/prep/analysis.json	analyses."E3_0.1|GA".across.S.mean
+Fig3	a	E3_0.1|GA: one-sided 95% upper	0.13341877878897918	results/prep/analysis.json	analyses."E3_0.1|GA".across.S.upper
+Fig3	a	E3_0.5|GA: mean of 6	0.0036909239357174896	results/prep/analysis.json	analyses."E3_0.5|GA".across.S.mean
+Fig3	a	E3_0.5|GA: one-sided 95% upper	0.053463968365427016	results/prep/analysis.json	analyses."E3_0.5|GA".across.S.upper
+Fig3	a	E4_0.9|GA: mean of 6	0.040145595021349754	results/prep/analysis.json	analyses."E4_0.9|GA".across.S.mean
+Fig3	a	E4_0.9|GA: one-sided 95% upper	0.11053184777241334	results/prep/analysis.json	analyses."E4_0.9|GA".across.S.upper
+Fig3	a	E4_0.8|GA: mean of 6	0.042345295044027516	results/prep/analysis.json	analyses."E4_0.8|GA".across.S.mean
+Fig3	a	E4_0.8|GA: one-sided 95% upper	0.11741126178358896	results/prep/analysis.json	analyses."E4_0.8|GA".across.S.upper
+Fig3	a	E5_0.25_label|GA: mean of 6	0.09733830114758668	results/prep/analysis.json	analyses."E5_0.25_label|GA".across.S.mean
+Fig3	a	E5_0.25_label|GA: one-sided 95% upper	0.16344558323586938	results/prep/analysis.json	analyses."E5_0.25_label|GA".across.S.upper
+Fig3	a	E5_0.25_gate|GA: mean of 6	0.04053244427972282	results/prep/analysis.json	analyses."E5_0.25_gate|GA".across.S.mean
+Fig3	a	E5_0.25_gate|GA: one-sided 95% upper	0.09122992217608838	results/prep/analysis.json	analyses."E5_0.25_gate|GA".across.S.upper
+Fig3	a	E5_0.5_label|GA: mean of 6	0.15469656522122313	results/prep/analysis.json	analyses."E5_0.5_label|GA".across.S.mean
+Fig3	a	E5_0.5_label|GA: one-sided 95% upper	0.2482376298990236	results/prep/analysis.json	analyses."E5_0.5_label|GA".across.S.upper
+Fig3	a	E5_0.5_gate|GA: mean of 6	0.027814457545317195	results/prep/analysis.json	analyses."E5_0.5_gate|GA".across.S.mean
+Fig3	a	E5_0.5_gate|GA: one-sided 95% upper	0.05642280396846017	results/prep/analysis.json	analyses."E5_0.5_gate|GA".across.S.upper
+Fig3	a	E11|GA: mean of 6	0.02308795709359295	results/prep/analysis.json	analyses."E11|GA".across.S.mean
+Fig3	a	E11|GA: one-sided 95% upper	0.05874453284414004	results/prep/analysis.json	analyses."E11|GA".across.S.upper
+Fig3	b	rule limit 1.0	1.0	code/protocol_b.py	rule P
+Fig3	b	E1|GA: mean of 6	0.15250250456173028	results/prep/analysis.json	analyses."E1|GA".across.P.mean
+Fig3	b	E1|GA: one-sided 95% upper	0.2252613264422575	results/prep/analysis.json	analyses."E1|GA".across.P.upper
+Fig3	b	E2_0.5|GA: mean of 6	0.12878590372106516	results/prep/analysis.json	analyses."E2_0.5|GA".across.P.mean
+Fig3	b	E2_0.5|GA: one-sided 95% upper	0.24972377111221836	results/prep/analysis.json	analyses."E2_0.5|GA".across.P.upper
+Fig3	b	E2_0.75|GA: mean of 6	0.13655105292971959	results/prep/analysis.json	analyses."E2_0.75|GA".across.P.mean
+Fig3	b	E2_0.75|GA: one-sided 95% upper	0.20780498115269713	results/prep/analysis.json	analyses."E2_0.75|GA".across.P.upper
+Fig3	b	E2_1.25|GA: mean of 6	0.25543581954563865	results/prep/analysis.json	analyses."E2_1.25|GA".across.P.mean
+Fig3	b	E2_1.25|GA: one-sided 95% upper	0.4556077345556736	results/prep/analysis.json	analyses."E2_1.25|GA".across.P.upper
+Fig3	b	E2_1.5|GA: mean of 6	0.2524625143033911	results/prep/analysis.json	analyses."E2_1.5|GA".across.P.mean
+Fig3	b	E2_1.5|GA: one-sided 95% upper	0.4668641851935159	results/prep/analysis.json	analyses."E2_1.5|GA".across.P.upper
+Fig3	b	E13_0.5|GA: mean of 6	0.09552985504437532	results/prep/analysis.json	analyses."E13_0.5|GA".across.P.mean
+Fig3	b	E13_0.5|GA: one-sided 95% upper	0.16176423214048274	results/prep/analysis.json	analyses."E13_0.5|GA".across.P.upper
+Fig3	b	E13_0.75|GA: mean of 6	0.11290777386232342	results/prep/analysis.json	analyses."E13_0.75|GA".across.P.mean
+Fig3	b	E13_0.75|GA: one-sided 95% upper	0.17697370110894164	results/prep/analysis.json	analyses."E13_0.75|GA".across.P.upper
+Fig3	b	E13_1.0|GA: mean of 6	0.15249942255652116	results/prep/analysis.json	analyses."E13_1.0|GA".across.P.mean
+Fig3	b	E13_1.0|GA: one-sided 95% upper	0.22525099769504647	results/prep/analysis.json	analyses."E13_1.0|GA".across.P.upper
+Fig3	b	E13_1.25|GA: mean of 6	0.20920403369549798	results/prep/analysis.json	analyses."E13_1.25|GA".across.P.mean
+Fig3	b	E13_1.25|GA: one-sided 95% upper	0.3251356738215032	results/prep/analysis.json	analyses."E13_1.25|GA".across.P.upper
+Fig3	b	E13_1.5|GA: mean of 6	0.2795638481050804	results/prep/analysis.json	analyses."E13_1.5|GA".across.P.mean
+Fig3	b	E13_1.5|GA: one-sided 95% upper	0.46851927132593846	results/prep/analysis.json	analyses."E13_1.5|GA".across.P.upper
+Fig3	b	E3_0.1|GA: mean of 6	0.19320910965024082	results/prep/analysis.json	analyses."E3_0.1|GA".across.P.mean
+Fig3	b	E3_0.1|GA: one-sided 95% upper	0.3540578465265968	results/prep/analysis.json	analyses."E3_0.1|GA".across.P.upper
+Fig3	b	E3_0.5|GA: mean of 6	0.10996221755940161	results/prep/analysis.json	analyses."E3_0.5|GA".across.P.mean
+Fig3	b	E3_0.5|GA: one-sided 95% upper	0.19386787480119774	results/prep/analysis.json	analyses."E3_0.5|GA".across.P.upper
+Fig3	b	E4_0.9|GA: mean of 6	0.16070432430145334	results/prep/analysis.json	analyses."E4_0.9|GA".across.P.mean
+Fig3	b	E4_0.9|GA: one-sided 95% upper	0.2759426127816997	results/prep/analysis.json	analyses."E4_0.9|GA".across.P.upper
+Fig3	b	E4_0.8|GA: mean of 6	0.14255693563427874	results/prep/analysis.json	analyses."E4_0.8|GA".across.P.mean
+Fig3	b	E4_0.8|GA: one-sided 95% upper	0.22399693271150212	results/prep/analysis.json	analyses."E4_0.8|GA".across.P.upper
+Fig3	b	E5_0.25_label|GA: mean of 6	0.14306264294736223	results/prep/analysis.json	analyses."E5_0.25_label|GA".across.P.mean
+Fig3	b	E5_0.25_label|GA: one-sided 95% upper	0.2164597719188917	results/prep/analysis.json	analyses."E5_0.25_label|GA".across.P.upper
+Fig3	b	E5_0.25_gate|GA: mean of 6	0.14939187850415112	results/prep/analysis.json	analyses."E5_0.25_gate|GA".across.P.mean
+Fig3	b	E5_0.25_gate|GA: one-sided 95% upper	0.2351126717987643	results/prep/analysis.json	analyses."E5_0.25_gate|GA".across.P.upper
+Fig3	b	E5_0.5_label|GA: mean of 6	0.14184062064798977	results/prep/analysis.json	analyses."E5_0.5_label|GA".across.P.mean
+Fig3	b	E5_0.5_label|GA: one-sided 95% upper	0.23563535380992529	results/prep/analysis.json	analyses."E5_0.5_label|GA".across.P.upper
+Fig3	b	E5_0.5_gate|GA: mean of 6	0.19375025174607388	results/prep/analysis.json	analyses."E5_0.5_gate|GA".across.P.mean
+Fig3	b	E5_0.5_gate|GA: one-sided 95% upper	0.38522947966683085	results/prep/analysis.json	analyses."E5_0.5_gate|GA".across.P.upper
+Fig3	b	E11|GA: mean of 6	0.14581097041689894	results/prep/analysis.json	analyses."E11|GA".across.P.mean
+Fig3	b	E11|GA: one-sided 95% upper	0.25727668399928677	results/prep/analysis.json	analyses."E11|GA".across.P.upper
+Fig4	a	E1|GA: e_S, mean over counted (bar)	0.04099199844125464	results/prep/analysis.json	analyses."E1|GA".across.S.mean
+Fig4	a	E1|GA: e_S, one-sided 95% upper (hatched)	0.08965912172173171	results/prep/analysis.json	analyses."E1|GA".across.S.upper
+Fig4	a	E1|GA: datasets in the mean	6	results/prep/analysis.json	analyses."E1|GA".across.datasets
+Fig4	a	E1|GA: in vivo e_S	0.01619003652460219	results/prep/analysis.json	analyses."E1|GA".datasets.invivo.e_S.value
+Fig4	a	E1|GA: in vivo e_S, 95% lower	-0.04033666056466134	results/prep/analysis.json	analyses."E1|GA".datasets.invivo.e_S.ci95[0]
+Fig4	a	E1|GA: in vivo e_S, 95% upper	0.07271673361386571	results/prep/analysis.json	analyses."E1|GA".datasets.invivo.e_S.ci95[1]
+Fig4	a	E1|GA: cytokine e_S	0.022884627626455746	results/prep/analysis.json	analyses."E1|GA".datasets.cytokine.e_S.value
+Fig4	a	E1|GA: cytokine e_S, 95% lower	-0.006714634824667935	results/prep/analysis.json	analyses."E1|GA".datasets.cytokine.e_S.ci95[0]
+Fig4	a	E1|GA: cytokine e_S, 95% upper	0.05248389007757943	results/prep/analysis.json	analyses."E1|GA".datasets.cytokine.e_S.ci95[1]
+Fig4	a	E1|GA: LSK e_S	-0.025934493810011047	results/prep/analysis.json	analyses."E1|GA".datasets.ctm_lsk.e_S.value
+Fig4	a	E1|GA: LSK e_S, 95% lower	-0.0662229087888189	results/prep/analysis.json	analyses."E1|GA".datasets.ctm_lsk.e_S.ci95[0]
+Fig4	a	E1|GA: LSK e_S, 95% upper	0.014353921168796795	results/prep/analysis.json	analyses."E1|GA".datasets.ctm_lsk.e_S.ci95[1]
+Fig4	a	E1|GA: iEP e_S	0.03520933519340364	results/prep/analysis.json	analyses."E1|GA".datasets.ctm_iep.e_S.value
+Fig4	a	E1|GA: iEP e_S, 95% lower	0.018805001102942517	results/prep/analysis.json	analyses."E1|GA".datasets.ctm_iep.e_S.ci95[0]
+Fig4	a	E1|GA: iEP e_S, 95% upper	0.051613669283864766	results/prep/analysis.json	analyses."E1|GA".datasets.ctm_iep.e_S.ci95[1]
+Fig4	a	E1|GA: CREST e_S	0.15056953986174496	results/prep/analysis.json	analyses."E1|GA".datasets.crest.e_S.value
+Fig4	a	E1|GA: CREST e_S, 95% lower	-0.008973864402681081	results/prep/analysis.json	analyses."E1|GA".datasets.crest.e_S.ci95[0]
+Fig4	a	E1|GA: CREST e_S, 95% upper	0.31011294412617096	results/prep/analysis.json	analyses."E1|GA".datasets.crest.e_S.ci95[1]
+Fig4	a	E1|GA: cord blood e_S	0.047032945251332337	results/prep/analysis.json	analyses."E1|GA".datasets.cordblood.e_S.value
+Fig4	a	E1|GA: cord blood e_S, 95% lower	-0.06339450333944131	results/prep/analysis.json	analyses."E1|GA".datasets.cordblood.e_S.ci95[0]
+Fig4	a	E1|GA: cord blood e_S, 95% upper	0.15746039384210597	results/prep/analysis.json	analyses."E1|GA".datasets.cordblood.e_S.ci95[1]
+Fig4	a	E1|GA: transplant e_S	0.06838020143291007	results/prep/analysis.json	analyses."E1|GA".datasets.rodriguez.e_S.value
+Fig4	a	E1|GA: transplant e_S, 95% lower	0.03715901961955926	results/prep/analysis.json	analyses."E1|GA".datasets.rodriguez.e_S.ci95[0]
+Fig4	a	E1|GA: transplant e_S, 95% upper	0.09960138324626089	results/prep/analysis.json	analyses."E1|GA".datasets.rodriguez.e_S.ci95[1]
+Fig4	a	E1|CR-CK: e_S, mean over counted (bar)	0.04396972506203081	results/prep/analysis.json	analyses."E1|CR-CK".across.S.mean
+Fig4	a	E1|CR-CK: e_S, one-sided 95% upper (hatched)	0.08298452382244273	results/prep/analysis.json	analyses."E1|CR-CK".across.S.upper
+Fig4	a	E1|CR-CK: datasets in the mean	6	results/prep/analysis.json	analyses."E1|CR-CK".across.datasets
+Fig4	a	E1|CR-CK: in vivo e_S	0.12947080138886008	results/prep/analysis.json	analyses."E1|CR-CK".datasets.invivo.e_S.value
+Fig4	a	E1|CR-CK: in vivo e_S, 95% lower	0.03345158598629672	results/prep/analysis.json	analyses."E1|CR-CK".datasets.invivo.e_S.ci95[0]
+Fig4	a	E1|CR-CK: in vivo e_S, 95% upper	0.22549001679142344	results/prep/analysis.json	analyses."E1|CR-CK".datasets.invivo.e_S.ci95[1]
+Fig4	a	E1|CR-CK: cytokine e_S	0.06450085523584739	results/prep/analysis.json	analyses."E1|CR-CK".datasets.cytokine.e_S.value
+Fig4	a	E1|CR-CK: cytokine e_S, 95% lower	0.024414318474579026	results/prep/analysis.json	analyses."E1|CR-CK".datasets.cytokine.e_S.ci95[0]
+Fig4	a	E1|CR-CK: cytokine e_S, 95% upper	0.10458739199711575	results/prep/analysis.json	analyses."E1|CR-CK".datasets.cytokine.e_S.ci95[1]
+Fig4	a	E1|CR-CK: LSK e_S	0.03505385045806731	results/prep/analysis.json	analyses."E1|CR-CK".datasets.ctm_lsk.e_S.value
+Fig4	a	E1|CR-CK: LSK e_S, 95% lower	-0.01869706348774891	results/prep/analysis.json	analyses."E1|CR-CK".datasets.ctm_lsk.e_S.ci95[0]
+Fig4	a	E1|CR-CK: LSK e_S, 95% upper	0.08880476440388353	results/prep/analysis.json	analyses."E1|CR-CK".datasets.ctm_lsk.e_S.ci95[1]
+Fig4	a	E1|CR-CK: iEP e_S	0.01687565534667543	results/prep/analysis.json	analyses."E1|CR-CK".datasets.ctm_iep.e_S.value
+Fig4	a	E1|CR-CK: iEP e_S, 95% lower	0.005812652643790607	results/prep/analysis.json	analyses."E1|CR-CK".datasets.ctm_iep.e_S.ci95[0]
+Fig4	a	E1|CR-CK: iEP e_S, 95% upper	0.027938658049560257	results/prep/analysis.json	analyses."E1|CR-CK".datasets.ctm_iep.e_S.ci95[1]
+Fig4	a	E1|CR-CK: CREST e_S	-0.002203452307401253	results/prep/analysis.json	analyses."E1|CR-CK".datasets.crest.e_S.value
+Fig4	a	E1|CR-CK: CREST e_S, 95% lower	-0.23343584203645845	results/prep/analysis.json	analyses."E1|CR-CK".datasets.crest.e_S.ci95[0]
+Fig4	a	E1|CR-CK: CREST e_S, 95% upper	0.22902893742165592	results/prep/analysis.json	analyses."E1|CR-CK".datasets.crest.e_S.ci95[1]
+Fig4	a	E1|CR-CK: cord blood e_S	0.020120640250135925	results/prep/analysis.json	analyses."E1|CR-CK".datasets.cordblood.e_S.value
+Fig4	a	E1|CR-CK: cord blood e_S, 95% lower	-0.04785344364221239	results/prep/analysis.json	analyses."E1|CR-CK".datasets.cordblood.e_S.ci95[0]
+Fig4	a	E1|CR-CK: cord blood e_S, 95% upper	0.08809472414248423	results/prep/analysis.json	analyses."E1|CR-CK".datasets.cordblood.e_S.ci95[1]
+Fig4	a	E1|CR-CK: transplant e_S	0.02786057007790197	results/prep/analysis.json	analyses."E1|CR-CK".datasets.rodriguez.e_S.value
+Fig4	a	E1|CR-CK: transplant e_S, 95% lower	0.013994979297269517	results/prep/analysis.json	analyses."E1|CR-CK".datasets.rodriguez.e_S.ci95[0]
+Fig4	a	E1|CR-CK: transplant e_S, 95% upper	0.04172616085853442	results/prep/analysis.json	analyses."E1|CR-CK".datasets.rodriguez.e_S.ci95[1]
+Fig4	a	E1|CR-PT: e_S, mean over counted (bar)	0.11078984137382179	results/prep/analysis.json	analyses."E1|CR-PT".across.S.mean
+Fig4	a	E1|CR-PT: e_S, one-sided 95% upper (hatched)	0.16989342294693727	results/prep/analysis.json	analyses."E1|CR-PT".across.S.upper
+Fig4	a	E1|CR-PT: datasets in the mean	5	results/prep/analysis.json	analyses."E1|CR-PT".across.datasets
+Fig4	a	E1|CR-PT: in vivo e_S	0.10216206174695584	results/prep/analysis.json	analyses."E1|CR-PT".datasets.invivo.e_S.value
+Fig4	a	E1|CR-PT: in vivo e_S, 95% lower	-0.05619402965161242	results/prep/analysis.json	analyses."E1|CR-PT".datasets.invivo.e_S.ci95[0]
+Fig4	a	E1|CR-PT: in vivo e_S, 95% upper	0.2605181531455241	results/prep/analysis.json	analyses."E1|CR-PT".datasets.invivo.e_S.ci95[1]
+Fig4	a	E1|CR-PT: cytokine e_S	0.20934182296236087	results/prep/analysis.json	analyses."E1|CR-PT".datasets.cytokine.e_S.value
+Fig4	a	E1|CR-PT: cytokine e_S, 95% lower	0.1388618037859174	results/prep/analysis.json	analyses."E1|CR-PT".datasets.cytokine.e_S.ci95[0]
+Fig4	a	E1|CR-PT: cytokine e_S, 95% upper	0.27982184213880434	results/prep/analysis.json	analyses."E1|CR-PT".datasets.cytokine.e_S.ci95[1]
+Fig4	a	E1|CR-PT: LSK e_S	0.041050390068485765	results/prep/analysis.json	analyses."E1|CR-PT".datasets.ctm_lsk.e_S.value
+Fig4	a	E1|CR-PT: LSK e_S, 95% lower	-0.023290881181649667	results/prep/analysis.json	analyses."E1|CR-PT".datasets.ctm_lsk.e_S.ci95[0]
+Fig4	a	E1|CR-PT: LSK e_S, 95% upper	0.1053916613186212	results/prep/analysis.json	analyses."E1|CR-PT".datasets.ctm_lsk.e_S.ci95[1]
+Fig4	a	E1|CR-PT: iEP e_S	0.11679567440782397	results/prep/analysis.json	analyses."E1|CR-PT".datasets.ctm_iep.e_S.value
+Fig4	a	E1|CR-PT: iEP e_S, 95% lower	0.08491779034064273	results/prep/analysis.json	analyses."E1|CR-PT".datasets.ctm_iep.e_S.ci95[0]
+Fig4	a	E1|CR-PT: iEP e_S, 95% upper	0.1486735584750052	results/prep/analysis.json	analyses."E1|CR-PT".datasets.ctm_iep.e_S.ci95[1]
+Fig4	a	E1|CR-PT: CREST e_S	0.02879789471474879	results/prep/analysis.json	analyses."E1|CR-PT".datasets.crest.e_S.value
+Fig4	a	E1|CR-PT: CREST e_S, 95% lower	-0.3613655927339701	results/prep/analysis.json	analyses."E1|CR-PT".datasets.crest.e_S.ci95[0]
+Fig4	a	E1|CR-PT: CREST e_S, 95% upper	0.41896138216346773	results/prep/analysis.json	analyses."E1|CR-PT".datasets.crest.e_S.ci95[1]
+Fig4	a	E1|CR-PT: cord blood e_S	0.08459925768348249	results/prep/analysis.json	analyses."E1|CR-PT".datasets.cordblood.e_S.value
+Fig4	a	E1|CR-PT: cord blood e_S, 95% lower	-0.016898377975680764	results/prep/analysis.json	analyses."E1|CR-PT".datasets.cordblood.e_S.ci95[0]
+Fig4	a	E1|CR-PT: cord blood e_S, 95% upper	0.18609689334264573	results/prep/analysis.json	analyses."E1|CR-PT".datasets.cordblood.e_S.ci95[1]
+Fig4	a	E1|CR-PT: transplant e_S	0.10539231467256138	results/prep/analysis.json	analyses."E1|CR-PT".datasets.rodriguez.e_S.value
+Fig4	a	E1|CR-PT: transplant e_S, 95% lower	0.028826570993805964	results/prep/analysis.json	analyses."E1|CR-PT".datasets.rodriguez.e_S.ci95[0]
+Fig4	a	E1|CR-PT: transplant e_S, 95% upper	0.1819580583513168	results/prep/analysis.json	analyses."E1|CR-PT".datasets.rodriguez.e_S.ci95[1]
+Fig4	a	rule limit 0.25	0.25	code/protocol_b.py	rule S
+Fig4	a	rule limit 0.5	0.5	code/protocol_b.py	rule S
+Fig4	a	E1|GA: q, mean over counted (bar)	0.15250250456173028	results/prep/analysis.json	analyses."E1|GA".across.P.mean
+Fig4	a	E1|GA: q, one-sided 95% upper (hatched)	0.2252613264422575	results/prep/analysis.json	analyses."E1|GA".across.P.upper
+Fig4	a	E1|GA: datasets in the mean	6	results/prep/analysis.json	analyses."E1|GA".across.datasets
+Fig4	a	E1|GA: in vivo q	0.17448090251781895	results/prep/analysis.json	analyses."E1|GA".datasets.invivo.q.value
+Fig4	a	E1|GA: in vivo q, 95% lower	0.11689132216024117	results/prep/analysis.json	analyses."E1|GA".datasets.invivo.q.ci95[0]
+Fig4	a	E1|GA: in vivo q, 95% upper	0.23207048287539672	results/prep/analysis.json	analyses."E1|GA".datasets.invivo.q.ci95[1]
+Fig4	a	E1|GA: cytokine q	0.10542381681315756	results/prep/analysis.json	analyses."E1|GA".datasets.cytokine.q.value
+Fig4	a	E1|GA: cytokine q, 95% lower	0.0730038494957112	results/prep/analysis.json	analyses."E1|GA".datasets.cytokine.q.ci95[0]
+Fig4	a	E1|GA: cytokine q, 95% upper	0.1378437841306039	results/prep/analysis.json	analyses."E1|GA".datasets.cytokine.q.ci95[1]
+Fig4	a	E1|GA: LSK q	0.1814719409791646	results/prep/analysis.json	analyses."E1|GA".datasets.ctm_lsk.q.value
+Fig4	a	E1|GA: LSK q, 95% lower	0.13462691635394358	results/prep/analysis.json	analyses."E1|GA".datasets.ctm_lsk.q.ci95[0]
+Fig4	a	E1|GA: LSK q, 95% upper	0.22831696560438564	results/prep/analysis.json	analyses."E1|GA".datasets.ctm_lsk.q.ci95[1]
+Fig4	a	E1|GA: iEP q	0.006642703640986549	results/prep/analysis.json	analyses."E1|GA".datasets.ctm_iep.q.value
+Fig4	a	E1|GA: iEP q, 95% lower	0.00112395439192323	results/prep/analysis.json	analyses."E1|GA".datasets.ctm_iep.q.ci95[0]
+Fig4	a	E1|GA: iEP q, 95% upper	0.012161452890049869	results/prep/analysis.json	analyses."E1|GA".datasets.ctm_iep.q.ci95[1]
+Fig4	a	E1|GA: CREST q	0.2694249950022212	results/prep/analysis.json	analyses."E1|GA".datasets.crest.q.value
+Fig4	a	E1|GA: CREST q, 95% lower	0.14907489832584425	results/prep/analysis.json	analyses."E1|GA".datasets.crest.q.ci95[0]
+Fig4	a	E1|GA: CREST q, 95% upper	0.3897750916785982	results/prep/analysis.json	analyses."E1|GA".datasets.crest.q.ci95[1]
+Fig4	a	E1|GA: cord blood q	0.17757066841703284	results/prep/analysis.json	analyses."E1|GA".datasets.cordblood.q.value
+Fig4	a	E1|GA: cord blood q, 95% lower	-0.08038089147377975	results/prep/analysis.json	analyses."E1|GA".datasets.cordblood.q.ci95[0]
+Fig4	a	E1|GA: cord blood q, 95% upper	0.4355222283078454	results/prep/analysis.json	analyses."E1|GA".datasets.cordblood.q.ci95[1]
+Fig4	a	E1|GA: transplant q	0.06024982195767707	results/prep/analysis.json	analyses."E1|GA".datasets.rodriguez.q.value
+Fig4	a	E1|GA: transplant q, 95% lower	0.04329620001194971	results/prep/analysis.json	analyses."E1|GA".datasets.rodriguez.q.ci95[0]
+Fig4	a	E1|GA: transplant q, 95% upper	0.07720344390340443	results/prep/analysis.json	analyses."E1|GA".datasets.rodriguez.q.ci95[1]
+Fig4	a	E1|CR-CK: q, mean over counted (bar)	0.19391787171434102	results/prep/analysis.json	analyses."E1|CR-CK".across.P.mean
+Fig4	a	E1|CR-CK: q, one-sided 95% upper (hatched)	0.39216953573935626	results/prep/analysis.json	analyses."E1|CR-CK".across.P.upper
+Fig4	a	E1|CR-CK: datasets in the mean	6	results/prep/analysis.json	analyses."E1|CR-CK".across.datasets
+Fig4	a	E1|CR-CK: in vivo q	0.23915793790771037	results/prep/analysis.json	analyses."E1|CR-CK".datasets.invivo.q.value
+Fig4	a	E1|CR-CK: in vivo q, 95% lower	0.1503894931276642	results/prep/analysis.json	analyses."E1|CR-CK".datasets.invivo.q.ci95[0]
+Fig4	a	E1|CR-CK: in vivo q, 95% upper	0.32792638268775653	results/prep/analysis.json	analyses."E1|CR-CK".datasets.invivo.q.ci95[1]
+Fig4	a	E1|CR-CK: cytokine q	0.10936238795800936	results/prep/analysis.json	analyses."E1|CR-CK".datasets.cytokine.q.value
+Fig4	a	E1|CR-CK: cytokine q, 95% lower	0.0738449878351162	results/prep/analysis.json	analyses."E1|CR-CK".datasets.cytokine.q.ci95[0]
+Fig4	a	E1|CR-CK: cytokine q, 95% upper	0.14487978808090252	results/prep/analysis.json	analyses."E1|CR-CK".datasets.cytokine.q.ci95[1]
+Fig4	a	E1|CR-CK: LSK q	0.20627847382625358	results/prep/analysis.json	analyses."E1|CR-CK".datasets.ctm_lsk.q.value
+Fig4	a	E1|CR-CK: LSK q, 95% lower	0.13730732287951278	results/prep/analysis.json	analyses."E1|CR-CK".datasets.ctm_lsk.q.ci95[0]
+Fig4	a	E1|CR-CK: LSK q, 95% upper	0.2752496247729944	results/prep/analysis.json	analyses."E1|CR-CK".datasets.ctm_lsk.q.ci95[1]
+Fig4	a	E1|CR-CK: iEP q	0.0062360520588605065	results/prep/analysis.json	analyses."E1|CR-CK".datasets.ctm_iep.q.value
+Fig4	a	E1|CR-CK: iEP q, 95% lower	0.0015609420294887006	results/prep/analysis.json	analyses."E1|CR-CK".datasets.ctm_iep.q.ci95[0]
+Fig4	a	E1|CR-CK: iEP q, 95% upper	0.010911162088232312	results/prep/analysis.json	analyses."E1|CR-CK".datasets.ctm_iep.q.ci95[1]
+Fig4	a	E1|CR-CK: CREST q	0.6349902683881117	results/prep/analysis.json	analyses."E1|CR-CK".datasets.crest.q.value
+Fig4	a	E1|CR-CK: CREST q, 95% lower	0.04628185502348581	results/prep/analysis.json	analyses."E1|CR-CK".datasets.crest.q.ci95[0]
+Fig4	a	E1|CR-CK: CREST q, 95% upper	1.2236986817527375	results/prep/analysis.json	analyses."E1|CR-CK".datasets.crest.q.ci95[1]
+Fig4	a	E1|CR-CK: cord blood q	-0.03251788985289954	results/prep/analysis.json	analyses."E1|CR-CK".datasets.cordblood.q.value
+Fig4	a	E1|CR-CK: cord blood q, 95% lower	-0.068414605606199	results/prep/analysis.json	analyses."E1|CR-CK".datasets.cordblood.q.ci95[0]
+Fig4	a	E1|CR-CK: cord blood q, 95% upper	0.0033788259003999233	results/prep/analysis.json	analyses."E1|CR-CK".datasets.cordblood.q.ci95[1]
+Fig4	a	E1|CR-CK: transplant q	0.07723852060921615	results/prep/analysis.json	analyses."E1|CR-CK".datasets.rodriguez.q.value
+Fig4	a	E1|CR-CK: transplant q, 95% lower	0.059531984010075936	results/prep/analysis.json	analyses."E1|CR-CK".datasets.rodriguez.q.ci95[0]
+Fig4	a	E1|CR-CK: transplant q, 95% upper	0.09494505720835637	results/prep/analysis.json	analyses."E1|CR-CK".datasets.rodriguez.q.ci95[1]
+Fig4	a	E1|CR-PT: q, mean over counted (bar)	0.10947043557610234	results/prep/analysis.json	analyses."E1|CR-PT".across.P.mean
+Fig4	a	E1|CR-PT: q, one-sided 95% upper (hatched)	0.19654014979512507	results/prep/analysis.json	analyses."E1|CR-PT".across.P.upper
+Fig4	a	E1|CR-PT: datasets in the mean	5	results/prep/analysis.json	analyses."E1|CR-PT".across.datasets
+Fig4	a	E1|CR-PT: in vivo q	0.23210613978509959	results/prep/analysis.json	analyses."E1|CR-PT".datasets.invivo.q.value
+Fig4	a	E1|CR-PT: in vivo q, 95% lower	0.10613476117702889	results/prep/analysis.json	analyses."E1|CR-PT".datasets.invivo.q.ci95[0]
+Fig4	a	E1|CR-PT: in vivo q, 95% upper	0.35807751839317026	results/prep/analysis.json	analyses."E1|CR-PT".datasets.invivo.q.ci95[1]
+Fig4	a	E1|CR-PT: cytokine q	0.0981369686455595	results/prep/analysis.json	analyses."E1|CR-PT".datasets.cytokine.q.value
+Fig4	a	E1|CR-PT: cytokine q, 95% lower	0.06302548530932302	results/prep/analysis.json	analyses."E1|CR-PT".datasets.cytokine.q.ci95[0]
+Fig4	a	E1|CR-PT: cytokine q, 95% upper	0.13324845198179597	results/prep/analysis.json	analyses."E1|CR-PT".datasets.cytokine.q.ci95[1]
+Fig4	a	E1|CR-PT: LSK q	0.16873052958904322	results/prep/analysis.json	analyses."E1|CR-PT".datasets.ctm_lsk.q.value
+Fig4	a	E1|CR-PT: LSK q, 95% lower	0.1014463936449732	results/prep/analysis.json	analyses."E1|CR-PT".datasets.ctm_lsk.q.ci95[0]
+Fig4	a	E1|CR-PT: LSK q, 95% upper	0.23601466553311323	results/prep/analysis.json	analyses."E1|CR-PT".datasets.ctm_lsk.q.ci95[1]
+Fig4	a	E1|CR-PT: iEP q	0.0159267935255095	results/prep/analysis.json	analyses."E1|CR-PT".datasets.ctm_iep.q.value
+Fig4	a	E1|CR-PT: iEP q, 95% lower	0.0026972766590941267	results/prep/analysis.json	analyses."E1|CR-PT".datasets.ctm_iep.q.ci95[0]
+Fig4	a	E1|CR-PT: iEP q, 95% upper	0.029156310391924872	results/prep/analysis.json	analyses."E1|CR-PT".datasets.ctm_iep.q.ci95[1]
+Fig4	a	E1|CR-PT: CREST q	0.42712917573334264	results/prep/analysis.json	analyses."E1|CR-PT".datasets.crest.q.value
+Fig4	a	E1|CR-PT: CREST q, 95% lower	0.18620106403865852	results/prep/analysis.json	analyses."E1|CR-PT".datasets.crest.q.ci95[0]
+Fig4	a	E1|CR-PT: CREST q, 95% upper	0.6680572874280267	results/prep/analysis.json	analyses."E1|CR-PT".datasets.crest.q.ci95[1]
+Fig4	a	E1|CR-PT: cord blood q	0.03245174633529985	results/prep/analysis.json	analyses."E1|CR-PT".datasets.cordblood.q.value
+Fig4	a	E1|CR-PT: cord blood q, 95% lower	-0.03246044881348524	results/prep/analysis.json	analyses."E1|CR-PT".datasets.cordblood.q.ci95[0]
+Fig4	a	E1|CR-PT: cord blood q, 95% upper	0.09736394148408493	results/prep/analysis.json	analyses."E1|CR-PT".datasets.cordblood.q.ci95[1]
+Fig4	a	E1|CR-PT: transplant q	0.13679739678416514	results/prep/analysis.json	analyses."E1|CR-PT".datasets.rodriguez.q.value
+Fig4	a	E1|CR-PT: transplant q, 95% lower	0.10056596576264164	results/prep/analysis.json	analyses."E1|CR-PT".datasets.rodriguez.q.ci95[0]
+Fig4	a	E1|CR-PT: transplant q, 95% upper	0.17302882780568862	results/prep/analysis.json	analyses."E1|CR-PT".datasets.rodriguez.q.ci95[1]
+Fig4	a	rule limit 1.0	1.0	code/protocol_b.py	rule P
+Fig4	b	E9_pca|GA: e_S, mean over counted (bar)	1.0474336591272435	results/prep/analysis.json	analyses."E9_pca|GA".across.S.mean
+Fig4	b	E9_pca|GA: e_S, one-sided 95% upper (hatched)	1.1275172291622633	results/prep/analysis.json	analyses."E9_pca|GA".across.S.upper
+Fig4	b	E9_pca|GA: datasets in the mean	6	results/prep/analysis.json	analyses."E9_pca|GA".across.datasets
+Fig4	b	E9_pca|GA: in vivo e_S	0.998451783452862	results/prep/analysis.json	analyses."E9_pca|GA".datasets.invivo.e_S.value
+Fig4	b	E9_pca|GA: in vivo e_S, 95% lower	0.9532065944770999	results/prep/analysis.json	analyses."E9_pca|GA".datasets.invivo.e_S.ci95[0]
+Fig4	b	E9_pca|GA: in vivo e_S, 95% upper	1.043696972428624	results/prep/analysis.json	analyses."E9_pca|GA".datasets.invivo.e_S.ci95[1]
+Fig4	b	E9_pca|GA: cytokine e_S	0.9597635106988005	results/prep/analysis.json	analyses."E9_pca|GA".datasets.cytokine.e_S.value
+Fig4	b	E9_pca|GA: cytokine e_S, 95% lower	0.937683697390514	results/prep/analysis.json	analyses."E9_pca|GA".datasets.cytokine.e_S.ci95[0]
+Fig4	b	E9_pca|GA: cytokine e_S, 95% upper	0.981843324007087	results/prep/analysis.json	analyses."E9_pca|GA".datasets.cytokine.e_S.ci95[1]
+Fig4	b	E9_pca|GA: LSK e_S	1.0340053456824803	results/prep/analysis.json	analyses."E9_pca|GA".datasets.ctm_lsk.e_S.value
+Fig4	b	E9_pca|GA: LSK e_S, 95% lower	1.0076703001103573	results/prep/analysis.json	analyses."E9_pca|GA".datasets.ctm_lsk.e_S.ci95[0]
+Fig4	b	E9_pca|GA: LSK e_S, 95% upper	1.0603403912546032	results/prep/analysis.json	analyses."E9_pca|GA".datasets.ctm_lsk.e_S.ci95[1]
+Fig4	b	E9_pca|GA: iEP e_S	1.1298995162092613	results/prep/analysis.json	analyses."E9_pca|GA".datasets.ctm_iep.e_S.value
+Fig4	b	E9_pca|GA: iEP e_S, 95% lower	1.1105530329528708	results/prep/analysis.json	analyses."E9_pca|GA".datasets.ctm_iep.e_S.ci95[0]
+Fig4	b	E9_pca|GA: iEP e_S, 95% upper	1.1492459994656519	results/prep/analysis.json	analyses."E9_pca|GA".datasets.ctm_iep.e_S.ci95[1]
+Fig4	b	E9_pca|GA: CREST e_S	1.1996311809217233	results/prep/analysis.json	analyses."E9_pca|GA".datasets.crest.e_S.value
+Fig4	b	E9_pca|GA: CREST e_S, 95% lower	1.0837389455420667	results/prep/analysis.json	analyses."E9_pca|GA".datasets.crest.e_S.ci95[0]
+Fig4	b	E9_pca|GA: CREST e_S, 95% upper	1.3155234163013798	results/prep/analysis.json	analyses."E9_pca|GA".datasets.crest.e_S.ci95[1]
+Fig4	b	E9_pca|GA: cord blood e_S	0.9628506177983347	results/prep/analysis.json	analyses."E9_pca|GA".datasets.cordblood.e_S.value
+Fig4	b	E9_pca|GA: cord blood e_S, 95% lower	0.8748852525668869	results/prep/analysis.json	analyses."E9_pca|GA".datasets.cordblood.e_S.ci95[0]
+Fig4	b	E9_pca|GA: cord blood e_S, 95% upper	1.0508159830297825	results/prep/analysis.json	analyses."E9_pca|GA".datasets.cordblood.e_S.ci95[1]
+Fig4	b	E9_pca|GA: transplant e_S	1.2428700211148347	results/prep/analysis.json	analyses."E9_pca|GA".datasets.rodriguez.e_S.value
+Fig4	b	E9_pca|GA: transplant e_S, 95% lower	1.1874499940316499	results/prep/analysis.json	analyses."E9_pca|GA".datasets.rodriguez.e_S.ci95[0]
+Fig4	b	E9_pca|GA: transplant e_S, 95% upper	1.2982900481980195	results/prep/analysis.json	analyses."E9_pca|GA".datasets.rodriguez.e_S.ci95[1]
+Fig4	b	E9_lists|GA: e_S, mean over counted (bar)	1.762772757495701	results/prep/analysis.json	analyses."E9_lists|GA".across.S.mean
+Fig4	b	E9_lists|GA: e_S, one-sided 95% upper (hatched)	2.2968523827977725	results/prep/analysis.json	analyses."E9_lists|GA".across.S.upper
+Fig4	b	E9_lists|GA: datasets in the mean	6	results/prep/analysis.json	analyses."E9_lists|GA".across.datasets
+Fig4	b	E9_lists|GA: in vivo e_S	1.7560037549531147	results/prep/analysis.json	analyses."E9_lists|GA".datasets.invivo.e_S.value
+Fig4	b	E9_lists|GA: in vivo e_S, 95% lower	1.700282599536218	results/prep/analysis.json	analyses."E9_lists|GA".datasets.invivo.e_S.ci95[0]
+Fig4	b	E9_lists|GA: in vivo e_S, 95% upper	1.8117249103700113	results/prep/analysis.json	analyses."E9_lists|GA".datasets.invivo.e_S.ci95[1]
+Fig4	b	E9_lists|GA: cytokine e_S	2.0010092167037015	results/prep/analysis.json	analyses."E9_lists|GA".datasets.cytokine.e_S.value
+Fig4	b	E9_lists|GA: cytokine e_S, 95% lower	1.9317072145180711	results/prep/analysis.json	analyses."E9_lists|GA".datasets.cytokine.e_S.ci95[0]
+Fig4	b	E9_lists|GA: cytokine e_S, 95% upper	2.070311218889332	results/prep/analysis.json	analyses."E9_lists|GA".datasets.cytokine.e_S.ci95[1]
+Fig4	b	E9_lists|GA: LSK e_S	1.5770161974373311	results/prep/analysis.json	analyses."E9_lists|GA".datasets.ctm_lsk.e_S.value
+Fig4	b	E9_lists|GA: LSK e_S, 95% lower	1.490530814792217	results/prep/analysis.json	analyses."E9_lists|GA".datasets.ctm_lsk.e_S.ci95[0]
+Fig4	b	E9_lists|GA: LSK e_S, 95% upper	1.6635015800824453	results/prep/analysis.json	analyses."E9_lists|GA".datasets.ctm_lsk.e_S.ci95[1]
+Fig4	b	E9_lists|GA: iEP e_S	1.1910135080124549	results/prep/analysis.json	analyses."E9_lists|GA".datasets.ctm_iep.e_S.value
+Fig4	b	E9_lists|GA: iEP e_S, 95% lower	1.169962883400835	results/prep/analysis.json	analyses."E9_lists|GA".datasets.ctm_iep.e_S.ci95[0]
+Fig4	b	E9_lists|GA: iEP e_S, 95% upper	1.2120641326240746	results/prep/analysis.json	analyses."E9_lists|GA".datasets.ctm_iep.e_S.ci95[1]
+Fig4	b	E9_lists|GA: CREST e_S	1.145202115455803	results/prep/analysis.json	analyses."E9_lists|GA".datasets.crest.e_S.value
+Fig4	b	E9_lists|GA: CREST e_S, 95% lower	1.0063054282625303	results/prep/analysis.json	analyses."E9_lists|GA".datasets.crest.e_S.ci95[0]
+Fig4	b	E9_lists|GA: CREST e_S, 95% upper	1.2840988026490756	results/prep/analysis.json	analyses."E9_lists|GA".datasets.crest.e_S.ci95[1]
+Fig4	b	E9_lists|GA: cord blood e_S	2.906391752411802	results/prep/analysis.json	analyses."E9_lists|GA".datasets.cordblood.e_S.value
+Fig4	b	E9_lists|GA: cord blood e_S, 95% lower	2.448615489087961	results/prep/analysis.json	analyses."E9_lists|GA".datasets.cordblood.e_S.ci95[0]
+Fig4	b	E9_lists|GA: cord blood e_S, 95% upper	3.364168015735643	results/prep/analysis.json	analyses."E9_lists|GA".datasets.cordblood.e_S.ci95[1]
+Fig4	b	E9_lists|GA: transplant e_S	1.4025939645919716	results/prep/analysis.json	analyses."E9_lists|GA".datasets.rodriguez.e_S.value
+Fig4	b	E9_lists|GA: transplant e_S, 95% lower	1.3771879546197752	results/prep/analysis.json	analyses."E9_lists|GA".datasets.rodriguez.e_S.ci95[0]
+Fig4	b	E9_lists|GA: transplant e_S, 95% upper	1.427999974564168	results/prep/analysis.json	analyses."E9_lists|GA".datasets.rodriguez.e_S.ci95[1]
+Fig4	b	E12_pca_lists|GA: e_S, mean over counted (bar)	1.8223779048180342	results/prep/analysis.json	analyses."E12_pca_lists|GA".across.S.mean
+Fig4	b	E12_pca_lists|GA: e_S, one-sided 95% upper (hatched)	2.30225893679213	results/prep/analysis.json	analyses."E12_pca_lists|GA".across.S.upper
+Fig4	b	E12_pca_lists|GA: datasets in the mean	6	results/prep/analysis.json	analyses."E12_pca_lists|GA".across.datasets
+Fig4	b	E12_pca_lists|GA: in vivo e_S	1.7854506535144532	results/prep/analysis.json	analyses."E12_pca_lists|GA".datasets.invivo.e_S.value
+Fig4	b	E12_pca_lists|GA: in vivo e_S, 95% lower	1.7356036941740767	results/prep/analysis.json	analyses."E12_pca_lists|GA".datasets.invivo.e_S.ci95[0]
+Fig4	b	E12_pca_lists|GA: in vivo e_S, 95% upper	1.8352976128548297	results/prep/analysis.json	analyses."E12_pca_lists|GA".datasets.invivo.e_S.ci95[1]
+Fig4	b	E12_pca_lists|GA: cytokine e_S	1.9085171326340873	results/prep/analysis.json	analyses."E12_pca_lists|GA".datasets.cytokine.e_S.value
+Fig4	b	E12_pca_lists|GA: cytokine e_S, 95% lower	1.8414233939188716	results/prep/analysis.json	analyses."E12_pca_lists|GA".datasets.cytokine.e_S.ci95[0]
+Fig4	b	E12_pca_lists|GA: cytokine e_S, 95% upper	1.975610871349303	results/prep/analysis.json	analyses."E12_pca_lists|GA".datasets.cytokine.e_S.ci95[1]
+Fig4	b	E12_pca_lists|GA: LSK e_S	1.6488743471540988	results/prep/analysis.json	analyses."E12_pca_lists|GA".datasets.ctm_lsk.e_S.value
+Fig4	b	E12_pca_lists|GA: LSK e_S, 95% lower	1.5558987194766565	results/prep/analysis.json	analyses."E12_pca_lists|GA".datasets.ctm_lsk.e_S.ci95[0]
+Fig4	b	E12_pca_lists|GA: LSK e_S, 95% upper	1.741849974831541	results/prep/analysis.json	analyses."E12_pca_lists|GA".datasets.ctm_lsk.e_S.ci95[1]
+Fig4	b	E12_pca_lists|GA: iEP e_S	1.3111568835128915	results/prep/analysis.json	analyses."E12_pca_lists|GA".datasets.ctm_iep.e_S.value
+Fig4	b	E12_pca_lists|GA: iEP e_S, 95% lower	1.272458942937652	results/prep/analysis.json	analyses."E12_pca_lists|GA".datasets.ctm_iep.e_S.ci95[0]
+Fig4	b	E12_pca_lists|GA: iEP e_S, 95% upper	1.349854824088131	results/prep/analysis.json	analyses."E12_pca_lists|GA".datasets.ctm_iep.e_S.ci95[1]
+Fig4	b	E12_pca_lists|GA: CREST e_S	1.3657728178696982	results/prep/analysis.json	analyses."E12_pca_lists|GA".datasets.crest.e_S.value
+Fig4	b	E12_pca_lists|GA: CREST e_S, 95% lower	1.211273483762671	results/prep/analysis.json	analyses."E12_pca_lists|GA".datasets.crest.e_S.ci95[0]
+Fig4	b	E12_pca_lists|GA: CREST e_S, 95% upper	1.5202721519767253	results/prep/analysis.json	analyses."E12_pca_lists|GA".datasets.crest.e_S.ci95[1]
+Fig4	b	E12_pca_lists|GA: cord blood e_S	2.9144955942229758	results/prep/analysis.json	analyses."E12_pca_lists|GA".datasets.cordblood.e_S.value
+Fig4	b	E12_pca_lists|GA: cord blood e_S, 95% lower	2.336697142538068	results/prep/analysis.json	analyses."E12_pca_lists|GA".datasets.cordblood.e_S.ci95[0]
+Fig4	b	E12_pca_lists|GA: cord blood e_S, 95% upper	3.4922940459078835	results/prep/analysis.json	analyses."E12_pca_lists|GA".datasets.cordblood.e_S.ci95[1]
+Fig4	b	E12_pca_lists|GA: transplant e_S	1.6127077963670773	results/prep/analysis.json	analyses."E12_pca_lists|GA".datasets.rodriguez.e_S.value
+Fig4	b	E12_pca_lists|GA: transplant e_S, 95% lower	1.5485931335678547	results/prep/analysis.json	analyses."E12_pca_lists|GA".datasets.rodriguez.e_S.ci95[0]
+Fig4	b	E12_pca_lists|GA: transplant e_S, 95% upper	1.6768224591663	results/prep/analysis.json	analyses."E12_pca_lists|GA".datasets.rodriguez.e_S.ci95[1]
+Fig4	b	E9_walk|GA: e_S, mean over counted (bar)	0.18433027334426447	results/prep/analysis.json	analyses."E9_walk|GA".across.S.mean
+Fig4	b	E9_walk|GA: e_S, one-sided 95% upper (hatched)	0.3319044108200908	results/prep/analysis.json	analyses."E9_walk|GA".across.S.upper
+Fig4	b	E9_walk|GA: datasets in the mean	6	results/prep/analysis.json	analyses."E9_walk|GA".across.datasets
+Fig4	b	E9_walk|GA: in vivo e_S	0.4501034719880967	results/prep/analysis.json	analyses."E9_walk|GA".datasets.invivo.e_S.value
+Fig4	b	E9_walk|GA: in vivo e_S, 95% lower	0.3095678879408888	results/prep/analysis.json	analyses."E9_walk|GA".datasets.invivo.e_S.ci95[0]
+Fig4	b	E9_walk|GA: in vivo e_S, 95% upper	0.5906390560353045	results/prep/analysis.json	analyses."E9_walk|GA".datasets.invivo.e_S.ci95[1]
+Fig4	b	E9_walk|GA: cytokine e_S	0.18980585876843994	results/prep/analysis.json	analyses."E9_walk|GA".datasets.cytokine.e_S.value
+Fig4	b	E9_walk|GA: cytokine e_S, 95% lower	0.1345654050503853	results/prep/analysis.json	analyses."E9_walk|GA".datasets.cytokine.e_S.ci95[0]
+Fig4	b	E9_walk|GA: cytokine e_S, 95% upper	0.24504631248649458	results/prep/analysis.json	analyses."E9_walk|GA".datasets.cytokine.e_S.ci95[1]
+Fig4	b	E9_walk|GA: LSK e_S	0.09725031851889919	results/prep/analysis.json	analyses."E9_walk|GA".datasets.ctm_lsk.e_S.value
+Fig4	b	E9_walk|GA: LSK e_S, 95% lower	0.03585735029898161	results/prep/analysis.json	analyses."E9_walk|GA".datasets.ctm_lsk.e_S.ci95[0]
+Fig4	b	E9_walk|GA: LSK e_S, 95% upper	0.15864328673881678	results/prep/analysis.json	analyses."E9_walk|GA".datasets.ctm_lsk.e_S.ci95[1]
+Fig4	b	E9_walk|GA: iEP e_S	0.0018593933669931303	results/prep/analysis.json	analyses."E9_walk|GA".datasets.ctm_iep.e_S.value
+Fig4	b	E9_walk|GA: iEP e_S, 95% lower	-0.001739058021835005	results/prep/analysis.json	analyses."E9_walk|GA".datasets.ctm_iep.e_S.ci95[0]
+Fig4	b	E9_walk|GA: iEP e_S, 95% upper	0.005457844755821266	results/prep/analysis.json	analyses."E9_walk|GA".datasets.ctm_iep.e_S.ci95[1]
+Fig4	b	E9_walk|GA: CREST e_S	0.340580173872738	results/prep/analysis.json	analyses."E9_walk|GA".datasets.crest.e_S.value
+Fig4	b	E9_walk|GA: CREST e_S, 95% lower	0.1328124921469407	results/prep/analysis.json	analyses."E9_walk|GA".datasets.crest.e_S.ci95[0]
+Fig4	b	E9_walk|GA: CREST e_S, 95% upper	0.5483478555985353	results/prep/analysis.json	analyses."E9_walk|GA".datasets.crest.e_S.ci95[1]
+Fig4	b	E9_walk|GA: cord blood e_S	0.026382423550419695	results/prep/analysis.json	analyses."E9_walk|GA".datasets.cordblood.e_S.value
+Fig4	b	E9_walk|GA: cord blood e_S, 95% lower	-0.10022464669306164	results/prep/analysis.json	analyses."E9_walk|GA".datasets.cordblood.e_S.ci95[0]
+Fig4	b	E9_walk|GA: cord blood e_S, 95% upper	0.15298949379390103	results/prep/analysis.json	analyses."E9_walk|GA".datasets.cordblood.e_S.ci95[1]
+Fig4	b	E9_walk|GA: transplant e_S	0.06301926087300119	results/prep/analysis.json	analyses."E9_walk|GA".datasets.rodriguez.e_S.value
+Fig4	b	E9_walk|GA: transplant e_S, 95% lower	0.028271659749646433	results/prep/analysis.json	analyses."E9_walk|GA".datasets.rodriguez.e_S.ci95[0]
+Fig4	b	E9_walk|GA: transplant e_S, 95% upper	0.09776686199635595	results/prep/analysis.json	analyses."E9_walk|GA".datasets.rodriguez.e_S.ci95[1]
+Fig4	b	E12_walk_pca|GA: e_S, mean over counted (bar)	0.08867547203799707	results/prep/analysis.json	analyses."E12_walk_pca|GA".across.S.mean
+Fig4	b	E12_walk_pca|GA: e_S, one-sided 95% upper (hatched)	0.16706920687642407	results/prep/analysis.json	analyses."E12_walk_pca|GA".across.S.upper
+Fig4	b	E12_walk_pca|GA: datasets in the mean	6	results/prep/analysis.json	analyses."E12_walk_pca|GA".across.datasets
+Fig4	b	E12_walk_pca|GA: in vivo e_S	0.2734351086228844	results/prep/analysis.json	analyses."E12_walk_pca|GA".datasets.invivo.e_S.value
+Fig4	b	E12_walk_pca|GA: in vivo e_S, 95% lower	0.1523807056135913	results/prep/analysis.json	analyses."E12_walk_pca|GA".datasets.invivo.e_S.ci95[0]
+Fig4	b	E12_walk_pca|GA: in vivo e_S, 95% upper	0.3944895116321775	results/prep/analysis.json	analyses."E12_walk_pca|GA".datasets.invivo.e_S.ci95[1]
+Fig4	b	E12_walk_pca|GA: cytokine e_S	0.08638931954416446	results/prep/analysis.json	analyses."E12_walk_pca|GA".datasets.cytokine.e_S.value
+Fig4	b	E12_walk_pca|GA: cytokine e_S, 95% lower	0.04637345044706932	results/prep/analysis.json	analyses."E12_walk_pca|GA".datasets.cytokine.e_S.ci95[0]
+Fig4	b	E12_walk_pca|GA: cytokine e_S, 95% upper	0.1264051886412596	results/prep/analysis.json	analyses."E12_walk_pca|GA".datasets.cytokine.e_S.ci95[1]
+Fig4	b	E12_walk_pca|GA: LSK e_S	0.046115311743494515	results/prep/analysis.json	analyses."E12_walk_pca|GA".datasets.ctm_lsk.e_S.value
+Fig4	b	E12_walk_pca|GA: LSK e_S, 95% lower	-0.004909825465843752	results/prep/analysis.json	analyses."E12_walk_pca|GA".datasets.ctm_lsk.e_S.ci95[0]
+Fig4	b	E12_walk_pca|GA: LSK e_S, 95% upper	0.09714044895283278	results/prep/analysis.json	analyses."E12_walk_pca|GA".datasets.ctm_lsk.e_S.ci95[1]
+Fig4	b	E12_walk_pca|GA: iEP e_S	0.009530953032330687	results/prep/analysis.json	analyses."E12_walk_pca|GA".datasets.ctm_iep.e_S.value
+Fig4	b	E12_walk_pca|GA: iEP e_S, 95% lower	0.0013608509368355105	results/prep/analysis.json	analyses."E12_walk_pca|GA".datasets.ctm_iep.e_S.ci95[0]
+Fig4	b	E12_walk_pca|GA: iEP e_S, 95% upper	0.01770105512782586	results/prep/analysis.json	analyses."E12_walk_pca|GA".datasets.ctm_iep.e_S.ci95[1]
+Fig4	b	E12_walk_pca|GA: CREST e_S	0.08420419419331623	results/prep/analysis.json	analyses."E12_walk_pca|GA".datasets.crest.e_S.value
+Fig4	b	E12_walk_pca|GA: CREST e_S, 95% lower	-0.14483302643545098	results/prep/analysis.json	analyses."E12_walk_pca|GA".datasets.crest.e_S.ci95[0]
+Fig4	b	E12_walk_pca|GA: CREST e_S, 95% upper	0.31324141482208345	results/prep/analysis.json	analyses."E12_walk_pca|GA".datasets.crest.e_S.ci95[1]
+Fig4	b	E12_walk_pca|GA: cord blood e_S	0.03237794509179203	results/prep/analysis.json	analyses."E12_walk_pca|GA".datasets.cordblood.e_S.value
+Fig4	b	E12_walk_pca|GA: cord blood e_S, 95% lower	-0.08544825885667343	results/prep/analysis.json	analyses."E12_walk_pca|GA".datasets.cordblood.e_S.ci95[0]
+Fig4	b	E12_walk_pca|GA: cord blood e_S, 95% upper	0.15020414904025747	results/prep/analysis.json	analyses."E12_walk_pca|GA".datasets.cordblood.e_S.ci95[1]
+Fig4	b	E12_walk_pca|GA: transplant e_S	0.021385467882920613	results/prep/analysis.json	analyses."E12_walk_pca|GA".datasets.rodriguez.e_S.value
+Fig4	b	E12_walk_pca|GA: transplant e_S, 95% lower	0.008272209282237021	results/prep/analysis.json	analyses."E12_walk_pca|GA".datasets.rodriguez.e_S.ci95[0]
+Fig4	b	E12_walk_pca|GA: transplant e_S, 95% upper	0.034498726483604206	results/prep/analysis.json	analyses."E12_walk_pca|GA".datasets.rodriguez.e_S.ci95[1]
+Fig4	b	E12_walk_lists|GA: e_S, mean over counted (bar)	0.09162796817243672	results/prep/analysis.json	analyses."E12_walk_lists|GA".across.S.mean
+Fig4	b	E12_walk_lists|GA: e_S, one-sided 95% upper (hatched)	0.18302233488540953	results/prep/analysis.json	analyses."E12_walk_lists|GA".across.S.upper
+Fig4	b	E12_walk_lists|GA: datasets in the mean	6	results/prep/analysis.json	analyses."E12_walk_lists|GA".across.datasets
+Fig4	b	E12_walk_lists|GA: in vivo e_S	0.1361619628544495	results/prep/analysis.json	analyses."E12_walk_lists|GA".datasets.invivo.e_S.value
+Fig4	b	E12_walk_lists|GA: in vivo e_S, 95% lower	0.05178181658992928	results/prep/analysis.json	analyses."E12_walk_lists|GA".datasets.invivo.e_S.ci95[0]
+Fig4	b	E12_walk_lists|GA: in vivo e_S, 95% upper	0.22054210911896974	results/prep/analysis.json	analyses."E12_walk_lists|GA".datasets.invivo.e_S.ci95[1]
+Fig4	b	E12_walk_lists|GA: cytokine e_S	0.06432838928814189	results/prep/analysis.json	analyses."E12_walk_lists|GA".datasets.cytokine.e_S.value
+Fig4	b	E12_walk_lists|GA: cytokine e_S, 95% lower	0.03277930454848002	results/prep/analysis.json	analyses."E12_walk_lists|GA".datasets.cytokine.e_S.ci95[0]
+Fig4	b	E12_walk_lists|GA: cytokine e_S, 95% upper	0.09587747402780375	results/prep/analysis.json	analyses."E12_walk_lists|GA".datasets.cytokine.e_S.ci95[1]
+Fig4	b	E12_walk_lists|GA: LSK e_S	-0.008391150448614503	results/prep/analysis.json	analyses."E12_walk_lists|GA".datasets.ctm_lsk.e_S.value
+Fig4	b	E12_walk_lists|GA: LSK e_S, 95% lower	-0.04896680054615196	results/prep/analysis.json	analyses."E12_walk_lists|GA".datasets.ctm_lsk.e_S.ci95[0]
+Fig4	b	E12_walk_lists|GA: LSK e_S, 95% upper	0.03218449964892295	results/prep/analysis.json	analyses."E12_walk_lists|GA".datasets.ctm_lsk.e_S.ci95[1]
+Fig4	b	E12_walk_lists|GA: iEP e_S	0.020197995728657887	results/prep/analysis.json	analyses."E12_walk_lists|GA".datasets.ctm_iep.e_S.value
+Fig4	b	E12_walk_lists|GA: iEP e_S, 95% lower	0.008476535595243	results/prep/analysis.json	analyses."E12_walk_lists|GA".datasets.ctm_iep.e_S.ci95[0]
+Fig4	b	E12_walk_lists|GA: iEP e_S, 95% upper	0.031919455862072774	results/prep/analysis.json	analyses."E12_walk_lists|GA".datasets.ctm_iep.e_S.ci95[1]
+Fig4	b	E12_walk_lists|GA: CREST e_S	0.2952048364275145	results/prep/analysis.json	analyses."E12_walk_lists|GA".datasets.crest.e_S.value
+Fig4	b	E12_walk_lists|GA: CREST e_S, 95% lower	0.13003802297531275	results/prep/analysis.json	analyses."E12_walk_lists|GA".datasets.crest.e_S.ci95[0]
+Fig4	b	E12_walk_lists|GA: CREST e_S, 95% upper	0.46037164987971624	results/prep/analysis.json	analyses."E12_walk_lists|GA".datasets.crest.e_S.ci95[1]
+Fig4	b	E12_walk_lists|GA: cord blood e_S	0.042265775184471	results/prep/analysis.json	analyses."E12_walk_lists|GA".datasets.cordblood.e_S.value
+Fig4	b	E12_walk_lists|GA: cord blood e_S, 95% lower	-0.09496751008679427	results/prep/analysis.json	analyses."E12_walk_lists|GA".datasets.cordblood.e_S.ci95[0]
+Fig4	b	E12_walk_lists|GA: cord blood e_S, 95% upper	0.17949906045573627	results/prep/analysis.json	analyses."E12_walk_lists|GA".datasets.cordblood.e_S.ci95[1]
+Fig4	b	E12_walk_lists|GA: transplant e_S	0.026325902625834455	results/prep/analysis.json	analyses."E12_walk_lists|GA".datasets.rodriguez.e_S.value
+Fig4	b	E12_walk_lists|GA: transplant e_S, 95% lower	0.005996671769853672	results/prep/analysis.json	analyses."E12_walk_lists|GA".datasets.rodriguez.e_S.ci95[0]
+Fig4	b	E12_walk_lists|GA: transplant e_S, 95% upper	0.04665513348181524	results/prep/analysis.json	analyses."E12_walk_lists|GA".datasets.rodriguez.e_S.ci95[1]
+Fig4	b	E1|GA: e_S, mean over counted (bar)	0.04099199844125464	results/prep/analysis.json	analyses."E1|GA".across.S.mean
+Fig4	b	E1|GA: e_S, one-sided 95% upper (hatched)	0.08965912172173171	results/prep/analysis.json	analyses."E1|GA".across.S.upper
+Fig4	b	E1|GA: datasets in the mean	6	results/prep/analysis.json	analyses."E1|GA".across.datasets
+Fig4	b	E1|GA: in vivo e_S	0.01619003652460219	results/prep/analysis.json	analyses."E1|GA".datasets.invivo.e_S.value
+Fig4	b	E1|GA: in vivo e_S, 95% lower	-0.04033666056466134	results/prep/analysis.json	analyses."E1|GA".datasets.invivo.e_S.ci95[0]
+Fig4	b	E1|GA: in vivo e_S, 95% upper	0.07271673361386571	results/prep/analysis.json	analyses."E1|GA".datasets.invivo.e_S.ci95[1]
+Fig4	b	E1|GA: cytokine e_S	0.022884627626455746	results/prep/analysis.json	analyses."E1|GA".datasets.cytokine.e_S.value
+Fig4	b	E1|GA: cytokine e_S, 95% lower	-0.006714634824667935	results/prep/analysis.json	analyses."E1|GA".datasets.cytokine.e_S.ci95[0]
+Fig4	b	E1|GA: cytokine e_S, 95% upper	0.05248389007757943	results/prep/analysis.json	analyses."E1|GA".datasets.cytokine.e_S.ci95[1]
+Fig4	b	E1|GA: LSK e_S	-0.025934493810011047	results/prep/analysis.json	analyses."E1|GA".datasets.ctm_lsk.e_S.value
+Fig4	b	E1|GA: LSK e_S, 95% lower	-0.0662229087888189	results/prep/analysis.json	analyses."E1|GA".datasets.ctm_lsk.e_S.ci95[0]
+Fig4	b	E1|GA: LSK e_S, 95% upper	0.014353921168796795	results/prep/analysis.json	analyses."E1|GA".datasets.ctm_lsk.e_S.ci95[1]
+Fig4	b	E1|GA: iEP e_S	0.03520933519340364	results/prep/analysis.json	analyses."E1|GA".datasets.ctm_iep.e_S.value
+Fig4	b	E1|GA: iEP e_S, 95% lower	0.018805001102942517	results/prep/analysis.json	analyses."E1|GA".datasets.ctm_iep.e_S.ci95[0]
+Fig4	b	E1|GA: iEP e_S, 95% upper	0.051613669283864766	results/prep/analysis.json	analyses."E1|GA".datasets.ctm_iep.e_S.ci95[1]
+Fig4	b	E1|GA: CREST e_S	0.15056953986174496	results/prep/analysis.json	analyses."E1|GA".datasets.crest.e_S.value
+Fig4	b	E1|GA: CREST e_S, 95% lower	-0.008973864402681081	results/prep/analysis.json	analyses."E1|GA".datasets.crest.e_S.ci95[0]
+Fig4	b	E1|GA: CREST e_S, 95% upper	0.31011294412617096	results/prep/analysis.json	analyses."E1|GA".datasets.crest.e_S.ci95[1]
+Fig4	b	E1|GA: cord blood e_S	0.047032945251332337	results/prep/analysis.json	analyses."E1|GA".datasets.cordblood.e_S.value
+Fig4	b	E1|GA: cord blood e_S, 95% lower	-0.06339450333944131	results/prep/analysis.json	analyses."E1|GA".datasets.cordblood.e_S.ci95[0]
+Fig4	b	E1|GA: cord blood e_S, 95% upper	0.15746039384210597	results/prep/analysis.json	analyses."E1|GA".datasets.cordblood.e_S.ci95[1]
+Fig4	b	E1|GA: transplant e_S	0.06838020143291007	results/prep/analysis.json	analyses."E1|GA".datasets.rodriguez.e_S.value
+Fig4	b	E1|GA: transplant e_S, 95% lower	0.03715901961955926	results/prep/analysis.json	analyses."E1|GA".datasets.rodriguez.e_S.ci95[0]
+Fig4	b	E1|GA: transplant e_S, 95% upper	0.09960138324626089	results/prep/analysis.json	analyses."E1|GA".datasets.rodriguez.e_S.ci95[1]
+Fig4	b	E15|TMD: e_S, mean over counted (bar)	0.23802198581711442	results/prep/analysis.json	analyses."E15|TMD".across.S.mean
+Fig4	b	E15|TMD: e_S, one-sided 95% upper (hatched)	0.31421319115596125	results/prep/analysis.json	analyses."E15|TMD".across.S.upper
+Fig4	b	E15|TMD: datasets in the mean	6	results/prep/analysis.json	analyses."E15|TMD".across.datasets
+Fig4	b	E15|TMD: in vivo e_S	0.238792615974127	results/prep/analysis.json	analyses."E15|TMD".datasets.invivo.e_S.value
+Fig4	b	E15|TMD: in vivo e_S, 95% lower	0.1825399264483539	results/prep/analysis.json	analyses."E15|TMD".datasets.invivo.e_S.ci95[0]
+Fig4	b	E15|TMD: in vivo e_S, 95% upper	0.29504530549990005	results/prep/analysis.json	analyses."E15|TMD".datasets.invivo.e_S.ci95[1]
+Fig4	b	E15|TMD: cytokine e_S	0.18771968034415004	results/prep/analysis.json	analyses."E15|TMD".datasets.cytokine.e_S.value
+Fig4	b	E15|TMD: cytokine e_S, 95% lower	0.15687580264395348	results/prep/analysis.json	analyses."E15|TMD".datasets.cytokine.e_S.ci95[0]
+Fig4	b	E15|TMD: cytokine e_S, 95% upper	0.2185635580443466	results/prep/analysis.json	analyses."E15|TMD".datasets.cytokine.e_S.ci95[1]
+Fig4	b	E15|TMD: LSK e_S	0.16794107297417643	results/prep/analysis.json	analyses."E15|TMD".datasets.ctm_lsk.e_S.value
+Fig4	b	E15|TMD: LSK e_S, 95% lower	0.09674890070731497	results/prep/analysis.json	analyses."E15|TMD".datasets.ctm_lsk.e_S.ci95[0]
+Fig4	b	E15|TMD: LSK e_S, 95% upper	0.2391332452410379	results/prep/analysis.json	analyses."E15|TMD".datasets.ctm_lsk.e_S.ci95[1]
+Fig4	b	E15|TMD: iEP e_S	0.26263891626358343	results/prep/analysis.json	analyses."E15|TMD".datasets.ctm_iep.e_S.value
+Fig4	b	E15|TMD: iEP e_S, 95% lower	0.2417733013390176	results/prep/analysis.json	analyses."E15|TMD".datasets.ctm_iep.e_S.ci95[0]
+Fig4	b	E15|TMD: iEP e_S, 95% upper	0.2835045311881493	results/prep/analysis.json	analyses."E15|TMD".datasets.ctm_iep.e_S.ci95[1]
+Fig4	b	E15|TMD: CREST e_S	0.4086661881685354	results/prep/analysis.json	analyses."E15|TMD".datasets.crest.e_S.value
+Fig4	b	E15|TMD: CREST e_S, 95% lower	0.295134390347223	results/prep/analysis.json	analyses."E15|TMD".datasets.crest.e_S.ci95[0]
+Fig4	b	E15|TMD: CREST e_S, 95% upper	0.5221979859898478	results/prep/analysis.json	analyses."E15|TMD".datasets.crest.e_S.ci95[1]
+Fig4	b	E15|TMD: cord blood e_S	0.16237344117811445	results/prep/analysis.json	analyses."E15|TMD".datasets.cordblood.e_S.value
+Fig4	b	E15|TMD: cord blood e_S, 95% lower	0.06853002401947503	results/prep/analysis.json	analyses."E15|TMD".datasets.cordblood.e_S.ci95[0]
+Fig4	b	E15|TMD: cord blood e_S, 95% upper	0.2562168583367539	results/prep/analysis.json	analyses."E15|TMD".datasets.cordblood.e_S.ci95[1]
+Fig4	b	E15|TMD: transplant e_S	0.23065772595171563	results/prep/analysis.json	analyses."E15|TMD".datasets.rodriguez.e_S.value
+Fig4	b	E15|TMD: transplant e_S, 95% lower	0.19708038702179434	results/prep/analysis.json	analyses."E15|TMD".datasets.rodriguez.e_S.ci95[0]
+Fig4	b	E15|TMD: transplant e_S, 95% upper	0.26423506488163695	results/prep/analysis.json	analyses."E15|TMD".datasets.rodriguez.e_S.ci95[1]
+Fig4	b	rule limit 0.25	0.25	code/protocol_b.py	rule S
+Fig4	b	rule limit 0.5	0.5	code/protocol_b.py	rule S
+Fig4	c	in vivo	-0.0017357279950216686	review/2026-12-02-round3/common_outcomes.json	datasets.invivo.brier_GAw_minus_TMDw
+Fig4	c	in vivo interval 0	-0.0026170973010655684	review/2026-12-02-round3/common_outcomes.json	datasets.invivo.paired_clone_ci95[0]
+Fig4	c	in vivo interval 1	-0.0008341491801065756	review/2026-12-02-round3/common_outcomes.json	datasets.invivo.paired_clone_ci95[1]
+Fig4	c	cytokine	-0.00325789414607347	review/2026-12-02-round3/common_outcomes.json	datasets.cytokine.brier_GAw_minus_TMDw
+Fig4	c	cytokine interval 0	-0.00519459861633547	review/2026-12-02-round3/common_outcomes.json	datasets.cytokine.paired_clone_ci95[0]
+Fig4	c	cytokine interval 1	-0.0013334747250614925	review/2026-12-02-round3/common_outcomes.json	datasets.cytokine.paired_clone_ci95[1]
+Fig4	c	LSK	0.003131079148943061	review/2026-12-02-round3/common_outcomes.json	datasets.ctm_lsk.brier_GAw_minus_TMDw
+Fig4	c	LSK interval 0	-0.0013404116797830013	review/2026-12-02-round3/common_outcomes.json	datasets.ctm_lsk.paired_clone_ci95[0]
+Fig4	c	LSK interval 1	0.007576499141483875	review/2026-12-02-round3/common_outcomes.json	datasets.ctm_lsk.paired_clone_ci95[1]
+Fig4	c	iEP	-0.02770245887298839	review/2026-12-02-round3/common_outcomes.json	datasets.ctm_iep.brier_GAw_minus_TMDw
+Fig4	c	iEP interval 0	-0.030083563510614635	review/2026-12-02-round3/common_outcomes.json	datasets.ctm_iep.paired_clone_ci95[0]
+Fig4	c	iEP interval 1	-0.025266980692415873	review/2026-12-02-round3/common_outcomes.json	datasets.ctm_iep.paired_clone_ci95[1]
+Fig4	c	CREST	-0.022914058265195103	review/2026-12-02-round3/common_outcomes.json	datasets.crest.brier_GAw_minus_TMDw
+Fig4	c	CREST interval 0	-0.025289375100848166	review/2026-12-02-round3/common_outcomes.json	datasets.crest.paired_clone_ci95[0]
+Fig4	c	CREST interval 1	-0.020445397842186217	review/2026-12-02-round3/common_outcomes.json	datasets.crest.paired_clone_ci95[1]
+Fig4	c	cord blood	-0.016170089277852684	review/2026-12-02-round3/common_outcomes.json	datasets.cordblood.brier_GAw_minus_TMDw
+Fig4	c	cord blood interval 0	-0.02465681219751352	review/2026-12-02-round3/common_outcomes.json	datasets.cordblood.paired_clone_ci95[0]
+Fig4	c	cord blood interval 1	-0.00850212801104349	review/2026-12-02-round3/common_outcomes.json	datasets.cordblood.paired_clone_ci95[1]
+Fig4	c	Equal-dataset mean	-0.011441524901364708	review/2026-12-02-round3/common_outcomes.json	equal_dataset_mean.brier_GAw_minus_TMDw
+Fig5	a	cord blood, Mast cell thinned: GA bias, Mast cell	0.4142281285733766	results/prep/e10.json	cordblood."Mast cell".GA.bias_by_fate."Mast cell"
+Fig5	a	cord blood, Mast cell thinned: GA-w bias, Mast cell	0.4716495444365727	results/prep/e10.json	cordblood."Mast cell".GA-w.bias_by_fate."Mast cell"
+Fig5	a	cord blood, unthinned: GA bias, Mast cell	0.4951350900127525	results/prep/e10_full.json	cordblood.bias_by_fate."Mast cell"
+Fig5	a	cord blood, Mast cell thinned: GA bias, Monocyte	-0.3969093687136119	results/prep/e10.json	cordblood."Mast cell".GA.bias_by_fate.Monocyte
+Fig5	a	cord blood, Mast cell thinned: GA-w bias, Monocyte	-0.44402117557989307	results/prep/e10.json	cordblood."Mast cell".GA-w.bias_by_fate.Monocyte
+Fig5	a	cord blood, unthinned: GA bias, Monocyte	-0.4622755179165913	results/prep/e10_full.json	cordblood.bias_by_fate.Monocyte
+Fig5	a	cord blood, Mast cell thinned: GA bias, DC	-0.017318759859764575	results/prep/e10.json	cordblood."Mast cell".GA.bias_by_fate.DC
+Fig5	a	cord blood, Mast cell thinned: GA-w bias, DC	-0.027628368856679613	results/prep/e10.json	cordblood."Mast cell".GA-w.bias_by_fate.DC
+Fig5	a	cord blood, unthinned: GA bias, DC	-0.032859572096161166	results/prep/e10_full.json	cordblood.bias_by_fate.DC
+Fig5	a	cord blood, Mast cell thinned: skill GA	-0.45917629691217354	results/prep/e10.json	cordblood."Mast cell".skill.GA
+Fig5	a	cord blood, Mast cell thinned: skill GA-w	-0.7147394153271305	results/prep/e10.json	cordblood."Mast cell".skill.GA-w
+Fig5	a	cord blood, unthinned: skill GA	-0.8274996540830895	results/prep/e10_full.json	cordblood.skill
+Fig5	a	printed: "skill: GA −0.459, GA-w −0.715, unthinned −0.827"	-0.45917629691217354; -0.7147394153271305; -0.8274996540830895	results/prep/e10.json; results/prep/e10_full.json	cordblood."Mast cell".skill.GA; cordblood."Mast cell".skill.GA-w; results/prep/e10_full.json: cordblood.skill
+Fig5	a	iEP, reprogramming thinned: GA bias, reprogramming	-0.3155921966419751	results/prep/e10.json	ctm_iep.reprogramming.GA.bias_by_fate.reprogramming
+Fig5	a	iEP, reprogramming thinned: GA-w bias, reprogramming	-0.0706729620012982	results/prep/e10.json	ctm_iep.reprogramming.GA-w.bias_by_fate.reprogramming
+Fig5	a	iEP, unthinned: GA bias, reprogramming	-0.015531298419779516	results/prep/e10_full.json	ctm_iep.bias_by_fate.reprogramming
+Fig5	a	iEP, reprogramming thinned: GA bias, dead-end	0.3155921966419751	results/prep/e10.json	ctm_iep.reprogramming.GA.bias_by_fate.dead-end
+Fig5	a	iEP, reprogramming thinned: GA-w bias, dead-end	0.07067296200129825	results/prep/e10.json	ctm_iep.reprogramming.GA-w.bias_by_fate.dead-end
+Fig5	a	iEP, unthinned: GA bias, dead-end	0.015531298419779571	results/prep/e10_full.json	ctm_iep.bias_by_fate.dead-end
+Fig5	a	iEP, reprogramming thinned: skill GA	-0.2834598520404885	results/prep/e10.json	ctm_iep.reprogramming.skill.GA
+Fig5	a	iEP, reprogramming thinned: skill GA-w	0.2858029519392151	results/prep/e10.json	ctm_iep.reprogramming.skill.GA-w
+Fig5	a	iEP, unthinned: skill GA	0.3226481431325894	results/prep/e10_full.json	ctm_iep.skill
+Fig5	a	printed: "skill: GA −0.283, GA-w +0.286, unthinned +0.323"	-0.2834598520404885; 0.2858029519392151; 0.3226481431325894	results/prep/e10.json; results/prep/e10_full.json	ctm_iep.reprogramming.skill.GA; ctm_iep.reprogramming.skill.GA-w; results/prep/e10_full.json: ctm_iep.skill
+Fig5	b	in vivo, B: q on draws 2-6	0.2829628726033306	results/prep/e7b.json	fates[0].q_draws_1_5
+Fig5	b	in vivo, B: q_hat	0.19895639551956387	results/prep/e7b.json	fates[0].q_hat
+Fig5	b	in vivo, Baso: q on draws 2-6	1.1818376247129352	results/prep/e7b.json	fates[1].q_draws_1_5
+Fig5	b	in vivo, Baso: q_hat	1.2563386188057037	results/prep/e7b.json	fates[1].q_hat
+Fig5	b	in vivo, DC: q on draws 2-6	0.43647620275934057	results/prep/e7b.json	fates[2].q_draws_1_5
+Fig5	b	in vivo, DC: q_hat	0.3862544058804035	results/prep/e7b.json	fates[2].q_hat
+Fig5	b	in vivo, Ery: q on draws 2-6	0.04868687548303864	results/prep/e7b.json	fates[3].q_draws_1_5
+Fig5	b	in vivo, Ery: q_hat	0.06812813900251519	results/prep/e7b.json	fates[3].q_hat
+Fig5	b	in vivo, Mono: q on draws 2-6	0.2933366432537073	results/prep/e7b.json	fates[4].q_draws_1_5
+Fig5	b	in vivo, Mono: q_hat	0.9788526832051209	results/prep/e7b.json	fates[4].q_hat
+Fig5	b	in vivo, NK: q on draws 2-6	0.6487240982793148	results/prep/e7b.json	fates[5].q_draws_1_5
+Fig5	b	in vivo, NK: q_hat	9.032593497882669	results/prep/e7b.json	fates[5].q_hat
+Fig5	b	in vivo, Neu: q on draws 2-6	0.418739591384178	results/prep/e7b.json	fates[6].q_draws_1_5
+Fig5	b	in vivo, Neu: q_hat	1.626714125056357	results/prep/e7b.json	fates[6].q_hat
+Fig5	b	in vivo, T: q on draws 2-6	0.2714044980198493	results/prep/e7b.json	fates[7].q_draws_1_5
+Fig5	b	in vivo, T: q_hat	0.508053675999469	results/prep/e7b.json	fates[7].q_hat
+Fig5	b	cytokine, Ba: q on draws 2-6	0.46667970394574076	results/prep/e7b.json	fates[8].q_draws_1_5
+Fig5	b	cytokine, Ba: q_hat	0.5617930734738583	results/prep/e7b.json	fates[8].q_hat
+Fig5	b	cytokine, Er: q on draws 2-6	0.21803689397740883	results/prep/e7b.json	fates[9].q_draws_1_5
+Fig5	b	cytokine, Er: q_hat	0.16748152834099297	results/prep/e7b.json	fates[9].q_hat
+Fig5	b	cytokine, Ma: q on draws 2-6	1.2226181894045098	results/prep/e7b.json	fates[10].q_draws_1_5
+Fig5	b	cytokine, Ma: q_hat	0.5107663474186368	results/prep/e7b.json	fates[10].q_hat
+Fig5	b	cytokine, Mk: q on draws 2-6	0.21744895656005223	results/prep/e7b.json	fates[11].q_draws_1_5
+Fig5	b	cytokine, Mk: q_hat	0.4306697469912467	results/prep/e7b.json	fates[11].q_hat
+Fig5	b	cytokine, Mo: q on draws 2-6	0.03407203489897417	results/prep/e7b.json	fates[12].q_draws_1_5
+Fig5	b	cytokine, Mo: q_hat	0.1337836426358777	results/prep/e7b.json	fates[12].q_hat
+Fig5	b	cytokine, Neu: q on draws 2-6	0.03941148378322473	results/prep/e7b.json	fates[13].q_draws_1_5
+Fig5	b	cytokine, Neu: q_hat	0.18182206473886076	results/prep/e7b.json	fates[13].q_hat
+Fig5	b	cytokine, cDC: q on draws 2-6	0.7181217077676029	results/prep/e7b.json	fates[14].q_draws_1_5
+Fig5	b	cytokine, cDC: q_hat	10.03189489278065	results/prep/e7b.json	fates[14].q_hat
+Fig5	b	cytokine, pDC1: q on draws 2-6	0.5661944013232952	results/prep/e7b.json	fates[15].q_draws_1_5
+Fig5	b	cytokine, pDC1: q_hat	1.3043987226137603	results/prep/e7b.json	fates[15].q_hat
+Fig5	b	LSK, Baso/Eos: q on draws 2-6	0.5216510251947978	results/prep/e7b.json	fates[16].q_draws_1_5
+Fig5	b	LSK, Baso/Eos: q_hat	0.5671398302198447	results/prep/e7b.json	fates[16].q_hat
+Fig5	b	LSK, Ery/Meg: q on draws 2-6	0.11467103849085898	results/prep/e7b.json	fates[18].q_draws_1_5
+Fig5	b	LSK, Ery/Meg: q_hat	0.26768241788611313	results/prep/e7b.json	fates[18].q_hat
+Fig5	b	LSK, Lym: q on draws 2-6	0.4039630733131388	results/prep/e7b.json	fates[19].q_draws_1_5
+Fig5	b	LSK, Lym: q_hat	2.2193527345518866	results/prep/e7b.json	fates[19].q_hat
+Fig5	b	LSK, Mono: q on draws 2-6	0.1279049838852565	results/prep/e7b.json	fates[20].q_draws_1_5
+Fig5	b	LSK, Mono: q_hat	0.28329996409124586	results/prep/e7b.json	fates[20].q_hat
+Fig5	b	LSK, Neutro: q on draws 2-6	0.228580500521974	results/prep/e7b.json	fates[21].q_draws_1_5
+Fig5	b	LSK, Neutro: q_hat	0.7875796537814014	results/prep/e7b.json	fates[21].q_hat
+Fig5	b	LSK, pDC: q on draws 2-6	1.0472245581802104	results/prep/e7b.json	fates[22].q_draws_1_5
+Fig5	b	LSK, pDC: q_hat	1.517246570789669	results/prep/e7b.json	fates[22].q_hat
+Fig5	b	iEP, reprogramming: q on draws 2-6	0.005137175719856224	results/prep/e7b.json	fates[23].q_draws_1_5
+Fig5	b	iEP, reprogramming: q_hat	0.00010442269776368609	results/prep/e7b.json	fates[23].q_hat
+Fig5	b	iEP, dead-end: q on draws 2-6	0.004519306166534588	results/prep/e7b.json	fates[24].q_draws_1_5
+Fig5	b	iEP, dead-end: q_hat	0.04264623797636384	results/prep/e7b.json	fates[24].q_hat
+Fig5	b	CREST, DA: q on draws 2-6	0.15943763001532563	results/prep/e7b.json	fates[25].q_draws_1_5
+Fig5	b	CREST, DA: q_hat	0.3925450891560945	results/prep/e7b.json	fates[25].q_hat
+Fig5	b	CREST, GABABL1: q on draws 2-6	0.7579908193284448	results/prep/e7b.json	fates[27].q_draws_1_5
+Fig5	b	CREST, GABABL1: q_hat	0.16816847461864978	results/prep/e7b.json	fates[27].q_hat
+Fig5	b	CREST, GABABL2: q on draws 2-6	0.21091174541094113	results/prep/e7b.json	fates[28].q_draws_1_5
+Fig5	b	CREST, GABABL2: q_hat (negative: drawn in the strip below)	-0.9133589301888774	results/prep/e7b.json	fates[28].q_hat
+Fig5	b	CREST, GABABL4: q on draws 2-6	0.15136502752928693	results/prep/e7b.json	fates[29].q_draws_1_5
+Fig5	b	CREST, GABABL4: q_hat	0.163680574981766	results/prep/e7b.json	fates[29].q_hat
+Fig5	b	CREST, GABAUnk: q on draws 2-6	1.1924027732539246	results/prep/e7b.json	fates[30].q_draws_1_5
+Fig5	b	CREST, GABAUnk: q_hat	1.9523482715969285	results/prep/e7b.json	fates[30].q_hat
+Fig5	b	CREST, GLUBM1: q on draws 2-6	0.09562516913288947	results/prep/e7b.json	fates[32].q_draws_1_5
+Fig5	b	CREST, GLUBM1: q_hat	0.8834362839431205	results/prep/e7b.json	fates[32].q_hat
+Fig5	b	CREST, GLUFP: q on draws 2-6	0.16110059077943104	results/prep/e7b.json	fates[34].q_draws_1_5
+Fig5	b	CREST, GLUFP: q_hat	5.273245210638222	results/prep/e7b.json	fates[34].q_hat
+Fig5	b	CREST, GLUMHB1: q on draws 2-6	0.5138312358024333	results/prep/e7b.json	fates[35].q_draws_1_5
+Fig5	b	CREST, GLUMHB1: q_hat	0.07153810287838033	results/prep/e7b.json	fates[35].q_hat
+Fig5	b	cord blood, Mast cell: q on draws 2-6	0.18770442584715957	results/prep/e7b.json	fates[36].q_draws_1_5
+Fig5	b	cord blood, Mast cell: q_hat	0.30317213552492045	results/prep/e7b.json	fates[36].q_hat
+Fig5	b	cord blood, Monocyte: q on draws 2-6	0.03721056637598029	results/prep/e7b.json	fates[37].q_draws_1_5
+Fig5	b	cord blood, Monocyte: q_hat	0.4410614496956735	results/prep/e7b.json	fates[37].q_hat
+Fig5	b	fates with both q and q_hat	34	results/prep/e7b.json	all.n
+Fig5	b	line at q = 1	1.0	manuscript_bmc/DRAFT_v1.md	Figure 5 legend: "lines at 1" (Eq. 5: q < 1 means one GA-w draw is nearer to the full answer than one GA draw)
+Fig5	b	line at q_hat = 1	1.0	manuscript_bmc/DRAFT_v1.md	Figure 5 legend: "lines at 1" (Eq. 5: q < 1 means one GA-w draw is nearer to the full answer than one GA draw)
+Fig5	b	printed: "false alarms: 6"	6	results/prep/e7b.json	alarms.false
+Fig5	b	printed: "no alarm: 24"	24	results/prep/e7b.json	count over fates[*] with q < 1 and q_hat < 1, both defined
+Fig5	b	printed: "flagged: 3"	3	results/prep/e7b.json	adverse.flagged
+Fig5	b	printed: "missed: 1"	1	results/prep/e7b.json	adverse.missed
+Fig5	b	Spearman rho over the 34 fates	0.5819709702062642	results/prep/e7b.json	all.spearman
+Fig5	b	Spearman rho, 95% interval over a bootstrap of datasets: lower	0.1842303349642454	results/prep/e7b.json	spearman_bootstrap_over_datasets[0]
+Fig5	b	Spearman rho, 95% interval over a bootstrap of datasets: upper	0.8536807095343678	results/prep/e7b.json	spearman_bootstrap_over_datasets[1]
+Fig5	b	agreement on q < 1	0.7941176470588235	results/prep/e7b.json	all.agreement
+Fig5	b	agreement for always predicting benefit	0.8823529411764706	results/prep/e7b.json	all.always_helps
+Fig5	b	printed: Spearman rho = 0.58, 95% interval 0.18-0.85	0.5819709702062642; 0.1842303349642454; 0.8536807095343678	results/prep/e7b.json	all.spearman; spearman_bootstrap_over_datasets[0]; spearman_bootstrap_over_datasets[1]
+Fig5	b	printed: diagnostic correct	27	results/prep/e7b.json	all.n × all.agreement
+Fig5	b	printed: always benefit correct	30	results/prep/e7b.json	all.n × all.always_helps
+Fig5	b	printed: "34 fates"	34	results/prep/e7b.json	all.n
+Fig5	b	printed: "q >= 1, q_hat undefined: 1" (CREST, GLUBM2)	1	results/prep/e7b.json	adverse.undefined

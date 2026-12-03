@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+results/prep/
+results/test_b/
+results/protocol/confirmation/*.npz
+manuscript_bmc/build/
+manuscript_bmc/latex/generated/
+manuscript_bmc/output/
+manuscript_bmc/release/

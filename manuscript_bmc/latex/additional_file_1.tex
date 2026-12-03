@@ -1,0 +1,70 @@
+%% Additional file 1 for scRL3 (BMC Bioinformatics)
+\documentclass[10pt,a4paper]{article}
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[left=14mm,right=14mm,top=17mm,bottom=17mm]{geometry}
+\usepackage[helvratio=0.92]{newtxtext}
+\usepackage{newtxmath}
+\renewcommand{\sfdefault}{qhv}
+\usepackage[scaled=0.90]{zi4}
+\usepackage{graphicx}
+\usepackage{booktabs,tabularx,longtable,array}
+\usepackage{placeins}
+\usepackage{enumitem}
+\usepackage{seqsplit}
+\usepackage{xcolor}
+\usepackage{fancyhdr}
+\usepackage{lastpage}
+\usepackage{microtype}
+\usepackage[font=small,labelfont={bf,sf}]{caption}
+\PassOptionsToPackage{hyphens}{url}
+\usepackage[colorlinks=true,linkcolor=black!65!blue,citecolor=black!65!blue,urlcolor=black!65!blue,bookmarksopen=true,bookmarksnumbered=false]{hyperref}
+
+\setlength{\parskip}{3pt}
+\setlength{\parindent}{0pt}
+\setlength{\emergencystretch}{2em}
+\setlength{\textfloatsep}{8pt plus 2pt minus 2pt}
+\setlength{\intextsep}{8pt plus 2pt minus 2pt}
+\renewcommand{\arraystretch}{1.04}
+\raggedbottom
+\setlist[itemize]{topsep=2pt,itemsep=1.5pt,parsep=1.5pt,leftmargin=1.5em}
+\urlstyle{same}
+
+\definecolor{accent}{HTML}{163A52}
+\definecolor{rulecol}{HTML}{457388}
+\definecolor{notebox}{HTML}{F4F6F7}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\footnotesize\sffamily\color{black!68} Fu (2026) $\cdot$ Design-weighted graph absorption}
+\fancyhead[R]{\footnotesize\sffamily\color{black!68} Additional file 1}
+\fancyfoot[L]{\footnotesize\sffamily\color{black!65} Supplementary Data (BMC Bioinformatics)}
+\fancyfoot[R]{\footnotesize\sffamily\color{black!65} \thepage\ / \pageref{LastPage}}
+\renewcommand{\headrulewidth}{0.4pt}
+\renewcommand{\footrulewidth}{0.4pt}
+
+\begin{document}
+
+{\LARGE\bfseries\sffamily\color{accent} Additional file 1: Design, deviations, prior exposure and complete result audit\par}
+\vspace{3pt}
+{\small\sffamily\color{black!70} Zeyu Fu (ORCID: 0009-0001-8329-0108) $\cdot$ Army Medical University\par}
+\vspace{5pt}
+
+\noindent\colorbox{notebox}{%
+  \begin{minipage}{\dimexpr\textwidth-2\fboxsep\relax}
+    \footnotesize\sffamily
+    \textcolor{rulecol}{\textbf{Code and supporting records:}} Analysis code, frozen protocols, public-input vignette and companion overview schematic (\nolinkurl{Fig1_schematic_overview.svg}/\nolinkurl{.html}) are hosted at \url{https://github.com/PeterPonyu/scrl3-design-weighting} (Zenodo: \href{https://doi.org/10.5281/zenodo.24774349}{doi:10.5281/zenodo.24774349}). Supporting records (\nolinkurl{scRL3-supporting-records.zip}, 29 files + \nolinkurl{CONTENTS.tsv}, also embedded in this PDF) and \nolinkurl{Supplementary_Source_Data.xlsx} are archived on Figshare (\href{https://doi.org/10.6084/m9.figshare.35203708}{doi:10.6084/m9.figshare.35203708}).
+  \end{minipage}%
+}
+\vspace{6pt}
+
+\setcounter{tocdepth}{1}
+\tableofcontents
+\vspace{4pt}
+\hrule
+\vspace{4pt}
+
+\input{generated/addfile_body}
+
+\end{document}
