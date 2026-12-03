@@ -19,6 +19,8 @@ MATH_REPLACEMENTS = [
     ("2.1 × 10⁻⁷", r"$2.1 \times 10^{-7}$"),
     ("2.3 × 10⁻⁶", r"$2.3 \times 10^{-6}$"),
     ("1.3 × 10⁻²", r"$1.3 \times 10^{-2}$"),
+    ("8.5×10⁻⁷", r"$8.5 \times 10^{-7}$"),
+    ("t(0.95, k−1) SD / √k", r"$t(0.95, k - 1)\,\mathrm{SD}/\sqrt{k}$"),
     ("0.25|E|", r"$0.25|E|$"),
     ("0.5|E|", r"$0.5|E|$"),
     ("|E|(1 − p)/p", r"$|E|(1 - p)/p$"),
@@ -50,6 +52,10 @@ def _escape_code(inner: str) -> str:
         .replace("~", r"\textasciitilde{}")
         .replace("^", r"\textasciicircum{}")
         .replace("--", r"-{}-")
+        .replace("→", r"->")
+        .replace("−", "-")
+        .replace("≥", ">=")
+        .replace("≤", "<=")
     )
     return r"\texttt{" + esc + "}"
 
@@ -111,6 +117,7 @@ def tex_escape(text: str, allow_math: bool = True) -> str:
             s = s.replace("’", "'").replace("‘", "`")
             s = s.replace("“", "``").replace("”", "''")
             s = s.replace("·", r"$\cdot$")
+            s = s.replace("→", r"$\to$")
             s = s.replace("×", r"$\times$")
             s = s.replace("≥", r"$\ge$")
             s = s.replace("≤", r"$\le$")
@@ -228,107 +235,74 @@ def table_layout(section_tag: str, tbl_idx: int, ncols: int, nrows: int):
     tabcolsep = None
     override = None
 
-    if section_tag == "A2":
+    if section_tag == "A1":
         wide = True
         tabcolsep = "3pt"
         override = (
-            r">{\raggedright\arraybackslash}p{1.85cm}"
-            r"rrrrl"
+            r">{\raggedright\arraybackslash}p{4.3cm}"
             r">{\raggedright\arraybackslash}X"
-            r">{\raggedright\arraybackslash}X"
-            r">{\raggedright\arraybackslash}X"
+            r">{\raggedright\arraybackslash}p{2.9cm}"
         )
-    elif section_tag == "A3":
-        use_long = True
+    elif section_tag == "A2":
         wide = True
         tabcolsep = "2.5pt"
         override = (
-            r">{\raggedright\arraybackslash}p{1.90cm}"
-            r"lrrrr"
-            r">{\raggedright\arraybackslash}p{4.45cm}"
-            r">{\raggedright\arraybackslash}p{4.45cm}"
+            r">{\raggedright\arraybackslash}p{2.25cm}"
+            r"rrrr"
+            r">{\raggedleft\arraybackslash}X"
+            r">{\raggedleft\arraybackslash}X"
+            r">{\raggedleft\arraybackslash}X"
         )
-    elif section_tag == "A5":
-        use_long = True
-        tabcolsep = "5pt"
-        override = r"llrrrr"
-    elif section_tag == "A6":
-        if tbl_idx == 1:
-            use_long = True
-            tabcolsep = "5pt"
-            override = r"llrrl"
-        else:
-            override = r"lrrrr"
-    elif section_tag == "A7":
+    elif section_tag == "A3":
         wide = True
-        tabcolsep = "2.5pt"
+        tabcolsep = "3pt"
+        override = (
+            r">{\raggedright\arraybackslash}p{2.10cm}"
+            r">{\raggedright\arraybackslash}X"
+            r"llrrr"
+        )
+    elif section_tag == "A4":
+        wide = True
+        tabcolsep = "3pt"
         if tbl_idx == 1:
-            override = (
-                r">{\raggedright\arraybackslash}p{1.40cm}"
-                r">{\raggedright\arraybackslash}p{1.98cm}"
-                r">{\raggedright\arraybackslash}p{1.98cm}"
-                r"rrr"
-                r">{\raggedleft\arraybackslash}X"
-                r"r"
-                r">{\raggedleft\arraybackslash}X"
-            )
-        else:
-            override = (
-                r">{\raggedright\arraybackslash}p{1.70cm}"
-                r">{\raggedright\arraybackslash}p{1.95cm}"
-                r">{\raggedleft\arraybackslash}p{2.25cm}"
-                r">{\raggedleft\arraybackslash}p{1.80cm}"
-                r">{\raggedleft\arraybackslash}X"
-                r"rrr"
-            )
-    elif section_tag == "A8":
-        if tbl_idx == 1:
-            wide = True
-            tabcolsep = "3pt"
             override = (
                 r">{\raggedright\arraybackslash}p{2.65cm}"
-                r">{\raggedleft\arraybackslash}p{1.15cm}"
-                r">{\raggedleft\arraybackslash}p{2.00cm}"
-                r">{\raggedleft\arraybackslash}p{1.30cm}"
-                r">{\raggedleft\arraybackslash}X"
-                r">{\raggedleft\arraybackslash}X"
+                r">{\raggedright\arraybackslash}p{3.60cm}"
+                r">{\raggedright\arraybackslash}p{4.05cm}"
                 r">{\raggedleft\arraybackslash}X"
             )
         else:
             override = (
-                r">{\raggedright\arraybackslash}p{2.90cm}"
-                r">{\raggedleft\arraybackslash}p{2.10cm}"
-                r">{\raggedleft\arraybackslash}p{2.30cm}"
-                r">{\raggedleft\arraybackslash}p{2.10cm}"
+                r">{\raggedright\arraybackslash}p{2.80cm}"
+                r">{\raggedright\arraybackslash}p{2.40cm}"
+                r">{\raggedleft\arraybackslash}X"
                 r">{\raggedleft\arraybackslash}X"
             )
-    elif section_tag == "A9":
-        override = r"lr"
-    elif section_tag == "A10":
-        if tbl_idx == 1:
-            override = r"rrr"
-        else:
-            override = r">{\raggedright\arraybackslash}p{1.5cm}>{\raggedright\arraybackslash}X"
-    elif section_tag == "A13":
+    elif section_tag == "A5":
+        override = r"lrrrr"
+    elif section_tag == "A6":
         wide = True
         tabcolsep = "2.5pt"
+        override = (
+            r">{\raggedright\arraybackslash}p{2.65cm}"
+            r">{\raggedleft\arraybackslash}p{4.35cm}"
+            r"rr"
+            r">{\raggedleft\arraybackslash}X"
+        )
+    elif section_tag == "A7":
+        wide = True
+        tabcolsep = "3pt"
         if tbl_idx == 1:
             override = (
-                r">{\raggedright\arraybackslash}p{2.25cm}"
-                r">{\raggedleft\arraybackslash}p{4.30cm}"
-                r">{\raggedleft\arraybackslash}X"
-                r">{\raggedleft\arraybackslash}X"
-                r">{\raggedleft\arraybackslash}X"
-                r">{\raggedleft\arraybackslash}X"
+                r">{\raggedright\arraybackslash}X"
+                r"lr"
+                r">{\raggedleft\arraybackslash}p{2.45cm}"
+                r">{\raggedleft\arraybackslash}p{2.45cm}"
+                r">{\raggedleft\arraybackslash}p{2.45cm}"
             )
         else:
-            override = (
-                r">{\raggedright\arraybackslash}p{3.20cm}"
-                r">{\raggedleft\arraybackslash}X"
-                r">{\raggedleft\arraybackslash}X"
-                r">{\raggedleft\arraybackslash}X"
-            )
-    elif section_tag == "A14":
+            override = r">{\raggedright\arraybackslash}Xrr"
+    elif section_tag == "A8":
         wide = True
         tabcolsep = "2.5pt"
         override = (
@@ -337,30 +311,20 @@ def table_layout(section_tag: str, tbl_idx: int, ncols: int, nrows: int):
             + r">{\raggedleft\arraybackslash}p{2.35cm}"
             + r">{\raggedleft\arraybackslash}p{1.05cm}"
         )
-    elif section_tag == "A15":
+    elif section_tag == "A9":
         wide = True
         tabcolsep = "3pt"
         if tbl_idx == 1:
             override = (
-                r">{\raggedright\arraybackslash}p{3.80cm}"
                 r">{\raggedright\arraybackslash}p{1.35cm}"
-                r">{\raggedleft\arraybackslash}p{0.60cm}"
-                r">{\raggedleft\arraybackslash}X"
-                r">{\raggedleft\arraybackslash}X"
-                r">{\raggedleft\arraybackslash}X"
-            )
-        elif tbl_idx == 2:
-            override = (
-                r">{\raggedright\arraybackslash}p{4.50cm}"
-                r">{\raggedleft\arraybackslash}p{1.40cm}"
-                r">{\raggedleft\arraybackslash}p{2.00cm}"
-                r">{\raggedleft\arraybackslash}X"
+                r">{\raggedright\arraybackslash}p{3.75cm}"
+                r">{\raggedright\arraybackslash}X"
             )
         else:
             override = (
-                r">{\raggedright\arraybackslash}p{2.80cm}"
-                r">{\raggedleft\arraybackslash}X"
-                r">{\raggedleft\arraybackslash}X"
+                r">{\raggedright\arraybackslash}p{5.00cm}"
+                r">{\raggedright\arraybackslash}X"
+                r">{\raggedright\arraybackslash}p{2.35cm}"
             )
     return use_long, wide, tabcolsep, override
 

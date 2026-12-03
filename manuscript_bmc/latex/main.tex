@@ -126,22 +126,28 @@ Corrections of the output instead adjust class probabilities to known class prop
 In fate inference, population balance analysis treats a sorting gate as an entry or exit term and uses no weights \cite{weinreb2018limits}.
 Optimal-transport methods accept a weight per cell in their marginals, documented for growth \cite{schiebinger2019wot,klein2025moscot}.
 CLADES scales counts by one known factor per time point \cite{gao2025clades}, LineageFlow gives its model the sorted gate as a feature \cite{liu2026lineageflow}, and gate frequencies have weighted density plots \cite{pellin2019cd34}.
-Here the known inclusion fraction of each sorted population weights the graph walk within a time point.
+These results establish design-weighted absorption on simulated and retrospective thinning designs (Fig.~\ref{fig:fig1}) and define the experimental requirements for testing biological sorting directly.
 
 \section{Results}
 
+\begin{figure}[!tbp]
+\centering
+\figbmc{Fig1}{0.44}
+\caption{Design-weighted graph absorption under terminal population thinning. (a) Controlled random thinning keeps a fraction \(f = 0.2\) of one terminal population (\(E_1\)), shifting unweighted graph absorption (GA); design-weighted graph absorption (GA-w) weights retained \(E_1\) cells by \(m = 1/f = 5\) relative to unthinned cells (\(m = 1\)), whereas the uniform twin removes the same total cell count at random. (b) Weights enter principal components, weight-cut neighbour lists and transition probabilities; ablation shows that weighting the transition walk is essential (\(e_S = 0.184\) alone; \(0.041\) combined) and extends to CellRank~2. (c) Over repeated draws (\(R = 6\)), mean squared deviation from the full snapshot decomposes into squared shift \(C\) and draw variance \(N\), defining \(e_S\) and \(q\) evaluated alongside clonal skill loss \(K\) under joint protocol rules.\label{fig:fig1}}
+\end{figure}
+
 \subsection{Thinning an end population shifts graph absorption far beyond sampling noise}
 
-Thinning one end population to a fifth moved the fate probabilities of the scored early cells far more than losing the same number of cells at random.
+Thinning one end population to a fifth moved the fate probabilities of the scored early cells far more than losing the same number of cells at random (Fig.~\ref{fig:fig1}a).
 On five of the six datasets, one draw of graph absorption (GA) on the thinned sample differed from its answer on the full sample by a mean total variation of 0.033 to 0.232, averaged over the fates thinned.
-A uniform sample of the same size, the twin, differed by 0.003 to 0.022 (Fig.~\ref{fig:fig1}).
+A uniform sample of the same size, the twin, differed by 0.003 to 0.022 (Fig.~\ref{fig:fig2}a).
 
 Weights of \(1/f\) aim at the answer of a proportional sample.
 If a cell's chance of inclusion is a known function of a recorded label, such as its sorting gate, if that chance is above zero for every state that matters, and if cells are included at random within each label, the weights restore the composition of a proportional sample.
 The weights are relative to the unthinned cells, which carry weight~1.
 The pipeline is not linear in the weights, so how closely it then returns the proportional sample's answer is an empirical matter.
 
-We average the squared distance from the unthinned prediction over repeated draws (Methods, Eqs.~\eqref{eq:C}--\eqref{eq:N}).
+We average the squared distance from the unthinned prediction over repeated draws (Fig.~\ref{fig:fig1}c; Methods, Eqs.~\eqref{eq:C}--\eqref{eq:N}).
 This mean squared error is the sum of the squared shift of the expected prediction (\(C\)) and the variance between draws (\(N\)).
 Two ratios follow (Eqs.~\eqref{eq:eS}--\eqref{eq:q}).
 \(e_S\) is the fraction of the design's excess squared shift above the twin's that remains after weighting.
@@ -149,15 +155,9 @@ A value of zero indicates complete removal.
 \(q\) is the noise added per unit of shift removed.
 When weighting removes shift, \(q < 1\) implies lower mean squared error across draws.
 
-\begin{figure}[!tbp]
-\centering
-\figbmc{Fig1}{0.53}
-\caption{Thinning an end population shifts graph absorption; design weights aim at the unthinned answer. (a) Design~A: one end population is kept with fraction \(f = 0.2\). GA runs on the thinned sample. GA-w gives each kept cell of the population the weight \(1/f\) in the principal components (by replication), the neighbour lists (cut by summed weight) and the walk (moves in proportion to weight). The uniform twin keeps the same number of cells at random. (b) The mean over draws of the squared change from the unthinned answer splits into the shift \(C\) and the noise \(N\); \(e_S\) and \(q\) follow (Eqs.~\eqref{eq:eS}--\eqref{eq:q}). (c) Mean total variation between one draw's fate shares and the full snapshot's, averaged over cells, draws and the fates thinned, for GA, GA-w and the twin on each dataset; dots are single fates, and CREST (guard failed) and the transplant dataset (reported beside) are drawn open.\label{fig:fig1}}
-\end{figure}
-
 \subsection{The protocol-locked retrospective validation met the graph criteria and missed the clonal noninferiority criterion}
 
-On five of the six datasets the design passed the protocol's guard, and weighting removed nearly all of the shift (Fig.~\ref{fig:fig2}).
+On five of the six datasets the design passed the protocol's guard, and weighting removed nearly all of the shift (Fig.~\ref{fig:fig2}b--c).
 On CREST the design's shift exceeded the twin's, but the twin's was 43\% of it, above the quarter the guard allows, so CREST received no verdict.
 Across the five datasets, design-weighted graph absorption (GA-w) left 1.8\% of the excess squared shift, with a one-sided 95\% upper limit of 4.3\% (rule~S: at most 25\%, upper limit below 50\%).
 The noise it added was 13.6\% of the shift it removed (upper limit 21.0\%; rule~P: upper limit below~1).
@@ -166,18 +166,18 @@ The noise is small only against the shift it removes: weighting raised the varia
 The corresponding root-mean-square distance ratios were 1.60 to 10.03.
 Rules~S and~P held, and they held again with the cord-blood source left out; with either of the other two sources left out, fewer than four datasets remained.
 
-Rule~K, skill against the clonal outcomes, was not decided.
+Rule~K, skill against the clonal outcomes, was not decided (Fig.~\ref{fig:fig2}d).
 The mean loss of skill was \(-0.090\), a gain, but its upper limit, 0.069, was above the margin of 0.02.
 Weighting gained 0.371 on iEP and lost 0.069 (95\% interval 0.034 to 0.103) on cord blood.
 Against GA on the same thinned data, GA-w lost skill on 6 of the 39 fates.
 Against the twin, 15 fates passed the skill criterion and 24 had inconclusive intervals.
 The joint endpoint required all three rules and was unmet.
 When the two Weinreb cohorts and the two Jindal cohorts were averaged within study and the cord-blood study counted once, the equally weighted study mean skill loss was \(-0.064\) (one-sided 95\% \(t\) upper limit 0.180, three studies).
-Study means for excess shift and added noise were 0.023 and 0.145, with upper limits of 0.061 and 0.229 (Additional file~1, A15).
+Study means for excess shift and added noise were 0.023 and 0.145, with upper limits of 0.061 and 0.229 (Additional file~1, A2 and A7).
 
 Rescaling the output instead of the graph did not suffice.
 Multiplying GA's share of the thinned fate by \(1/f\) and renormalising gave \(e_S = 3.17\) (upper limit 5.81): it overshot.
-On the transplant dataset, reported beside the six at three draws per fate, weighting behaved as on the others (\(e_S = 0.081\), \(q = 0.048\), loss \(-0.020\)).
+On the transplant dataset, evaluated separately from the six at three draws per fate, weighting behaved as on the others (\(e_S = 0.081\), \(q = 0.048\), loss \(-0.020\)).
 
 \subsection{Exact neighbours as the reference implementation for reproduction}
 
@@ -186,18 +186,18 @@ Exact graph absorption changed them by at most \(2.1 \times 10^{-7}\) in the sam
 We therefore use single-thread exact neighbours for the reproducible implementation and public example.
 This comparison was specified after the original weighting results were known.
 
-With exact neighbours all six longitudinal cohorts passed the guard (Fig.~\ref{fig:fig2}).
+With exact neighbours all six longitudinal cohorts passed the guard (Fig.~\ref{fig:fig2}b--d).
 The CREST ratio of uniform-sampling shift to design shift fell from 0.432 to 0.109, below the 0.25 cutoff.
 Across six cohorts, the residual shift was 0.041 (upper limit 0.090), added noise was 0.153 (upper limit 0.225) and clonal skill loss was \(-0.076\) (upper limit 0.051).
 Restricting exact search to the original five qualifying cohorts gave a residual shift of 0.019 (upper limit 0.046), close to the locked estimate of 0.018.
 Across the four equally weighted study sources in the six-cohort exact analysis, the skill-loss upper limit was 0.096.
 The exact runs also changed the thread count from four to one.
-Neither analysis established clonal noninferiority (Additional file~1, A15).
+Neither analysis established clonal noninferiority (Additional file~1, A3 and A7).
 
 \begin{figure}[!tbp]
 \centering
-\figbmc{Fig2}{0.40}
-\caption{Graph recovery and clonal skill under exact and protocol-locked approximate neighbour search. Circles show the single-thread exact reference implementation evaluated after the protocol-locked analysis. Squares show the prespecified four-thread approximate implementation. Panels give (a) residual excess squared shift, (b) added noise per unit of shift removed and (c) clonal skill loss. Horizontal lines through cohort estimates give 95\% intervals. Open marks identify the transplant cohort and the approximate CREST result excluded from their respective means. The two summary rows show the qualifying-cohort means and one-sided 95\% upper limits. Both clonal-skill upper limits exceed 0.02. Additional file~1, A15 compares searches on the same five cohorts and gives the study-level intervals.\label{fig:fig2}}
+\figbmc{Fig2}{0.52}
+\caption{Thinning distortion, graph recovery and clonal skill across cohorts under exact and protocol-locked approximate neighbour search. (a) Mean total variation between one thinned draw's fate shares and the full snapshot's across all seven datasets for GA, GA-w and the uniform twin; dots are single thinned fates, and CREST (approximate guard failed) and the non-longitudinal transplant cohort are drawn open. (b--d) Residual excess squared shift (\(e_S\)), added noise per unit of shift removed (\(q\)) and clonal skill loss (\(K\)) with 95\% intervals for the single-thread exact reference (orange circles) and protocol-locked four-thread approximate analysis (grey squares). Summary rows give equal-cohort and equal-study means with one-sided 95\% upper limits [in brackets]; both clonal-skill upper limits exceed the 0.02 margin (Additional file~1, A7).\label{fig:fig2}}
 \end{figure}
 
 \subsection{Sensitivity to errors in the sampling fractions}
@@ -249,12 +249,12 @@ The equal-study mean difference was \(-0.01347\) (two-sided 95\% \(t\) interval 
 Omitting Jindal left this between-method difference at \(-0.01102\) for the remaining cohorts.
 The separate effect of adding weights within GA changed from \(-0.02153\) to \(+0.00512\) when Jindal was omitted.
 On cord blood, weights increased error for both methods.
-Additional file~1 gives each study's contrast and the uncertainty across studies (A13 and A15).
+Additional file~1 gives each study's contrast and the uncertainty across studies (A6 and A7).
 
 \begin{figure}[!tbp]
 \centering
 \figbmc{Fig4}{0.54}
-\caption{Weighting the walk and comparing the weighted methods on a common outcome. (a) Residual excess squared shift (\(e_S\)) and added noise per unit of shift removed (\(q\)) for GA and two CellRank kernels. (b) Residual shift for the weighting components, their combinations and TMD. Each family uses its own unweighted graph, twin and unthinned target. The grey line at one indicates that the entire excess shift remains. In (a--b), points and intervals describe datasets. Bars give the counted-dataset mean and hatching extends to its one-sided 95\% upper limit. (c) Raw clonal Brier error for weighted GA minus weighted TMD on identical cells and draws. Negative values favour weighted GA. Lines give pointwise 95\% paired clone-bootstrap intervals conditional on the draws. The diamond gives the equal-dataset mean. All six longitudinal datasets enter (c). The 234 draws repeat thinning within cohorts from four studies. The equal-study Brier interval is \(-0.02704\) to \(+0.00011\) (Additional file~1, A15).\label{fig:fig4}}
+\caption{Weighting the walk and comparing the weighted methods on a common outcome. (a) Residual excess squared shift (\(e_S\)) and added noise per unit of shift removed (\(q\)) for GA and two CellRank~2 kernels. (b) Residual shift across component ablations and target-measure diffusion (TMD) on a broken vertical axis, each relative to its own unweighted graph, twin and unthinned target. In (a--b), points and intervals describe datasets; bars give qualifying-cohort means with hatching to their one-sided 95\% upper limits. (c) Raw clonal Brier error for weighted GA minus weighted TMD across 234 matched draws (6 cohorts, 4 studies). Negative values favour weighted GA. Lines give pointwise 95\% paired clone-bootstrap intervals conditional on the draws, and equal-cohort and equal-study means are shown at the bottom (equal-study interval \(-0.02704\) to \(+0.00011\); Additional file~1, A6 and A7).\label{fig:fig4}}
 \end{figure}
 
 \subsection{Gates that cut through maturing states leave part of the shift when weights follow labels}
@@ -285,10 +285,14 @@ The disjoint-draw rank correlation was 0.58 (dataset-bootstrap 95\% interval 0.1
 The overlapping-draw correlation was 0.64.
 These data give no evidence of improved classification accuracy with the diagnostic at this threshold.
 
+\textbf{Prospective physical-sort study design.}
+Because observed between-cohort skill losses varied widely (SD 0.167), we computed the joint probability of passing both clauses of rule~K (observed mean loss \(\le 0.01\) and one-sided 95\% upper limit \(< 0.02\)) across specimen sample sizes for independent, normally distributed specimen-level losses (Fig.~\ref{fig:fig5}c).
+Under a true mean loss of zero, reaching 80\% (or 90\%) joint pass probability requires 8 (11) evaluable specimens at a planning between-specimen SD of 0.020, 41 (56) at SD~0.050, 156 (216) at SD~0.100, and 433 (599) at the historical between-cohort SD of 0.167, rising further when true mean loss is positive (\(+0.005\)) and becoming unattainable (capped at \(\le 0.50\)) once true mean loss meets or exceeds 0.010.
+
 \begin{figure}[!tbp]
 \centering
-\figbmc{Fig5}{0.34}
-\caption{Clonal calibration and a re-thinning diagnostic that failed to improve classification. (a) Calibration in the large per fate (mean estimated minus mean observed share over clones) for GA and GA-w, on cord blood with the mast-cell population thinned and on iEP with the reprogramming population thinned, with each estimate's skill, and beside them graph absorption on the unthinned data. (b) \(\hat{q}\) from re-thinning one sample against \(q\) measured against the full data on the five draws that did not enter \(\hat{q}\), for the 34 fates with both; lines at~1; \(\rho\) with its interval from a bootstrap over datasets; one fate with \(\hat{q} < 0\) is drawn below the log axis, and the one harmful fate without \(\hat{q}\) (CREST GLUBM2) is omitted. Three of five adverse fates triggered an alarm, one was missed and one lacked an estimate. Six of nine alarms were false. Correct classifications among the 34 paired fates numbered 27 for the diagnostic and 30 for always predicting benefit.\label{fig:fig5}}
+\figbmc{Fig5}{0.52}
+\caption{Clonal calibration, the re-thinning diagnostic and prospective physical-sort power requirements. (a) Calibration in the large per fate (mean estimated minus mean observed share over clones) for GA, GA-w and unthinned GA on cord blood (mast cells thinned) and iEP (reprogramming thinned), annotated with each fit's clonal skill (Additional file~1, A4). (b) Single-sample diagnostic \(\hat{q}\) against measured \(q\) across draws 2--6 for the 34 paired fates; dashed thresholds lie at~1, the bottom strip holds \(\hat{q} < 0\) and CREST GLUBM2 (\(\hat{q}\) undefined, \(q = 3.74\)) is omitted (Additional file~1, A5). (c) Probability of meeting both rule~K clauses as a function of independent evaluable specimens across assumed between-specimen standard deviations at zero true mean loss (left) and sensitivity to non-zero true mean losses (right).\label{fig:fig5}}
 \end{figure}
 
 \section{Discussion}
@@ -322,7 +326,7 @@ An independently profiled unsorted aliquot supplies the graph target.
 A separate lineage readout supplies the outcome for scoring clonal accuracy.
 Both methods would predict on common progenitors or through a projection fixed before scoring.
 One matched specimen can establish feasibility.
-Testing noninferiority requires independent biological units and a design sized for both clauses of rule~K.
+Testing noninferiority requires independent biological units and a design sized for both clauses of rule~K (Fig.~\ref{fig:fig5}c).
 The \emph{in vivo} harvest's stated design acts on the clonal outcomes as well as on the snapshot, so it can show consistency only.
 With the stated fractions as weights, GA-w was closer than GA to the clonal composition reweighted by the same fractions (Brier difference \(-0.014\), 95\% interval \(-0.019\) to \(-0.008\)) and farther from the observed composition (\(+0.016\)).
 When the fractions were varied, the heaviest myeloid weights scored best whatever fractions reweighted the composition, so this comparison does not identify the fractions.
@@ -334,7 +338,7 @@ The two Rest libraries contained 2,983 Neu annotations among 3,610 cells.
 Published Supplementary Methods \S2.6 and GEO describe harvest from marrow and spleen and approximate overall inclusion fractions of 10\% for Gr1+, 50\% for Ter119+ and 100\% for other subsets \cite{weinreb2020larry}.
 Neither source maps the individual IV4 libraries to sorting gates, tissues and retention fractions.
 These counts measure concordance between a library name and expression annotations.
-A quantitative comparison of recorded-gate and annotation-based weights requires that mapping (Additional file~1, A14).
+A quantitative comparison of recorded-gate and annotation-based weights requires that mapping (Additional file~1, A8).
 
 \section{Conclusions}
 
@@ -346,7 +350,7 @@ Testing the wider biological use requires matched sorted and unsorted aliquots p
 
 \subsection{Data and truth}
 
-Seven public lineage-tracing datasets were used (Table~\ref{tab:datasets}): six in which clones link early cells to later fates, and one transplant dataset whose clones were sampled at one time, reported beside the six.
+Seven public lineage-tracing datasets were used (Table~\ref{tab:datasets}): six in which clones link early cells to later fates, and one non-longitudinal transplant cohort whose clones were sampled at one time, evaluated separately from the six.
 Processed files came from GEO, figshare and scLTdb \cite{jiang2025scltdb}.
 Snapshots contain at most 12,000 cells.
 The six longitudinal snapshots retain every scored cell.
@@ -362,7 +366,7 @@ A design acts on the snapshot only and never touches the truth.
 
 \begin{table}[!tbp]
 \centering
-\caption{Datasets. Each dataset enters as a snapshot of at most 12,000 cells. Fates are end states with at least 30 cells in the snapshot. Scored cells are early cells whose clones have later end-state cells, outside the held-out quarter of clones; scored clones are the clones of the scored cells. The transplant dataset is reported beside the six.\label{tab:datasets}}
+\caption{Datasets. Each dataset enters as a snapshot of at most 12,000 cells. Fates are end states with at least 30 cells in the snapshot. Scored cells are early cells whose clones have later end-state cells, outside the held-out quarter of clones; scored clones are the clones of the scored cells. The non-longitudinal transplant cohort is evaluated separately.\label{tab:datasets}}
 \scriptsize
 \setlength{\tabcolsep}{3.5pt}
 \begin{tabularx}{\textwidth}{>{\raggedright\arraybackslash}p{2.3cm}>{\raggedright\arraybackslash}p{2.45cm}>{\raggedright\arraybackslash}p{2.6cm}>{\raggedright\arraybackslash}p{2.1cm}>{\raggedright\arraybackslash}Xrr}
@@ -417,7 +421,7 @@ For each fate, \(\mathrm{round}(f \cdot n)\) of the \(n\) unscored cells of its 
 Each draw has a uniform twin with the same number of cells, which keeps every scored cell and draws the rest uniformly from the snapshot's other cells.
 Every draw and twin has its own seed, fixed by dataset, design, fate and draw.
 The twin sets the floor of the shift: the change that losing the same number of cells at random makes.
-Beside design~A, and deciding nothing, the protocol read a design that thins a starting population of the \emph{in vivo} dataset, a control that thins one cohort at a time, the \emph{in vivo} harvest's stated design, and the transplant dataset (Additional file~1).
+In addition to design~A, and outside the primary decision criteria, the protocol recorded a design thinning a starting population of the \emph{in vivo} dataset, a single-cohort thinning control, the \emph{in vivo} harvest's stated design, and the transplant cohort (Additional file~1, A2, A8 and A9).
 
 \subsection{Estimands}
 
@@ -466,8 +470,8 @@ Fates with missing ratios are excluded from paired agreement and correlation, an
 \subsection{Protocol-locked retrospective validation}
 
 The protocol and code were fixed on 26 November.
-Before running confirmation, the coordinator saw benchmark results on these datasets (Additional file~1).
-Code hashes, the adapter pins and the complete run deviations are recorded in Additional file~1 (A1 and A11).
+Before running confirmation, the analyst had inspected earlier benchmark outcomes on these datasets (Additional file~1, A9).
+Code hashes, the adapter pins and the complete run deviations are recorded in Additional file~1 (A1 and A9).
 Each rule names a point estimate and a limit of its 95\% interval.
 \begin{itemize}
 \item \textbf{Guard.} The design must leave something to correct: the lower limit of \(C(\mathrm{GA}) - C(\mathrm{twin})\) is above 0, and \(C(\mathrm{twin})\) is at most a quarter of \(C(\mathrm{GA})\), a half in amplitude. A dataset whose guard fails gets no verdict.
@@ -481,7 +485,7 @@ At least four of the six must pass the guard.
 Rules~S, P and~K are read on the mean of the counted datasets' values: the point condition on the mean, and the interval condition on the upper limit of the mean's one-sided 95\% \(t\)-interval with \(k - 1\) degrees of freedom, \(k\) being the number of datasets counted.
 The claim needs all three.
 The protocol also reports study means and study omissions.
-For the subsequent study-level sensitivity (A15), we averaged cohorts within study, gave studies equal weight and calculated a one-sided 95\% \(t\) upper limit for each rule using the sample standard deviation of study means.
+For the subsequent study-level sensitivity (A7), we averaged cohorts within study, gave studies equal weight and calculated a one-sided 95\% \(t\) upper limit for each rule using the sample standard deviation of study means.
 Between-method Brier differences use a two-sided 95\% \(t\) interval.
 With three or four sources these intervals are approximate and highly sensitive to the represented studies.
 
@@ -489,7 +493,7 @@ The protocol was set on data that do not enter the results: the \emph{in vitro} 
 A planning run on the two datasets set six draws per fate; at their values, the three rules would hold together with probability 0.94 with four datasets and 0.97 with six.
 A simulation study tested recovery in expectation for design~A and for a design that thins intermediate cells committed toward one fate.
 Recovery held for design~A and failed for the other design, where weighting left 3\% to 16\% of the damage the design added; the claim was therefore restricted to designs on end populations.
-The run departed from the fixed protocol in four technical points that leave the primary design, its estimators, rules and datasets unchanged, and it was made after other analyses of the same datasets had been seen; Additional file~1 describes both.
+The run departed from the fixed protocol in four technical points that leave the primary design, its estimators, rules and datasets unchanged, and was conducted after prior benchmark outcomes had been inspected; Additional file~1 (A9) summarises both.
 
 \subsection{Exploratory analyses after the protocol-locked evaluation}
 
@@ -500,14 +504,14 @@ E6 used CellRank's connectivity and pseudotime kernels.
 E7/E7b assessed re-thinning, E8 the harvest-weight proxy, and E9/E12 the three weighting components.
 E10/E14 examined skill and absolute error, E11 reselected genes, E13 used fractional weights and E15 evaluated target-measure diffusion.
 E1, E6, E9 and E11 also included the transplant cohort.
-Each method-family recovery ratio used its own full graph, unweighted estimate and uniform twin.
+Each method-family recovery ratio used its own full graph, unweighted estimate and uniform twin; all exploratory aggregates, calibration tables and diagnostic breakdowns appear in Additional file~1 (A3--A5).
 
 For the additional comparison in Fig.~\ref{fig:fig4}c, we matched the masks, scored-cell order and fate order on all 234 draws.
 We averaged raw Brier error over draws, cells within clones, clones within the thinned fate, then equally over thinned fates.
 The two methods shared the observed clonal composition.
 Its sampling correction cancels in their paired difference.
 The 95\% intervals resampled the same clones across thinned fates (2,000 resamples, seed~0) conditional on the draws.
-Additional file~1 gives the crossed full-graph targets, contrasts within each family and averages under study omission.
+Additional file~1 (A6 and A7) gives the crossed full-graph targets, contrasts within each family and averages under study omission.
 
 \subsection{Computation}
 
@@ -520,7 +524,7 @@ Each draw and its twin ran at one thread under a fixed numerical setting that pi
 Between one and four threads, the approximate search changed fate shares by up to 0.25.
 With the exact search the largest differences were \(2.1 \times 10^{-7}\) for GA and \(2.3 \times 10^{-6}\) for the connectivity kernel, but \(1.3 \times 10^{-2}\) for the pseudotime kernel.
 All runs were made on one workstation (24 CPU cores, 60~GB memory); the analyses after the confirmation ran as single-thread processes on 18 cores.
-The public-input vignette runs one fully specified thinning and checks the cord-blood point in Fig.~\ref{fig:fig4}c (Additional file~1, A12).
+The public-input vignette runs one fully specified thinning and checks the cord-blood point in Fig.~\ref{fig:fig4}c (Additional file~1, A1).
 
 \section*{Abbreviations}
 
@@ -531,8 +535,8 @@ GA, graph absorption. GA-w, design-weighted graph absorption. GA-out, graph abso
 \noindent\textbf{Availability of data and materials.} GEO holds the \emph{in vivo} and cytokine data (GSM4185643 and GSM4185644).
 The cord-blood data are available under GEO GSE276896 and Figshare 27908142.
 The processed LSK, iEP, CREST and transplant datasets are in the scLTdb deposit \cite{jiang2025scltdb} (\href{https://doi.org/10.5281/zenodo.12176634}{doi:10.5281/zenodo.12176634}).
-Analysis code, frozen protocols, the public-input vignette, LaTeX sources and the companion workflow schematic are available at \url{https://github.com/PeterPonyu/scrl3-design-weighting} under the MIT licence and archived on Zenodo (\href{https://doi.org/10.5281/zenodo.24774349}{doi:10.5281/zenodo.24774349}) \cite{fu2026scrl3code}.
-Derived numerical source tables, supporting JSON records (\nolinkurl{scRL3-supporting-records.zip}) and the supplementary workbook (\nolinkurl{Supplementary_Source_Data.xlsx}) are archived as source data on Figshare (\href{https://doi.org/10.6084/m9.figshare.35203708}{doi:10.6084/m9.figshare.35203708}) \cite{fu2026scrl3data}.
+Analysis code, frozen protocols, the public-input vignette, LaTeX sources and standalone vector figures (\nolinkurl{Fig*.svg} and single-file \nolinkurl{scRL3-figures.html}) are available at \url{https://github.com/PeterPonyu/scrl3-design-weighting} under the MIT licence and archived on Zenodo (\href{https://doi.org/10.5281/zenodo.24774349}{doi:10.5281/zenodo.24774349}) \cite{fu2026scrl3code}.
+Derived numerical source tables, archived multi-page per-fate TSVs, supporting JSON records (\nolinkurl{scRL3-supporting-records.zip}) and the supplementary workbook (\nolinkurl{Supplementary_Source_Data.xlsx}) are archived as source data on Figshare (\href{https://doi.org/10.6084/m9.figshare.35203708}{doi:10.6084/m9.figshare.35203708}) \cite{fu2026scrl3data}.
 
 \noindent\textbf{Ethics approval and consent to participate.} Not applicable.
 This study reanalyses public single-cell datasets and does not recruit participants or collect new animal or human specimens.
@@ -549,7 +553,7 @@ This study reanalyses public single-cell datasets and does not recruit participa
 
 \section*{Additional files}
 
-\noindent\textbf{Additional file 1.} The supplement (\nolinkurl{scRL3-additional-file-1.pdf}, with attached archive \nolinkurl{scRL3-supporting-records.zip}, also deposited with \nolinkurl{Supplementary_Source_Data.xlsx} on Figshare at \href{https://doi.org/10.6084/m9.figshare.35203708}{doi:10.6084/m9.figshare.35203708}) records deviations D1--D4, prior exposure, the CREST guard, per-cohort and per-fate outcomes, E1--E15, the diagnostic, the common-target reanalysis, IV4 library counts and study-level uncertainty for both neighbour searches, plus input hashes and public-input vignette instructions in A1 and A12. A standalone vector overview schematic (\nolinkurl{Fig1_schematic_overview.svg} and single-file \nolinkurl{Fig1_schematic_overview.html}) is included in the GitHub and Zenodo code repository.
+\noindent\textbf{Additional file 1.} The concise supplement (\nolinkurl{scRL3-additional-file-1.pdf}, with attached archive \nolinkurl{scRL3-supporting-records.zip}, also deposited with \nolinkurl{Supplementary_Source_Data.xlsx} on Figshare at \href{https://doi.org/10.6084/m9.figshare.35203708}{doi:10.6084/m9.figshare.35203708}) covers A1--A9: input SHA-256 hashes and public-input vignette instructions (A1), cohort-level validation and the CREST guard (A2), exploratory robustness checks (A3), absolute errors and calibration mechanism (A4), re-thinning diagnostic summary (A5), common-outcome GA-w versus TMD-w comparisons (A6), study-level uncertainty and search comparisons (A7), day-9 IV4 library annotations (A8), and protocol deviations D1--D4, prior exposure and the archive index (A9; archiving multi-page per-fate TSVs and verbatim logs). Complete standalone vector figures (\nolinkurl{Fig*.svg} and single-file \nolinkurl{scRL3-figures.html}) are included in the GitHub and Zenodo code archive.
 
 \bibliographystyle{sn-vancouver-num}
 \bibliography{references}

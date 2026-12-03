@@ -4,15 +4,18 @@
 
 Built directly into `manuscript_bmc/output/` and checksummed in `output/MANIFEST.sha256`:
 
-- `output/scRL3-manuscript.pdf` — *BMC Bioinformatics* Research article built from `latex/main.tex` (`newtxtext`/`newtxmath` + `tgheros`, `sn-vancouver-num.bst`) with vector Figs. 1–5 (`figures/Fig1.pdf`–`Fig5.pdf`).
-- `output/scRL3-additional-file-1.pdf` — LaTeX Additional file 1 (A1–A15) built from `latex/additional_file_1.tex` and `latex/generated/addfile_body.tex`, with `scRL3-supporting-records.zip` embedded as a PDF attachment.
-- `output/scRL3-supporting-records.zip` — Companion archive of the 29 verified protocol, analysis, provenance, and vignette files plus `CONTENTS.tsv`.
+- `output/scRL3-manuscript.pdf` — *BMC Bioinformatics* Research article built from `latex/main.tex` (`newtxtext`/`newtxmath` + `tgheros`, `sn-vancouver-num.bst`) with vector Figs 1–5 (`figures/Fig1.pdf`–`Fig5.pdf`, including the embedded Figure 1 design schematic and Fig 5c prospective physical-sort power panel).
+- `output/scRL3-additional-file-1.pdf` — Concise LaTeX Additional file 1 (`A1–A9`) built from `latex/additional_file_1.tex` and `latex/generated/addfile_body.tex`, with `scRL3-supporting-records.zip` embedded as a PDF attachment.
+- `output/scRL3-supporting-records.zip` — Companion archive of the 35 verified protocol, analysis, archived per-fate TSV, provenance, and vignette files plus `CONTENTS.tsv`.
+- `output/scRL3-figures.html` and `output/Fig*.svg` — Self-contained single-file HTML gallery bundling all five standalone vector SVG figures alongside per-figure SVGs and `figures/provenance.tsv` (882 mark-level rows).
 
-## Standalone companion schematic
+## Standalone schematic, figure generator & verification
 
-- `figures/Fig1_schematic_overview.svg` — Generated vector schematic summarizing controlled thinning, inverse-probability walk weighting, protocol rules, and prospective physical-sort planning.
+- `figures/Fig1_schematic_overview.svg` — Generated vector schematic (canonical Figure 1) summarizing controlled thinning, inverse-probability walk weighting, protocol rules, and prospective physical-sort planning.
 - `figures/Fig1_schematic_overview.html` — Self-contained single-file HTML viewer embedding the vector SVG with one-click SVG download.
-- `figures/make_schematic_overview.py` — Deterministic generator for the SVG, HTML, and PDF schematic.
+- `figures/make_schematic_overview.py` — Deterministic generator for the Figure 1 SVG, HTML, and PDF schematic.
+- `figures/make_figures.py` — Deterministic generator for Figs 2–5 (SVG, PDF, 300-dpi PNG, `provenance.tsv`) and `scRL3-figures.html`.
+- `verify_numbers.py` — Independent programmatic mathematical and statistical verification script checking all reported ratios, exact numerical integrals across `skill_loss_design.tsv`, paired Brier differences, and frozen SHA-256 hashes.
 
 ## Archival repositories and DOIs
 

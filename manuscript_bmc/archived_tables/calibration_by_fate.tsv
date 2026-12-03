@@ -1,0 +1,14 @@
+Cohort	Thinned_population	Scored_outcome	Observed_share	Bias_full_GA	Bias_GA	Bias_GAw	Brier_GA	Brier_GAw
+Cord blood	Mast cell	Mast cell	0.3867	0.4951	0.4142	0.4716	0.3212	0.381
+Cord blood	Mast cell	Monocyte	0.5518	-0.4623	-0.3969	-0.444	0.3011	0.3507
+Cord blood	Mast cell	DC	0.0616	-0.0329	-0.0173	-0.0276	0.0301	0.0306
+Cord blood	Monocyte	Mast cell	0.3867	0.4951	0.5037	0.4934	0.4205	0.4065
+Cord blood	Monocyte	Monocyte	0.5518	-0.4623	-0.4723	-0.4611	0.3852	0.3711
+Cord blood	Monocyte	DC	0.0616	-0.0329	-0.0314	-0.0322	0.0309	0.0308
+Cord blood	DC	Mast cell	0.3867	0.4951	0.4972	0.4976	0.4109	0.4118
+Cord blood	DC	Monocyte	0.5518	-0.4623	-0.4582	-0.4599	0.3666	0.3685
+Cord blood	DC	DC	0.0616	-0.0329	-0.039	-0.0378	0.0318	0.0317
+CellTag-multi iEP	reprogramming	reprogramming	0.6673	-0.0155	-0.3156	-0.0707	0.2528	0.1482
+CellTag-multi iEP	reprogramming	dead-end	0.3327	0.0155	0.3156	0.0707	0.2528	0.1482
+CellTag-multi iEP	dead-end	reprogramming	0.6673	-0.0155	0.1502	0.0198	0.177	0.1448
+CellTag-multi iEP	dead-end	dead-end	0.3327	0.0155	-0.1502	-0.0198	0.177	0.1448

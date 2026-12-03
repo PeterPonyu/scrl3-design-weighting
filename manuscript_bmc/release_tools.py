@@ -113,8 +113,8 @@ def build_excel_from_additional_file(xlsx_path: Path) -> None:
     ws0.append(["Item", "Description"])
     ws0.append(["Study", "Recovering graph-based cell-fate predictions after random thinning of terminal populations"])
     ws0.append(["Author", "Zeyu Fu (ORCID: 0009-0001-8329-0108), Army Medical University"])
-    ws0.append(["Contents", "Tables A2-A15 from ADDITIONAL_FILE_1.md plus figure provenance (provenance.tsv) and skill-loss design grid."])
-    ws0.append(["Companion archive", "scRL3-supporting-records.zip holds all 29 verified protocol, analysis, provenance, and vignette files + CONTENTS.tsv."])
+    ws0.append(["Contents", "Concise verification summary (A1-A9), full multi-page per-fate TSVs, figure provenance (882 rows), and skill-loss design grid."])
+    ws0.append(["Companion archive", "scRL3-supporting-records.zip holds the verified protocol, analysis, archived TSV, provenance, and vignette files + CONTENTS.tsv."])
 
     lines = (MANUSCRIPT_DIR / "ADDITIONAL_FILE_1.md").read_text().splitlines()
     sec = "Intro"
@@ -142,6 +142,9 @@ def build_excel_from_additional_file(xlsx_path: Path) -> None:
         i += 1
 
     for sname, p in [
+        ("Archived_Per_Fate_Confirm", MANUSCRIPT_DIR / "archived_tables" / "per_fate_confirmation.tsv"),
+        ("Archived_Diagnostic_39Fates", MANUSCRIPT_DIR / "archived_tables" / "diagnostic_39fates.tsv"),
+        ("Archived_Calibration_ByFate", MANUSCRIPT_DIR / "archived_tables" / "calibration_by_fate.tsv"),
         ("Figure_Provenance", MANUSCRIPT_DIR / "figures" / "provenance.tsv"),
         ("Skill_Loss_Design", REPO_ROOT / "review" / "2026-12-02-round3" / "skill_loss_design.tsv"),
     ]:
@@ -188,7 +191,7 @@ def stage() -> None:
             dst.parent.mkdir(parents=True, exist_ok=True)
             shutil.copy2(src, dst)
 
-    # 3. Manuscript BMC scripts, vignette, LaTeX, and lightweight vector figures (exclude PNGs & PDFs >500KB)
+    # 3. Manuscript BMC scripts, vignette, archived TSVs, LaTeX, and vector figures (exclude PNGs)
     mb_dst = GH_DIR / "manuscript_bmc"
     mb_dst.mkdir(parents=True, exist_ok=True)
     for fn in (
@@ -201,6 +204,7 @@ def stage() -> None:
         "vignette-requirements.txt",
         "build_additional_file.py",
         "build_latex.py",
+        "verify_numbers.py",
         "CURRENT.md",
         "release_tools.py",
     ):
@@ -208,33 +212,51 @@ def stage() -> None:
         if p.exists():
             shutil.copy2(p, mb_dst / fn)
 
+    copy_clean_tree(MANUSCRIPT_DIR / "archived_tables", mb_dst / "archived_tables")
     copy_clean_tree(MANUSCRIPT_DIR / "figures", mb_dst / "figures", exclude_exts=(".pyc", ".png"))
-    copy_clean_tree(MANUSCRIPT_DIR / "latex", mb_dst / "latex")
+    copy_clean_tree(MANUSCRIPT_DIR / "latex", mb_dst / "latex", exclude_exts=(".pyc", ".png"))
+
+    src_zip = MANUSCRIPT_DIR / "output" / "scRL3-supporting-records.zip"
+    assert src_zip.exists(), f"Missing {src_zip}; run build_latex.py first"
+    with zipfile.ZipFile(src_zip) as zf:
+        n_src_files = sum(1 for n in zf.namelist() if n != "CONTENTS.tsv")
 
     z_doi = dois["zenodo_doi"] or "(reserved on deposit)"
     f_doi = dois["figshare_doi"] or "(reserved on deposit)"
 
     readme_text = f"""# scRL3 Design-Weighted Graph Absorption
 
-Code, frozen protocols, public-input vignette, and LaTeX manuscript sources for:
+Reproducible code, frozen protocols, public-input vignette, independent numerical verification, vector figures, and LaTeX manuscript sources for:
 
 > **Recovering graph-based cell-fate predictions after random thinning of terminal populations**  
 > Zeyu Fu (ORCID: 0009-0001-8329-0108), Army Medical University
 
-## Repository scope (code only)
+## Overview
 
-Raw single-cell datasets (`*.h5ad`) and large per-draw result matrices (`results/`, ~2.9 GB) are **not** stored in this code repository:
+Under controlled 20% random thinning of terminal populations across longitudinal single-cell cohorts, inverse-probability weighting (`1/f`) inside principal components, weight-cut kNN neighbour lists, and the transition walk recovers nearly all of the unthinned graph absorption shift (`e_S = 0.018`, 95% UL `0.043` locked; `0.041`, UL `0.090` exact) while keeping added variance modest (`q` UL `0.210–0.225`) and extending cleanly to CellRank 2 kernels. Clonal noninferiority remains unresolved (`K` UL `0.069` locked, `0.051` exact vs `0.02` margin), and we quantify the specimen sample sizes needed to test clonal noninferiority under physical sorting.
+
+## Archives & DOIs
+
+Raw single-cell datasets (`*.h5ad`) and full per-draw result matrices (`results/`, ~2.9 GB) are excluded from the Git repository and linked externally:
 
 - **GitHub (code, vignette & LaTeX sources):** {GITHUB_URL}
-- **Zenodo (archived code & protocol scripts):** https://doi.org/{z_doi}
-- **Figshare (source data, numerical result tables & supporting records):** https://doi.org/{f_doi}
+- **Zenodo (archived code, protocols & vector figure bundle):** https://doi.org/{z_doi}
+- **Figshare (source data archive `scRL3-supporting-records.zip` & workbook `Supplementary_Source_Data.xlsx`):** https://doi.org/{f_doi}
 
-## Contents
+## Repository structure
 
-- `code/` — Design-weighted graph absorption, CellRank/TMD comparisons, confirmation harness, and exploratory unit scripts.
+- `code/` — Design-weighted graph absorption, CellRank 2 and target-measure diffusion comparisons, confirmation harness, and exploratory unit scripts.
 - `PREP_PROTOCOL.md`, `results/protocol/FIXED.md`, `results/protocol/DEVIATIONS.md` — Frozen confirmation and exploratory protocol records.
-- `manuscript_bmc/` — Manuscript text (`DRAFT_v1.md`), public-input vignette (`PUBLIC_VIGNETTE.md`, `public_vignette.py`), Additional file 1 builder (`build_additional_file.py`), figure generator (`figures/make_figures.py`), schematic overview (`figures/Fig1_schematic_overview.svg`, `Fig1_schematic_overview.html`), and canonical LaTeX builder (`build_latex.py`).
-- `DATA_RECORD.md` — Public accession list (GEO, Figshare, scLTdb) for all seven cohorts.
+- `manuscript_bmc/` — Manuscript text (`DRAFT_v1.md`), public-input vignette (`PUBLIC_VIGNETTE.md`, `public_vignette.py`), Additional file 1 builder (`build_additional_file.py`, sections `A1–A9`), numerical verifier (`verify_numbers.py`), standalone vector SVGs and interactive HTML viewers (`figures/*.svg`, `figures/Fig1_schematic_overview.html`, `figures/scRL3-figures.html`), and canonical LaTeX builder (`build_latex.py`).
+- `DATA_RECORD.md` — Public accessions (GEO, Figshare, scLTdb) for all seven cohorts.
+
+## Quick verification
+
+```sh
+python3 manuscript_bmc/verify_numbers.py
+python3 -B manuscript_bmc/public_vignette.py --check
+python3 manuscript_bmc/build_latex.py
+```
 
 ## License
 
@@ -253,9 +275,9 @@ All seven public single-cell lineage-tracing cohorts analysed in this study are 
 | CellTag-multi iEP | Mouse fibroblast-to-iEP reprogramming | scLTdb (doi:10.5281/zenodo.12176634) |
 | CREST | Mouse ventral midbrain | scLTdb (doi:10.5281/zenodo.12176634) |
 | Cord blood | Human cord-blood CD34+ cells | GEO GSE276896; Figshare 27908142 |
-| Transplant (reported beside) | Mouse haematopoiesis, LT-HSC transplant | scLTdb (doi:10.5281/zenodo.12176634) |
+| Transplant (non-longitudinal) | Mouse haematopoiesis, LT-HSC transplant | scLTdb (doi:10.5281/zenodo.12176634) |
 
-Derived numerical result records, JSON audits, figure provenance, and `Supplementary_Source_Data.xlsx` are deposited on Figshare (`doi:{f_doi}`).
+Derived numerical result records, archived per-fate TSVs ({n_src_files} files plus `CONTENTS.tsv` in `scRL3-supporting-records.zip`), mark-level figure provenance, and `Supplementary_Source_Data.xlsx` are deposited on Figshare (`doi:{f_doi}`).
 """
 
     (GH_DIR / "README.md").write_text(readme_text)
@@ -299,11 +321,11 @@ Author: Zeyu Fu (ORCID: 0009-0001-8329-0108), Army Medical University
 
 ## Files
 
-- `scRL3-supporting-records.zip` — Verified 29-file archive of frozen confirmation records, exploratory JSONs, deviations, figure provenance, and public-input vignette with `CONTENTS.tsv`.
-- `Supplementary_Source_Data.xlsx` — Multi-sheet spreadsheet containing Additional file 1 tables A2–A15, figure provenance, and the skill-loss sample-size grid.
+- `scRL3-supporting-records.zip` — Verified {n_src_files}-file archive of frozen confirmation records, exploratory JSONs, archived multi-page per-fate TSVs, deviations, figure provenance (`882` rows), sample-size planning grid, and public-input vignette with `CONTENTS.tsv`.
+- `Supplementary_Source_Data.xlsx` — Multi-sheet spreadsheet containing Additional file 1 tables `A1–A9`, archived per-fate confirmation, diagnostic and calibration TSVs, mark-level figure provenance, and the skill-loss sample-size grid.
 - `MANIFEST.tsv` — Byte sizes, MD5, and SHA-256 checksums for this deposit.
 
-Code, vignette, and LaTeX manuscript sources are hosted separately on GitHub ({GITHUB_URL}) and Zenodo (doi:{z_doi}).
+Code, vignette, standalone vector SVGs (`Fig*.svg`, `scRL3-figures.html`), and LaTeX manuscript sources are hosted separately on GitHub ({GITHUB_URL}) and Zenodo (doi:{z_doi}).
 """
     (FIGSHARE_DIR / "README.md").write_text(fig_readme)
     m_rows = ["filename\tbytes\tmd5\tsha256"]
@@ -349,9 +371,11 @@ def sync_zenodo_draft() -> str:
             "title": "Code, frozen protocols, and public vignette for: Recovering graph-based cell-fate predictions after random thinning of terminal populations",
             "creators": [{"name": "Fu, Zeyu", "affiliation": "Army Medical University", "orcid": "0009-0001-8329-0108"}],
             "description": (
-                "<p>Implementation of design-weighted graph absorption, CellRank and target-measure diffusion comparisons, "
-                "frozen confirmation and exploratory protocols, public-input vignette, and LaTeX manuscript sources. "
-                "Derived numerical source tables and supporting JSON archives are deposited separately on Figshare.</p>"
+                "<p>Implementation of design-weighted graph absorption, CellRank 2 and target-measure diffusion "
+                "comparisons, frozen confirmation and exploratory protocols, public-input vignette, independent "
+                "numerical verification scripts, standalone vector figures (SVG and self-contained HTML), and LaTeX "
+                "manuscript sources. Derived numerical source tables, archived multi-page per-fate TSVs, and "
+                "multi-sheet source workbooks are deposited separately on Figshare.</p>"
             ),
             "access_right": "open",
             "license": "mit",
@@ -415,11 +439,19 @@ def sync_figshare_private() -> tuple[str, str]:
     headers = {"Authorization": f"token {tok}"}
     state = json.loads(FIGSHARE_STATE.read_text()) if FIGSHARE_STATE.exists() else {}
 
+    src_zip = MANUSCRIPT_DIR / "output" / "scRL3-supporting-records.zip"
+    with zipfile.ZipFile(src_zip) as zf:
+        n_src_files = sum(1 for n in zf.namelist() if n != "CONTENTS.tsv")
+
     title = "Source data and supporting records for: Recovering graph-based cell-fate predictions after random thinning of terminal populations"
     desc = (
-        "Complete verified supporting records (29 files + CONTENTS.tsv in scRL3-supporting-records.zip) and "
-        "Supplementary_Source_Data.xlsx for design-weighted graph absorption under terminal population thinning. "
-        f"Analysis code and public vignette are hosted at {GITHUB_URL}."
+        f"<p>Verified supporting records package ({n_src_files} files plus CONTENTS.tsv SHA-256 manifest in "
+        "<code>scRL3-supporting-records.zip</code>) and <code>Supplementary_Source_Data.xlsx</code> "
+        "(Additional file 1 verification tables A1–A9, archived multi-page per-fate confirmation/diagnostic/"
+        "calibration TSVs, 882-row figure provenance, and prospective specimen sample-size grid) "
+        "for design-weighted graph absorption under terminal population thinning.</p>"
+        f"<p>Analysis code, protocols, public vignette, standalone vector figures, and LaTeX manuscript sources "
+        f'are hosted at <a href="{GITHUB_URL}">{GITHUB_URL}</a>.</p>'
     )
 
     if "id" not in state:
@@ -440,6 +472,17 @@ def sync_figshare_private() -> tuple[str, str]:
         }
         FIGSHARE_STATE.write_text(json.dumps(state, indent=2) + "\n")
         print(f"Created Figshare private item {aid} (reserved DOI: {state['reserved_doi']})")
+    else:
+        art_chk = _req("GET", f"{FIGSHARE_API}/account/articles/{state['id']}", headers=headers).json()
+        assert not art_chk.get("is_public") and art_chk.get("status") != "public", "Figshare item is already public!"
+        _req(
+            "PUT",
+            f"{FIGSHARE_API}/account/articles/{state['id']}",
+            headers=headers,
+            json={"title": title, "description": desc},
+        )
+        state["title"] = title
+        FIGSHARE_STATE.write_text(json.dumps(state, indent=2) + "\n")
 
     art = _req("GET", f"{FIGSHARE_API}/account/articles/{state['id']}", headers=headers).json()
     assert not art.get("is_public") and art.get("status") != "public", "Figshare item is already public!"
@@ -491,21 +534,16 @@ def sync_figshare_private() -> tuple[str, str]:
 
 
 def push_github(commit_msg: str) -> None:
+    repo_desc = "Reproducible code, frozen protocols, public vignette, vector figures, verification scripts, and LaTeX sources for scRL3 design-weighted graph absorption"
     chk = subprocess.run(["gh", "repo", "view", GITHUB_REPO], text=True, capture_output=True)
     if chk.returncode != 0:
         subprocess.run(
-            [
-                "gh",
-                "repo",
-                "create",
-                GITHUB_REPO,
-                "--public",
-                "--description",
-                "Code, frozen protocols, vignette, and LaTeX sources for scRL3 design-weighted graph absorption",
-            ],
+            ["gh", "repo", "create", GITHUB_REPO, "--public", "--description", repo_desc],
             check=True,
         )
         print(f"Created public GitHub repo {GITHUB_URL}")
+    else:
+        subprocess.run(["gh", "repo", "edit", GITHUB_REPO, "--description", repo_desc], check=True)
 
     if not (GH_DIR / ".git").exists():
         subprocess.run(["git", "init", "-b", "main"], cwd=GH_DIR, check=True)
@@ -523,7 +561,7 @@ def push_github(commit_msg: str) -> None:
 def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("cmd", choices=("stage", "draft-deposit", "push-github", "all"))
-    ap.add_argument("--message", default="Sync lean scRL3 design-weighting code, protocols, and manuscript sources")
+    ap.add_argument("--message", default="Update lean scRL3 design-weighting code, vector figures, verification scripts, and manuscript sources")
     args = ap.parse_args()
 
     if args.cmd in ("stage", "all"):
