@@ -19,8 +19,9 @@ Raw single-cell expression files (`*.h5ad`) and processed result tables are stor
 
 ## Layout
 
-- `code/`: Design-weighted graph absorption (`jumplib.py`), AMG conjugate-gradient full-size solver (`jumplib_amg.py`), thinning designs and exact-neighbour evaluation (`protocol_b.py`, `prep_units.py`), CellRank 2 and target-measure diffusion comparisons, multi-estimator wrappers (`weighted_entrants/`), and simulation/sensitivity scripts.
-- `DATA_RECORD.md`: Public accessions (GEO, Figshare, scLTdb) for all seven cohorts.
+- `code/`: Design-weighted graph absorption (`jumplib.py`), AMG conjugate-gradient full-size solver (`jumplib_amg.py`), thinning designs and exact-neighbour evaluation (`protocol_b.py`, `prep_units.py`), CellRank 2 and target-measure diffusion comparisons, multi-estimator wrappers (`weighted_entrants/`), and simulation/sensitivity scripts. Some evaluation scripts reuse shared estimator environments and helper adapters from the companion benchmark codebase (`../external-envs`; `code/test_b.py` retains its frozen path to preserve its SHA-256 hash in `FIXED.md`).
+- `results/protocol/` and `PREP_PROTOCOL.md`: Frozen confirmation lock (`FIXED.md`), logged deviations (`DEVIATIONS.md`, including harness commit IDs `e89f0c1d` / `dd7f6dca` / `0a09cff6` under D3), pre-lock synthetic check (`synthetic/analysis.json`), and post-lock exploratory protocol (`PREP_PROTOCOL.md`).
+- `DATA_RECORD.md`: Public accessions (GEO, Figshare, scLTdb) for all seven cohorts. Note that server-generated records in the Figshare archive carry server-local UTC+8 timestamps (16 hours ahead of PST).
 
 ## License
 
