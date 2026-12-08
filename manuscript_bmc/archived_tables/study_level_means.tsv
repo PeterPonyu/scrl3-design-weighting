@@ -1,7 +1,0 @@
-Search_and_datasets	Unit	n	e_S_mean	e_S_upper	q_mean	q_upper	K_mean	K_upper
-Locked approximate, four threads	Dataset	5	0.017964	0.042708	0.135557	0.210381	-0.089934	0.068888
-Locked approximate, four threads	Study	3	0.023165	0.061275	0.145441	0.229079	-0.063505	0.179931
-Exact, same five datasets	Dataset	5	0.019076	0.045578	0.129118	0.200952	-0.09336	0.06499
-Exact, same five datasets	Study	3	0.023736	0.059994	0.137193	0.207704	-0.066884	0.171208
-Exact, all six passing the guard	Dataset	6	0.040992	0.089659	0.152503	0.225261	-0.075892	0.051285
-Exact, all six passing the guard	Study	4	0.055444	0.132874	0.170251	0.257813	-0.047301	0.095999

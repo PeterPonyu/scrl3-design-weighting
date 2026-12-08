@@ -1,8 +1,0 @@
-Dataset	Thinned_samples	GAw_samples_above_0.05	CKw_samples_above_0.05	GAw_largest_change	CKw_largest_change
-In vivo (LARRY)	48	10	3	0.195892	0.130797
-Cytokine (LARRY)	48	4	0	0.161794	0.041258
-CellTag-multi LSK	42	5	0	0.158692	0.037556
-CellTag-multi iEP	12	0	0	0.01361	0.01093
-CREST	66	2	1	0.167416	0.065921
-Cord blood	18	0	0	0.012507	0.016237
-Pooled	234	21	4	0.195892	0.130797

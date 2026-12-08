@@ -1,7 +1,0 @@
-Thinning	Guard_of_20	e_S_mean	e_S_upper	q_mean	q_upper	Rules_S_and_P
-Pairs, 0.1 and 0.5 (both orders)	20	0.009041	0.021708	0.073981	0.091635	held
-Pairs, 0.2 and 0.2	20	-0.058433	-0.039932	0.03683	0.050119	held
-Three, 0.1, 0.2 and 0.5 (all orders)	18	-0.146206	-0.094229	0.098815	0.123489	held
-One, 0.1	20	0.026524	0.037727	0.07282	0.091456	held
-One, 0.2	20	-0.002379	0.003363	0.037148	0.050256	held
-One, 0.5	20	-0.026416	-0.019759	0.025114	0.035347	held
