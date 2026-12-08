@@ -2,9 +2,10 @@
 
 Reuses E1 cached bundles, exact thinned masks, and E1 stored CR-PT full / unweighted / twin arrays
 (results/prep/E1/CR-PT/) without modifying E1 or any frozen confirmation file.
-Tests two weighted-DPT variants on all 6 Tier-1 datasets x 39 fates x 6 draws (234 thinned units):
-  w_pca_dpt  : DPT with unweighted operator on weighted-PCA neighbour graph (pcw, Dw, cw)
-  w_full_dpt : DPT with exact replicated-equivalent design-weighted diffusion operator on (pcw, Dw, cw)
+Tests three DPT variants on all 6 Tier-1 datasets x 39 fates x 6 draws (234 thinned units):
+  w_pca_dpt      : DPT with unweighted operator on weighted-PCA neighbour graph (pcw, Dw, cw)
+  w_full_dpt     : DPT with exact replicated-equivalent design-weighted diffusion operator on (pcw, Dw, cw)
+  fixed_full_dpt : unthinned full-snapshot DPT held fixed on retained cells (direct test of ordering perturbation)
 """
 import argparse
 import concurrent.futures
@@ -105,14 +106,14 @@ def _worker_dataset(ds):
 
     # 1. Verify m=1 unit-weight equivalence on full snapshot against E1 stored full.npz
     full_e1 = dict(np.load(os.path.join(e1_dir, 'full.npz')))['GA']
+    kidx_full = np.arange(B['n'])
+    pc0_f = P.pcs(B, kidx_full, np.ones(B['n'], int), 'fixed')
+    Dm_f, conn_f = U.neighbours_exact(pc0_f)
+    pt_stock_f = U.dpt_of(pc0_f, Dm_f, conn_f, start_all)
     vpath = os.path.join(OUT, 'verify', f'{ds}.json')
     if os.path.exists(vpath):
         verify_rec = json.load(open(vpath))
     else:
-        kidx_full = np.arange(B['n'])
-        pc0_f = P.pcs(B, kidx_full, np.ones(B['n'], int), 'fixed')
-        Dm_f, conn_f = U.neighbours_exact(pc0_f)
-        pt_stock_f = U.dpt_of(pc0_f, Dm_f, conn_f, start_all)
         pt_w1_f = dpt_weighted(pc0_f, conn_f, start_all, np.ones(B['n']))
         H_w1_f = J.solve(U.pt_transition(Dm_f, conn_f, pt_w1_f), B['end_of'], K).H
         verify_rec = dict(
@@ -125,7 +126,7 @@ def _worker_dataset(ds):
             json.dump(verify_rec, fh, indent=1)
 
     # Link/copy E1 full.npz and twins once per variant so protocol_b.summarise_design works directly
-    for var in ('w_pca_dpt', 'w_full_dpt'):
+    for var in ('w_pca_dpt', 'w_full_dpt', 'fixed_full_dpt'):
         udir = os.path.join(OUT, var, ds, 'units')
         os.makedirs(udir, exist_ok=True)
         dst_full = os.path.join(udir, 'full.npz')
@@ -143,14 +144,18 @@ def _worker_dataset(ds):
             e1_t = os.path.join(e1_dir, t_name + '.npz')
             p_pca = _unit_path('w_pca_dpt', ds, fate, draw)
             p_full = _unit_path('w_full_dpt', ds, fate, draw)
+            p_fix = _unit_path('fixed_full_dpt', ds, fate, draw)
             # Ensure twin file copied for protocol_b
-            for var in ('w_pca_dpt', 'w_full_dpt'):
+            for var in ('w_pca_dpt', 'w_full_dpt', 'fixed_full_dpt'):
                 dst_t = os.path.join(OUT, var, ds, 'units', t_name + '.npz')
                 if not os.path.exists(dst_t):
                     os.makedirs(os.path.dirname(dst_t), exist_ok=True)
                     tz = dict(np.load(e1_t))
                     np.savez_compressed(dst_t, **tz)
-            if os.path.exists(p_pca) and os.path.exists(p_full):
+            need_pca = not os.path.exists(p_pca)
+            need_full = not os.path.exists(p_full)
+            need_fix = not os.path.exists(p_fix)
+            if not (need_pca or need_full or need_fix):
                 continue
 
             uz = dict(np.load(e1_u))
@@ -172,13 +177,18 @@ def _worker_dataset(ds):
             pcw = P.pcs(B, kidx, m, 'fixed')
             Dw, cw = U.neighbours_exact(pcw)
 
-            pt_pca = dpt_weighted(pcw, cw, start_all[kidx], np.ones(len(kidx)))
-            H_pca = J.solve(U.col_weighted(U.pt_transition(Dw, cw, pt_pca), m), end_of, K).H
+            to_save = []
+            if need_pca:
+                pt_pca = dpt_weighted(pcw, cw, start_all[kidx], np.ones(len(kidx)))
+                to_save.append((p_pca, J.solve(U.col_weighted(U.pt_transition(Dw, cw, pt_pca), m), end_of, K).H))
+            if need_full:
+                pt_full = dpt_weighted(pcw, cw, start_all[kidx], m)
+                to_save.append((p_full, J.solve(U.col_weighted(U.pt_transition(Dw, cw, pt_full), m), end_of, K).H))
+            if need_fix:
+                pt_fix = pt_stock_f[kidx]
+                to_save.append((p_fix, J.solve(U.col_weighted(U.pt_transition(Dw, cw, pt_fix), m), end_of, K).H))
 
-            pt_full = dpt_weighted(pcw, cw, start_all[kidx], m)
-            H_full = J.solve(U.col_weighted(U.pt_transition(Dw, cw, pt_full), m), end_of, K).H
-
-            for path, H in ((p_pca, H_pca), (p_full, H_full)):
+            for path, H in to_save:
                 os.makedirs(os.path.dirname(path), exist_ok=True)
                 tmp = path + '.partial.npz'
                 np.savez_compressed(tmp, keep=keep, read=read, GA=uz['GA'], **{'GA-w': H[rpos]})
@@ -265,7 +275,7 @@ def analyse():
             verify[ds] = json.load(open(vp))
 
     variants = {}
-    for var in ('w_pca_dpt', 'w_full_dpt'):
+    for var in ('w_pca_dpt', 'w_full_dpt', 'fixed_full_dpt'):
         per_ds = {}
         values = {}
         for ds in U.TIER1:
@@ -324,6 +334,7 @@ def analyse():
         ('CR-PT-w, unweighted DPT (E1)', res['reference']['CR_PT_w_unweighted_dpt']),
         ('CR-PT-w, weighted-PCA DPT (E29)', variants['w_pca_dpt']),
         ('CR-PT-w, design-weighted DPT (E29)', variants['w_full_dpt']),
+        ('CR-PT-w, fixed full-snapshot DPT (E29)', variants['fixed_full_dpt']),
     ]:
         ax = node['across']
         lines.append(
@@ -332,13 +343,14 @@ def analyse():
             f"{ax['P']['mean']:.3f} [{ax['P']['upper']:.3f}] ({ax['P']['holds']}) | "
             f"{ax['K']['mean']:.3f} [{ax['K']['upper']:.3f}] ({ax['K']['holds']}) |"
         )
-    lines += ['', '## Per-dataset `e_S` comparison', '', '| dataset | E1 unweighted DPT | E29 weighted-PCA DPT | E29 design-weighted DPT |', '|---|---:|---:|---:|']
+    lines += ['', '## Per-dataset `e_S` comparison', '', '| dataset | E1 unweighted DPT | E29 weighted-PCA DPT | E29 design-weighted DPT | E29 fixed full-snapshot DPT |', '|---|---:|---:|---:|---:|']
     for ds in U.TIER1:
         r0 = res['reference']['CR_PT_w_unweighted_dpt']['datasets'][ds]
         r1 = variants['w_pca_dpt']['datasets'][ds]
         r2 = variants['w_full_dpt']['datasets'][ds]
+        r3 = variants['fixed_full_dpt']['datasets'][ds]
         g = lambda r: '' if r['guard'] else ' (guard failed)'
-        lines.append(f"| {ds} | {r0['e_S']:.3f}{g(r0)} | {r1['e_S']['value']:.3f}{g(r1)} | {r2['e_S']['value']:.3f}{g(r2)} |")
+        lines.append(f"| {ds} | {r0['e_S']:.3f}{g(r0)} | {r1['e_S']['value']:.3f}{g(r1)} | {r2['e_S']['value']:.3f}{g(r2)} | {r3['e_S']['value']:.3f}{g(r3)} |")
     with open(os.path.join(OUT, 'REPORT.md'), 'w') as fh:
         fh.write('\n'.join(lines) + '\n')
     print('\n'.join(lines), flush=True)

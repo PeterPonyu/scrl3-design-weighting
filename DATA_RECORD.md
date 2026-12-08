@@ -12,4 +12,4 @@ All seven single-cell lineage-tracing cohorts analysed in this study are obtaine
 | Cord blood | Human cord-blood CD34+ cells | GEO GSE276896; Figshare 27908142 |
 | Transplant (non-longitudinal) | Mouse haematopoiesis, LT-HSC transplant | scLTdb (doi:10.5281/zenodo.12176634) |
 
-Processed result tables (`Supplementary_Source_Data.xlsx` and `scRL3-supporting-records.zip`, 74 files) are deposited on Figshare (`doi:10.6084/m9.figshare.35203708`).
+Processed result tables (`Supplementary_Source_Data.xlsx` and `scRL3-supporting-records.zip`, 80 files) are deposited on Figshare (`doi:10.6084/m9.figshare.35203708`).
