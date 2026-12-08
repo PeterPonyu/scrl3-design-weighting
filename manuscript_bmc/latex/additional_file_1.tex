@@ -3,67 +3,66 @@
 
 \usepackage[T1]{fontenc}
 \usepackage[utf8]{inputenc}
-\usepackage[left=14mm,right=14mm,top=17mm,bottom=17mm]{geometry}
+\usepackage[left=14mm,right=14mm,top=14mm,bottom=15mm]{geometry}
 \usepackage[helvratio=0.92]{newtxtext}
 \usepackage{newtxmath}
 \renewcommand{\sfdefault}{qhv}
 \usepackage[scaled=0.90]{zi4}
 \usepackage{graphicx}
-\usepackage{booktabs,tabularx,longtable,array}
+\usepackage{booktabs,tabularx,longtable,array,xltabular}
 \usepackage{placeins}
 \usepackage{enumitem}
 \usepackage{seqsplit}
 \usepackage{xcolor}
 \usepackage{fancyhdr}
-\usepackage{lastpage}
 \usepackage{microtype}
-\usepackage[font=small,labelfont={bf,sf}]{caption}
+\usepackage{titlesec}
+\usepackage[font=small,labelfont={bf,sf},labelsep=period,singlelinecheck=false]{caption}
 \PassOptionsToPackage{hyphens}{url}
-\usepackage[colorlinks=true,linkcolor=black!65!blue,citecolor=black!65!blue,urlcolor=black!65!blue,bookmarksopen=true,bookmarksnumbered=false]{hyperref}
+\usepackage[colorlinks=true,linkcolor=black,citecolor=black,urlcolor=black!70!blue,bookmarksopen=true,bookmarksnumbered=false]{hyperref}
 
 \setlength{\parskip}{3pt}
 \setlength{\parindent}{0pt}
 \setlength{\emergencystretch}{2em}
-\setlength{\textfloatsep}{8pt plus 2pt minus 2pt}
-\setlength{\intextsep}{8pt plus 2pt minus 2pt}
+\setlength{\textfloatsep}{6pt plus 2pt minus 2pt}
+\setlength{\intextsep}{6pt plus 2pt minus 2pt}
 \renewcommand{\arraystretch}{1.04}
 \raggedbottom
+\graphicspath{{../figures/}}
+\renewcommand{\thefigure}{S\arabic{figure}}
+\renewcommand{\thetable}{S\arabic{table}}
+\renewcommand{\topfraction}{0.92}
+\renewcommand{\bottomfraction}{0.6}
+\renewcommand{\textfraction}{0.06}
+\renewcommand{\floatpagefraction}{0.8}
+\setcounter{topnumber}{2}
+\setcounter{totalnumber}{3}
+\makeatletter
+\setlength{\@fptop}{0pt}
+\setlength{\@fpsep}{10pt plus 2pt}
+\setlength{\@fpbot}{0pt plus 1fil}
+\makeatother
 \setlist[itemize]{topsep=2pt,itemsep=1.5pt,parsep=1.5pt,leftmargin=1.5em}
 \urlstyle{same}
-
-\definecolor{accent}{HTML}{163A52}
-\definecolor{rulecol}{HTML}{457388}
-\definecolor{notebox}{HTML}{F4F6F7}
+\titleformat{\section}{\normalsize\bfseries\sffamily}{}{0pt}{}
+\titlespacing*{\section}{0pt}{8pt plus 2pt minus 2pt}{3pt}
 
 \pagestyle{fancy}
 \fancyhf{}
-\fancyhead[L]{\footnotesize\sffamily\color{black!68} Fu (2026) $\cdot$ Design-weighted graph absorption}
-\fancyhead[R]{\footnotesize\sffamily\color{black!68} Additional file 1}
-\fancyfoot[L]{\footnotesize\sffamily\color{black!65} Supplementary Data (BMC Bioinformatics)}
-\fancyfoot[R]{\footnotesize\sffamily\color{black!65} \thepage\ / \pageref{LastPage}}
-\renewcommand{\headrulewidth}{0.4pt}
-\renewcommand{\footrulewidth}{0.4pt}
+\fancyfoot[C]{\footnotesize\sffamily\thepage}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
 
 \begin{document}
 
-{\LARGE\bfseries\sffamily\color{accent} Additional file 1: Verification Summary, Study-Level Uncertainty and Supporting Index\par}
+{\large\bfseries\sffamily Additional file 1\par}
+\vspace{2pt}
+{\sffamily Inverse-probability weights in the graph walk recover cell-fate predictions after thinning of terminal populations\par}
+\vspace{1pt}
+{\small Zeyu Fu (ORCID 0009-0001-8329-0108), Army Medical University\par}
 \vspace{3pt}
-{\small\sffamily\color{black!70} Zeyu Fu (ORCID: 0009-0001-8329-0108) $\cdot$ Army Medical University\par}
-\vspace{5pt}
-
-\noindent\colorbox{notebox}{%
-  \begin{minipage}{\dimexpr\textwidth-2\fboxsep\relax}
-    \footnotesize\sffamily
-    \textcolor{rulecol}{\textbf{Code and supporting records:}} Analysis code, frozen protocols, public-input vignette and standalone vector figures (\nolinkurl{scRL3-figures.html} and \nolinkurl{Fig*.svg}) are hosted at \url{https://github.com/PeterPonyu/scrl3-design-weighting} (Zenodo: \href{https://doi.org/10.5281/zenodo.24774349}{doi:10.5281/zenodo.24774349}). Full multi-page per-fate TSV tables, frozen JSON audits and SHA-256 records (\nolinkurl{scRL3-supporting-records.zip}, embedded in this PDF) alongside \nolinkurl{Supplementary_Source_Data.xlsx} are archived on Figshare (\href{https://doi.org/10.6084/m9.figshare.35203708}{doi:10.6084/m9.figshare.35203708}).
-  \end{minipage}%
-}
-\vspace{6pt}
-
-\setcounter{tocdepth}{1}
-\tableofcontents
-\vspace{4pt}
-\hrule
-\vspace{4pt}
+{\small\raggedright Code: \url{https://github.com/PeterPonyu/scrl3-design-weighting} (Zenodo \href{https://doi.org/10.5281/zenodo.24774349}{doi:10.5281/zenodo.24774349}). Source data: Figshare \href{https://doi.org/10.6084/m9.figshare.35203708}{doi:10.6084/m9.figshare.35203708}, including \nolinkurl{Supplementary_Source_Data.xlsx}. The archive \nolinkurl{scRL3-supporting-records.zip}, attached to this PDF, holds the per-fate tables, the protocol files and the records listed in Table~S3.\par}
+\vspace{2pt}
 
 \input{generated/addfile_body}
 

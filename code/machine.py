@@ -25,7 +25,7 @@ SHELLS = (b'bash', b'sh', b'dash')
 WINDOW_EVENINGS = ('2026-11-26', '2026-11-27')
 NO_UNIT_FROM = '20:30'
 HOLD_HOURS = 18
-WINDOW_LOG = '/home/zeyufu/Desktop/labs/active/scrl2-paper/results/benchmark/stagec/window.log'
+WINDOW_LOG = '../external-envs/results/benchmark/stagec/window.log'
 
 
 def _closes(path):

@@ -1,5 +1,11 @@
 #!/usr/bin/env python3
-"""Generate LaTeX body for scRL3 Additional file 1 directly from ADDITIONAL_FILE_1.md."""
+"""Generate the LaTeX body of scRL3 Additional file 1 from ADDITIONAL_FILE_1.md.
+
+The Markdown holds an intro paragraph, figure directives (![Figure Sn](figures/FigSn.pdf)) each followed by a caption
+paragraph (**Figure Sn. Title.** text) and an optional note, '## ' sections, and tables whose caption paragraph
+(**Table Sn. Title.** text) sits just above them. Figures become floats at their printed size, with the note set
+under the caption; tables become unbreakable blocks (caption above a tabularx), so the figures can float to page tops.
+"""
 
 from pathlib import Path
 import re
@@ -9,37 +15,52 @@ MANUSCRIPT_DIR = HERE.parent
 SRC_MD = MANUSCRIPT_DIR / "ADDITIONAL_FILE_1.md"
 OUT_TEX = HERE / "generated" / "addfile_body.tex"
 
+SUPERSCRIPT = str.maketrans("⁻⁰¹²³⁴⁵⁶⁷⁸⁹", "-0123456789")
+# Longer strings first: each is replaced once and protected from later escaping.
 MATH_REPLACEMENTS = [
-    ("q\u0302", r"$\hat{q}$"),
-    ("T′_ij ∝ T_ij m_j", r"$T'_{ij} \propto T_{ij} m_j$"),
-    ("T′_ij ∝ A_ij m_j", r"$T'_{ij} \propto A_{ij} m_j$"),
-    ("q_j = Σ_i K_ij", r"$q_j = \sum_i K_{ij}$"),
-    ("K_ij q_j^(−1/2)", r"$K_{ij} q_j^{-1/2}$"),
-    ("K_ij m_j^(1/2) q_j^(−1/2)", r"$K_{ij} m_j^{1/2} q_j^{-1/2}$"),
-    ("2.1 × 10⁻⁷", r"$2.1 \times 10^{-7}$"),
-    ("2.3 × 10⁻⁶", r"$2.3 \times 10^{-6}$"),
-    ("1.3 × 10⁻²", r"$1.3 \times 10^{-2}$"),
+    ("q̂", r"$\hat{q}$"),
+    ("m_j / Σ_i m_i", r"$m_j / \sum_i m_i$"),
+    ("τ_a = τ_b = 1", r"$\tau_a = \tau_b = 1$"),
+    ("g^dt m", r"$g^{\mathrm{d}t}\, m$"),
+    ("1.5 × 10⁻⁴", r"$1.5 \times 10^{-4}$"),
     ("8.5×10⁻⁷", r"$8.5 \times 10^{-7}$"),
-    ("t(0.95, k−1) SD / √k", r"$t(0.95, k - 1)\,\mathrm{SD}/\sqrt{k}$"),
-    ("0.25|E|", r"$0.25|E|$"),
-    ("0.5|E|", r"$0.5|E|$"),
-    ("|E|(1 − p)/p", r"$|E|(1 - p)/p$"),
-    ("t(0.95, k−1)", r"$t(0.95, k - 1)$"),
-    ("√k", r"$\sqrt{k}$"),
-    ("f₂", r"$f_2$"),
+    ("10⁻⁸", r"$10^{-8}$"),
+    ("10⁻⁹", r"$10^{-9}$"),
+    ("10⁻³", r"$10^{-3}$"),
+    ("m_j", r"$m_j$"),
+    ("ε0", r"$\varepsilon_0$"),
+    ("λ1", r"$\lambda_1$"),
+    ("λ2", r"$\lambda_2$"),
+    ("ε", r"$\varepsilon$"),
+    ("λ", r"$\lambda$"),
+    ("τ", r"$\tau$"),
+    ("α", r"$\alpha$"),
     ("e_S", r"$e_S$"),
-    ("R_A", r"$R_A$"),
-    ("R_B", r"$R_B$"),
-    ("Spearman ρ", r"Spearman $\rho$"),
-    ("Rule L vs twin", r"Rule L vs twin"),
+    ("ρ", r"$\rho$"),
 ]
+
+FIG_RE = re.compile(r"^!\[Figure S(\d+)\]\((?:figures/)?(FigS\d+)\.pdf\)$")
+FIG_CAP_RE = re.compile(r"^\*\*Figure S(\d+)\. (.+?)\*\* (.*)$")
+TAB_CAP_RE = re.compile(r"^\*\*Table S(\d+)\. (.+?)\*\* (.*)$")
+
+# Column specifications of Tables S1-S4 (text width 182 mm).
+TABLE_SPECS = {
+    1: r">{\raggedright\arraybackslash}p{2.35cm}>{\raggedright\arraybackslash}p{4.3cm}"
+       r">{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}p{4.1cm}",
+    2: r">{\raggedright\arraybackslash}p{2.05cm}>{\raggedright\arraybackslash}p{1.75cm}"
+       r">{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}p{4.4cm}",
+    3: r">{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}p{6.35cm}"
+       r">{\raggedright\arraybackslash}p{2.55cm}>{\raggedright\arraybackslash}p{2.35cm}",
+    4: r">{\raggedright\arraybackslash}p{1.35cm}>{\raggedright\arraybackslash}p{2.9cm}"
+       r">{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}p{2.6cm}",
+}
 
 
 def _escape_code(inner: str) -> str:
     if re.fullmatch(r"[0-9a-f]{40,64}", inner):
         return r"{\footnotesize\ttfamily\seqsplit{" + inner + "}}"
-    if " " not in inner and len(inner) >= 24 and re.search(r"[/_.\-]", inner):
-        return r"\nolinkurl{" + inner + "}"
+    if " " not in inner and re.search(r"[/_.\-]", inner) and len(inner) >= 12:
+        return r"\nolinkurl{" + inner.replace("%", r"\%").replace("#", r"\#") + "}"
     esc = (
         inner.replace("\\", r"\textbackslash{}")
         .replace("_", r"\_")
@@ -51,442 +72,156 @@ def _escape_code(inner: str) -> str:
         .replace("}", r"\}")
         .replace("~", r"\textasciitilde{}")
         .replace("^", r"\textasciicircum{}")
+        .replace("<", r"\textless{}")
+        .replace(">", r"\textgreater{}")
         .replace("--", r"-{}-")
-        .replace("→", r"->")
-        .replace("−", "-")
-        .replace("≥", ">=")
-        .replace("≤", "<=")
     )
     return r"\texttt{" + esc + "}"
 
 
-def tex_escape(text: str, allow_math: bool = True) -> str:
-    """Convert Markdown text with inline code, links, emphasis and symbols to safe LaTeX."""
+def tex_escape(text: str) -> str:
+    """Convert Markdown text with inline code, bold and symbols to safe LaTeX."""
     text = re.sub(r'"([^"\n]+)"', "\x01LQ\x01\\1\x01RQ\x01", text)
-    parts = re.split(r"(`[^`]+`)", text)
     out = []
-    for part in parts:
-        if part.startswith("`") and part.endswith("`"):
+    for part in re.split(r"(`[^`]+`)", text):
+        if part.startswith("`") and part.endswith("`") and len(part) > 1:
             out.append(_escape_code(part[1:-1]))
             continue
-
-        def repl_link(m):
-            label, url = m.group(1), m.group(2)
-            if url.startswith(("http://", "https://")):
-                return r"\href{" + url + "}{" + tex_escape(label, allow_math=allow_math) + "}"
-            rel = url[3:] if url.startswith("../") else url
-            return tex_escape(label, allow_math=allow_math) + r" (\nolinkurl{" + rel + "})"
-
-        part = re.sub(r"\[([^\]]+)\]\(([^)]+)\)", repl_link, part)
-        bold_segs = re.split(r"(\*\*[^*]+\*\*)", part)
         seg_out = []
-        for seg in bold_segs:
-            is_bold = seg.startswith("**") and seg.endswith("**")
+        for seg in re.split(r"(\*\*[^*]+\*\*)", part):
+            is_bold = seg.startswith("**") and seg.endswith("**") and len(seg) > 4
             s = seg[2:-2] if is_bold else seg
-
             protected: list[str] = []
 
             def stash(val: str) -> str:
-                idx = len(protected)
                 protected.append(val)
-                return f"\x00P{idx}\x00"
-
-            s = re.sub(r"\\href\{[^}]*\}\{[^}]*\}", lambda m: stash(m.group(0)), s)
-            s = re.sub(r"\\nolinkurl\{[^}]*\}", lambda m: stash(m.group(0)), s)
-            s = re.sub(r"\\texttt\{[^}]*\}", lambda m: stash(m.group(0)), s)
-            s = re.sub(r"\{\\footnotesize\\ttfamily\\seqsplit\{[^}]*\}\}", lambda m: stash(m.group(0)), s)
-            s = re.sub(r"\{\\footnotesize\\ttfamily [^}]*\}", lambda m: stash(m.group(0)), s)
+                return f"\x00P{len(protected) - 1}\x00"
 
             for src, rep in MATH_REPLACEMENTS:
                 if src in s:
                     s = s.replace(src, stash(rep))
-
-            s = s.replace("\\", r"\textbackslash{}")
-            s = s.replace("&", r"\&")
-            s = s.replace("%", r"\%")
-            s = s.replace("$", r"\$")
-            s = s.replace("#", r"\#")
-            s = s.replace("_", r"\_")
-            s = s.replace("{", r"\{")
-            s = s.replace("}", r"\}")
-            s = s.replace("~", r"\textasciitilde{}")
-            s = s.replace("^", r"\textasciicircum{}")
-            s = s.replace("§", r"\S{}")
-            s = s.replace("—", "---")
-            s = s.replace("–", "--")
-            s = s.replace("’", "'").replace("‘", "`")
-            s = s.replace("“", "``").replace("”", "''")
-            s = s.replace("·", r"$\cdot$")
-            s = s.replace("→", r"$\to$")
-            s = s.replace("×", r"$\times$")
-            s = s.replace("≥", r"$\ge$")
-            s = s.replace("≤", r"$\le$")
-            s = s.replace("²", r"$^{2}$")
-            s = s.replace("−∞", r"$-\infty$")
-            s = s.replace("+∞", r"$+\infty$")
-            s = s.replace("∞", r"$\infty$")
-            s = s.replace("−", r"$-$")
-            s = s.replace("∝", r"$\propto$")
-            s = s.replace("ρ", r"$\rho$")
-            s = s.replace("′", r"$'$")
-            s = re.sub(r"\b([0-9a-f]{64})\b", lambda m: r"{\footnotesize\ttfamily\seqsplit{" + m.group(1) + "}}", s)
-            if allow_math:
-                s = re.sub(r"(?<![A-Za-z0-9\\-])-(\d)", r"$-\1$", s)
-            s = s.replace("—", "---")
-            s = s.replace("–", "--")
-
+            # Any other "a × 10ⁿ" with a superscript exponent (values written by the builder from the records).
+            s = re.sub(r"(\d+(?:\.\d+)?) × 10([⁻⁰¹²³⁴⁵⁶⁷⁸⁹]+)",
+                       lambda m: stash(rf"${m.group(1)} \times 10^{{{m.group(2).translate(SUPERSCRIPT)}}}$"), s)
+            for a, b in (("\\", r"\textbackslash{}"), ("&", r"\&"), ("%", r"\%"), ("$", r"\$"), ("#", r"\#"),
+                         ("_", r"\_"), ("{", r"\{"), ("}", r"\}"), ("~", r"\textasciitilde{}"),
+                         ("^", r"\textasciicircum{}"), ("§", r"\S{}"), ("—", "---"), ("–", "--"), ("’", "'"),
+                         ("‘", "`"), ("“", "``"), ("”", "''"), ("→", r"$\to$"), ("×", r"$\times$"), ("≥", r"$\ge$"),
+                         ("≤", r"$\le$"), ("−", r"$-$"), ("Σ", r"$\Sigma$")):
+                s = s.replace(a, b)
+            s = re.sub(r"(?<![A-Za-z0-9\\-])-(\d)", r"$-$\1", s)
+            # Single-letter symbols (q, K, C, f, k, m, n, j and the t of a t interval) in math italic, as in the article.
+            s = re.sub(r"(?<!rule )(?<!rules )(?<![\w\\$])([qKCfkmnjt])(?![\w$])", r"$\1$", s)
             for idx, val in enumerate(protected):
                 s = s.replace(f"\x00P{idx}\x00", val)
-            s = s.replace("\x01LQ\x01", "``").replace("\x01RQ\x01", "''")
-
-            if is_bold:
-                s = r"\textbf{" + s + "}"
-            seg_out.append(s)
+            seg_out.append(r"\textbf{" + s + "}" if is_bold else s)
         out.append("".join(seg_out))
     return "".join(out).replace("\x01LQ\x01", "``").replace("\x01RQ\x01", "''")
 
 
-def fmt_cell(val: str) -> str:
-    val = val.strip()
-    if val in ("—", "---", "--"):
-        return "---"
-    s = tex_escape(val, allow_math=False)
-    s = re.sub(r"(^|[\s\[])(-)(\d)", r"\1$-$\3", s)
-    s = re.sub(r"(^|[\s\[])(\+)(\d)", r"\1$+$\3", s)
-    return s
+def paragraph(lines: list[str], i: int) -> tuple[str, int]:
+    """Join the lines of one paragraph starting at i; return it and the index after it."""
+    para = []
+    while i < len(lines) and lines[i].strip() and not lines[i].startswith(("#", "|", "![")):
+        para.append(lines[i].strip())
+        i += 1
+    return " ".join(para), i
 
 
-def parse_table(lines, idx):
-    rows = []
-    while idx < len(lines) and lines[idx].strip().startswith("|"):
-        cells = [c.strip() for c in lines[idx].strip().strip("|").split("|")]
-        rows.append(cells)
-        idx += 1
-    assert len(rows) >= 2
-    return rows[0], rows[1], rows[2:], idx
+def skip_blank(lines: list[str], i: int) -> int:
+    while i < len(lines) and not lines[i].strip():
+        i += 1
+    return i
 
 
-def emit_table(
-    headers,
-    aligns,
-    body,
-    use_longtable: bool = False,
-    wide: bool = False,
-    col_spec_override: str | None = None,
-    tabcolsep: str | None = None,
-) -> list[str]:
-    ncols = len(headers)
-    spec = col_spec_override or "".join("r" if a.strip().endswith(":") else "l" for a in aligns)
-    out = []
-    header_tex = " & ".join(r"\textbf{" + fmt_cell(h) + "}" for h in headers) + r" \\"
-
-    if use_longtable:
-        font = r"\scriptsize" if wide else r"\footnotesize"
-        sep = tabcolsep or ("2.5pt" if wide else "4pt")
-        out.append("{")
-        out.append(font)
-        out.append(rf"\setlength{{\tabcolsep}}{{{sep}}}")
-        out.append(r"\begin{longtable}{" + spec + "}")
-        out.append(r"\toprule")
-        out.append(header_tex)
-        out.append(r"\midrule")
-        out.append(r"\endfirsthead")
-        out.append(r"\toprule")
-        out.append(header_tex)
-        out.append(r"\midrule")
-        out.append(r"\endhead")
-        out.append(r"\midrule")
-        out.append(r"\multicolumn{" + str(ncols) + r"}{r}{\emph{Continued on next page}} \\")
-        out.append(r"\endfoot")
-        out.append(r"\bottomrule")
-        out.append(r"\endlastfoot")
-        for r in body:
-            out.append(" & ".join(fmt_cell(c) for c in r) + r" \\")
-        out.append(r"\end{longtable}")
-        out.append("}")
-        out.append(r"\FloatBarrier")
-    else:
-        use_tabx = "X" in spec
-        env = "tabularx" if use_tabx else "tabular"
-        width_arg = r"{\textwidth}" if use_tabx else ""
-        font = r"\scriptsize" if wide else r"\footnotesize"
-        sep = tabcolsep or ("2.5pt" if (wide or ncols >= 7) else "4pt")
-        out.append(r"\begin{table}[!htbp]")
-        out.append(r"\centering")
-        out.append(font)
-        out.append(rf"\setlength{{\tabcolsep}}{{{sep}}}")
-        out.append(rf"\begin{{{env}}}{width_arg}{{{spec}}}")
-        out.append(r"\toprule")
-        out.append(header_tex)
-        out.append(r"\midrule")
-        for r in body:
-            out.append(" & ".join(fmt_cell(c) for c in r) + r" \\")
-        out.append(r"\bottomrule")
-        out.append(rf"\end{{{env}}}")
-        out.append(r"\end{table}")
-        out.append(r"\FloatBarrier")
-    out.append("")
+def emit_figure(n: int, stem: str, cap: str, note: str | None) -> list[str]:
+    m = FIG_CAP_RE.match(cap)
+    assert m and int(m.group(1)) == n, f"Figure S{n} needs a caption paragraph '**Figure S{n}. Title.** text'"
+    out = [r"\begin{figure}[tbp]", r"\centering", rf"\includegraphics{{{stem}.pdf}}",
+           rf"\caption{{\textbf{{{tex_escape(m.group(2))}}} {tex_escape(m.group(3))}}}\label{{fig:S{n}}}"]
+    if note:
+        out += [r"\par\vspace{2pt}", r"\begin{minipage}{\textwidth}\small " + tex_escape(note) + r"\end{minipage}"]
+    out += [r"\end{figure}", ""]
     return out
 
 
-def table_layout(section_tag: str, tbl_idx: int, ncols: int, nrows: int):
-    use_long = False
-    wide = False
-    tabcolsep = None
-    override = None
-
-    if section_tag == "A1":
-        wide = True
-        tabcolsep = "3pt"
-        override = (
-            r">{\raggedright\arraybackslash}p{4.3cm}"
-            r">{\raggedright\arraybackslash}X"
-            r">{\raggedright\arraybackslash}p{2.9cm}"
-        )
-    elif section_tag == "A2":
-        wide = True
-        tabcolsep = "2.5pt"
-        override = (
-            r">{\raggedright\arraybackslash}p{2.25cm}"
-            r"rrrr"
-            r">{\raggedleft\arraybackslash}X"
-            r">{\raggedleft\arraybackslash}X"
-            r">{\raggedleft\arraybackslash}X"
-        )
-    elif section_tag == "A3":
-        wide = True
-        tabcolsep = "3pt"
-        override = (
-            r">{\raggedright\arraybackslash}p{2.10cm}"
-            r">{\raggedright\arraybackslash}X"
-            r"llrrr"
-        )
-    elif section_tag == "A4":
-        wide = True
-        tabcolsep = "3pt"
-        if tbl_idx == 1:
-            override = (
-                r">{\raggedright\arraybackslash}p{2.65cm}"
-                r">{\raggedright\arraybackslash}p{3.60cm}"
-                r">{\raggedright\arraybackslash}p{4.05cm}"
-                r">{\raggedleft\arraybackslash}X"
-            )
-        else:
-            override = (
-                r">{\raggedright\arraybackslash}p{2.80cm}"
-                r">{\raggedright\arraybackslash}p{2.40cm}"
-                r">{\raggedleft\arraybackslash}X"
-                r">{\raggedleft\arraybackslash}X"
-            )
-    elif section_tag == "A5":
-        override = r"lrrrr"
-    elif section_tag == "A6":
-        wide = True
-        tabcolsep = "2.5pt"
-        override = (
-            r">{\raggedright\arraybackslash}p{2.65cm}"
-            r">{\raggedleft\arraybackslash}p{4.35cm}"
-            r"rr"
-            r">{\raggedleft\arraybackslash}X"
-        )
-    elif section_tag == "A7":
-        wide = True
-        tabcolsep = "3pt"
-        if tbl_idx == 1:
-            override = (
-                r">{\raggedright\arraybackslash}X"
-                r"lr"
-                r">{\raggedleft\arraybackslash}p{2.45cm}"
-                r">{\raggedleft\arraybackslash}p{2.45cm}"
-                r">{\raggedleft\arraybackslash}p{2.45cm}"
-            )
-        else:
-            override = r">{\raggedright\arraybackslash}Xrr"
-    elif section_tag == "A8":
-        wide = True
-        tabcolsep = "2.5pt"
-        override = (
-            r">{\raggedright\arraybackslash}p{1.95cm}"
-            + r">{\raggedleft\arraybackslash}X" * 9
-            + r">{\raggedleft\arraybackslash}p{2.35cm}"
-            + r">{\raggedleft\arraybackslash}p{1.05cm}"
-        )
-    elif section_tag == "A9":
-        wide = True
-        tabcolsep = "3pt"
-        if tbl_idx == 1:
-            override = (
-                r">{\raggedright\arraybackslash}p{1.35cm}"
-                r">{\raggedright\arraybackslash}p{3.75cm}"
-                r">{\raggedright\arraybackslash}X"
-            )
-        else:
-            override = (
-                r">{\raggedright\arraybackslash}p{5.00cm}"
-                r">{\raggedright\arraybackslash}X"
-                r">{\raggedright\arraybackslash}p{2.35cm}"
-            )
-    return use_long, wide, tabcolsep, override
-
-
-def close_lists(list_stack: list[int], out: list[str], target_indent: int | None = None):
-    while list_stack and (target_indent is None or list_stack[-1] > target_indent):
-        out.append(r"\end{itemize}")
-        list_stack.pop()
+def emit_table(n: int, cap: str, rows: list[list[str]]) -> list[str]:
+    """An unbreakable block: caption above a tabularx, so the floats can still sit at the top of each page."""
+    m = TAB_CAP_RE.match(cap)
+    assert m and int(m.group(1)) == n
+    headers, body = rows[0], rows[2:]
+    out = [r"\par\noindent\begin{minipage}{\textwidth}", r"\captionof{table}{\textbf{" + tex_escape(m.group(2)) + "} "
+           + tex_escape(m.group(3)) + "}" + rf"\label{{tab:S{n}}}", r"\vspace{-2pt}", r"\footnotesize",
+           r"\setlength{\tabcolsep}{3.5pt}", rf"\begin{{tabularx}}{{\textwidth}}{{{TABLE_SPECS[n]}}}", r"\toprule",
+           " & ".join(r"\textbf{" + tex_escape(h) + "}" for h in headers) + r" \\", r"\midrule"]
+    for r in body:
+        assert len(r) == len(headers), (n, r)
+        out.append(" & ".join(tex_escape(c) for c in r) + r" \\")
+    out += [r"\bottomrule", r"\end{tabularx}", r"\end{minipage}", r"\par\medskip", ""]
+    return out
 
 
 def main():
-    lines = SRC_MD.read_text().splitlines()
-    out: list[str] = []
-    list_stack: list[int] = []
-    in_embedded_doc = False
-    section_tag = ""
-    tbl_counter = 0
-
-    i = 0
+    lines = SRC_MD.read_text(encoding="utf-8").splitlines()
+    assert lines[0].strip() == "# Additional file 1"
+    intro: list[str] = []
+    figs: list[str] = []
+    text: list[str] = []
+    seen_fig, seen_tab = [], []
+    i = 1
     while i < len(lines):
         raw = lines[i].rstrip()
-        stripped = raw.strip()
-
-        if i == 0 and stripped == "# Additional file 1":
+        if not raw.strip():
             i += 1
             continue
-        if i <= 3 and stripped.startswith("## Design, deviations"):
-            i += 1
+        m = FIG_RE.match(raw.strip())
+        if m:
+            n = int(m.group(1))
+            i = skip_blank(lines, i + 1)
+            cap, i = paragraph(lines, i)
+            j = skip_blank(lines, i)
+            note = None
+            if j < len(lines) and lines[j].strip() and not lines[j].startswith(("#", "|", "![", "**Table", "**Figure")):
+                note, i = paragraph(lines, j)
+            figs += emit_figure(n, m.group(2), cap, note)
+            seen_fig.append(n)
             continue
-
-        if raw.startswith("### "):
-            close_lists(list_stack, out)
-            title = raw[4:].strip()
-            m = re.match(r"^(A\d+)\.", title)
-            section_tag = m.group(1) if m else ""
-            tbl_counter = 0
-            in_embedded_doc = section_tag in ("A10", "A11")
-            esc = tex_escape(title, allow_math=False)
-            out.append(rf"\section*{{{esc}}}")
-            out.append(rf"\addcontentsline{{toc}}{{section}}{{{esc}}}")
-            out.append("")
-            i += 1
-            continue
-
-        if raw.startswith("# ") and not raw.startswith("## "):
-            close_lists(list_stack, out)
-            title = raw[2:].strip()
-            esc = tex_escape(title, allow_math=False)
-            if in_embedded_doc:
-                out.append(rf"\subsection*{{{esc}}}")
-                out.append(rf"\addcontentsline{{toc}}{{subsection}}{{{esc}}}")
-            else:
-                out.append(rf"\section*{{{esc}}}")
-                out.append(rf"\addcontentsline{{toc}}{{section}}{{{esc}}}")
-            out.append("")
-            i += 1
-            continue
-
         if raw.startswith("## "):
-            close_lists(list_stack, out)
             title = raw[3:].strip()
-            esc = tex_escape(title, allow_math=False)
-            if in_embedded_doc:
-                out.append(rf"\subsubsection*{{{esc}}}")
-            else:
-                out.append(rf"\subsection*{{{esc}}}")
-            out.append("")
+            if title == "Supplementary figures":
+                i += 1
+                continue
+            esc = tex_escape(title)
+            text += [rf"\section*{{{esc}}}", rf"\addcontentsline{{toc}}{{section}}{{{esc}}}", ""]
             i += 1
             continue
-
-        if stripped.startswith("|") and i + 1 < len(lines) and lines[i + 1].strip().startswith("|") and "---" in lines[i + 1]:
-            close_lists(list_stack, out)
-            headers, aligns, body, i = parse_table(lines, i)
-            tbl_counter += 1
-            use_long, wide, sep, override = table_layout(section_tag, tbl_counter, len(headers), len(body))
-            out.extend(emit_table(headers, aligns, body, use_longtable=use_long, wide=wide, col_spec_override=override, tabcolsep=sep))
+        if TAB_CAP_RE.match(raw.strip()):
+            cap, i = paragraph(lines, i)
+            i = skip_blank(lines, i)
+            rows = []
+            while i < len(lines) and lines[i].strip().startswith("|"):
+                rows.append([c.strip() for c in lines[i].strip().strip("|").split("|")])
+                i += 1
+            assert len(rows) >= 3 and set("".join(rows[1])) <= set("-:"), f"table after '{cap[:40]}' is malformed"
+            n = int(TAB_CAP_RE.match(cap).group(1))
+            text += emit_table(n, cap, rows)
+            seen_tab.append(n)
             continue
-
-        bullet_m = re.match(r"^( *)-\s+(.*)$", raw)
-        if bullet_m:
-            indent = len(bullet_m.group(1))
-            if not list_stack or indent > list_stack[-1]:
-                out.append(r"\begin{itemize}")
-                list_stack.append(indent)
-            elif indent < list_stack[-1]:
-                close_lists(list_stack, out, target_indent=indent)
-                if not list_stack or list_stack[-1] != indent:
-                    out.append(r"\begin{itemize}")
-                    list_stack.append(indent)
-
-            item_lines = [bullet_m.group(2).strip()]
-            i += 1
-            while i < len(lines):
-                nxt = lines[i].rstrip()
-                nxts = nxt.strip()
-                if not nxts or nxts.startswith(("#", "|")) or re.match(r"^ *-\s+", nxt):
-                    break
-                if len(nxt) - len(nxt.lstrip()) >= indent + 2:
-                    item_lines.append(nxts)
-                    i += 1
-                else:
-                    break
-            out.append(r"\item " + tex_escape(" ".join(item_lines), allow_math=True))
-            continue
-
-        if not stripped:
-            # Look ahead: if we are inside a list and the next non-blank line is an indented continuation or bullet, keep list open
-            if list_stack:
-                j = i + 1
-                while j < len(lines) and not lines[j].strip():
-                    j += 1
-                if j < len(lines):
-                    nxt = lines[j].rstrip()
-                    if re.match(r"^ *-\s+", nxt):
-                        out.append("")
-                        i += 1
-                        continue
-                    if len(nxt) - len(nxt.lstrip()) >= list_stack[-1] + 2 and not nxt.strip().startswith(("#", "|")):
-                        out.append("")
-                        i += 1
-                        continue
-                close_lists(list_stack, out)
-            out.append("")
-            i += 1
-            continue
-
-        # Continuation paragraph inside a list item vs normal paragraph
-        lead_spaces = len(raw) - len(raw.lstrip())
-        if list_stack and lead_spaces >= list_stack[-1] + 2:
-            para = [stripped]
-            i += 1
-            while i < len(lines):
-                nxt = lines[i].rstrip()
-                nxts = nxt.strip()
-                if not nxts or nxts.startswith(("#", "|")) or re.match(r"^ *-\s+", nxt):
-                    break
-                if len(nxt) - len(nxt.lstrip()) >= list_stack[-1] + 2:
-                    para.append(nxts)
-                    i += 1
-                else:
-                    break
-            out.append(tex_escape(" ".join(para), allow_math=True))
-            out.append("")
-            continue
-
-        close_lists(list_stack, out)
-        para = [stripped]
-        i += 1
-        while i < len(lines):
-            nxt = lines[i].rstrip()
-            nxts = nxt.strip()
-            if not nxts or nxts.startswith(("#", "|")) or re.match(r"^ *-\s+", nxt):
-                break
-            para.append(nxts)
-            i += 1
-        out.append(tex_escape(" ".join(para), allow_math=True))
-        out.append("")
-
-    close_lists(list_stack, out)
+        assert not raw.startswith(("|", "#")), f"unexpected line {i + 1}: {raw[:60]}"
+        para, i = paragraph(lines, i)
+        if seen_fig:
+            # A paragraph after the tables is kept on one page, so that no figure splits a sentence.
+            text.extend([r"\par\noindent\begin{minipage}{\textwidth}" + tex_escape(para) + r"\end{minipage}",
+                         r"\par\medskip", ""])
+        else:
+            intro.extend([tex_escape(para), ""])
+    assert seen_fig == list(range(1, len(seen_fig) + 1)), f"figures out of order: {seen_fig}"
+    assert seen_tab == list(range(1, len(seen_tab) + 1)), f"tables out of order: {seen_tab}"
+    # The figures float; the first one may not sit above the title block on page 1.
+    out = [r"\suppressfloats[t]", ""] + intro + figs + text
     OUT_TEX.parent.mkdir(parents=True, exist_ok=True)
-    OUT_TEX.write_text("\n".join(out) + "\n")
-    print(f"Wrote {OUT_TEX} ({len(out)} lines)")
+    OUT_TEX.write_text("\n".join(out) + "\n", encoding="utf-8")
+    print(f"Wrote {OUT_TEX} ({len(seen_fig)} figures, {len(seen_tab)} tables, {len(out)} lines)")
 
 
 if __name__ == "__main__":

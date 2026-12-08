@@ -5,6 +5,7 @@ from __future__ import annotations
 
 import csv
 import hashlib
+import importlib
 import io
 import re
 import shutil
@@ -21,47 +22,14 @@ LATEX_DIR = MANUSCRIPT_DIR / "latex"
 FIGURES_DIR = MANUSCRIPT_DIR / "figures"
 BUILD_DIR = MANUSCRIPT_DIR / "build"
 OUTPUT_DIR = MANUSCRIPT_DIR / "output"
-MATRIX_PYTHON = Path("/home/zeyufu/Desktop/labs/active/scrl2-paper/env/matrix/bin/python")
+MATRIX_PYTHON = Path("../external-envs/env/matrix/bin/python")
 
 FROZEN_CONFIRM_SHA256 = "c0adfc3d8fb9ff64458ccffca742c5656be3e39d3d22ef9d2a71014cd91517f7"
 
-SUPPORT_RECORDS = [
-    "PREP_PROTOCOL.md",
-    "results/protocol/FIXED.md",
-    "results/protocol/DEVIATIONS.md",
-    "results/protocol/confirmation/analysis.json",
-    "results/protocol/confirmation/harness_pin.json",
-    "results/prep/analysis.json",
-    "results/prep/SUMMARY.md",
-    "code/jumplib.py",
-    "code/prep_units.py",
-    "code/protocol_b.py",
-    "code/test_b.py",
-    "manuscript_bmc/figures/provenance.tsv",
-    "manuscript_bmc/figures/make_figures.py",
-    "manuscript_bmc/figures/make_schematic_overview.py",
-    "manuscript_bmc/build_additional_file.py",
-    "manuscript_bmc/ADDITIONAL_FILE_1.md",
-    "manuscript_bmc/archived_tables/per_fate_confirmation.tsv",
-    "manuscript_bmc/archived_tables/diagnostic_39fates.tsv",
-    "manuscript_bmc/archived_tables/calibration_by_fate.tsv",
-    "manuscript_bmc/PUBLIC_VIGNETTE.md",
-    "manuscript_bmc/public_vignette.py",
-    "manuscript_bmc/public_vignette_expected.json",
-    "manuscript_bmc/vignette-requirements.txt",
-    *(f"results/prep/{name}.json" for name in ("e7", "e7b", "e10", "e10_full", "e13_check", "e14")),
-    *(
-        f"review/2026-12-02-round3/{name}"
-        for name in (
-            "common_outcomes.json",
-            "common_outcomes.py",
-            "library_concordance.json",
-            "library_concordance.py",
-            "skill_loss_design.tsv",
-            "plan_skill_loss.py",
-        )
-    ),
-]
+sys.path.insert(0, str(MANUSCRIPT_DIR))
+import archive_paths as AP  # noqa: E402  (the archive's file list, paths and bytes)
+
+SUPPORT_RECORDS = AP.SUPPORT_RECORDS
 
 
 def sha256_bytes(data: bytes) -> str:
@@ -85,9 +53,10 @@ def verify_and_build_figures_and_addfile() -> None:
     py = str(MATRIX_PYTHON if MATRIX_PYTHON.exists() else Path(sys.executable))
     run_cmd([py, "-I", str(FIGURES_DIR / "make_schematic_overview.py")], cwd=FIGURES_DIR)
     run_cmd([py, "-I", str(FIGURES_DIR / "make_figures.py")], cwd=FIGURES_DIR)
-    for idx in range(1, 6):
+    run_cmd([py, "-I", str(FIGURES_DIR / "make_supp_figures.py")], cwd=FIGURES_DIR)
+    for stem in (*(f"Fig{i}" for i in range(1, 7)), *(f"FigS{i}" for i in range(1, 7))):
         for ext in (".pdf", ".svg"):
-            fig = FIGURES_DIR / f"Fig{idx}{ext}"
+            fig = FIGURES_DIR / f"{stem}{ext}"
             if not fig.exists():
                 raise FileNotFoundError(f"Missing vector figure: {fig}")
     assert (FIGURES_DIR / "scRL3-figures.html").exists(), "Missing scRL3-figures.html"
@@ -101,19 +70,53 @@ def verify_and_build_figures_and_addfile() -> None:
     assert first_bytes == second_bytes, "build_additional_file.py is not deterministic"
 
 
+def refresh_records() -> None:
+    """Re-read the archive's file list once the Additional file builder has written archived_tables/."""
+    global SUPPORT_RECORDS
+    importlib.reload(AP)
+    SUPPORT_RECORDS = AP.SUPPORT_RECORDS
+    tables = {p.relative_to(REPO_ROOT).as_posix() for p in (MANUSCRIPT_DIR / "archived_tables").glob("*.tsv")}
+    missing = sorted(tables - set(SUPPORT_RECORDS))
+    assert not missing, f"archived tables missing from the archive's file list: {missing}"
+
+
+def _first_citations(text: str, pattern: str) -> list[int]:
+    """Numbers of supplementary items in order of first citation; pattern captures the text after the noun."""
+    order: list[int] = []
+    for m in re.finditer(pattern, text):
+        for n in re.findall(r"\bS(\d+)", m.group(1)):
+            if int(n) not in order:
+                order.append(int(n))
+    return order
+
+
 def verify_cross_references() -> None:
     tex = (LATEX_DIR / "main.tex").read_text()
     add = (MANUSCRIPT_DIR / "ADDITIONAL_FILE_1.md").read_text()
+    body = tex.split("\\section*{Additional files}")[0]
 
-    defined = set(re.findall(r"^### (A\d+)\.", add, flags=re.M))
-    cited: set[str] = set()
-    for block in re.findall(r"Additional file~1[^.;)]*", tex):
-        cited.update(re.findall(r"\b(A\d+)\b", block))
-        for a, b in re.findall(r"\bA(\d+)--A(\d+)\b", block):
-            cited.update(f"A{k}" for k in range(int(a), int(b) + 1))
+    figs_defined = [int(n) for n in re.findall(r"^!\[Figure S(\d+)\]", add, flags=re.M)]
+    tabs_defined = [int(n) for n in re.findall(r"^\*\*Table S(\d+)\.", add, flags=re.M)]
+    assert figs_defined == list(range(1, len(figs_defined) + 1)), f"Additional-file figures out of order: {figs_defined}"
+    assert tabs_defined == list(range(1, len(tabs_defined) + 1)), f"Additional-file tables out of order: {tabs_defined}"
+    assert not re.search(r"Additional file~1, A\d", tex), "main.tex still points to a lettered Additional-file section"
 
-    assert cited <= defined, f"Undefined Additional file sections in main.tex: {cited - defined}"
-    assert defined <= cited, f"Uncited Additional file sections in main.tex: {defined - cited}"
+    fig_cited = _first_citations(body, r"\bFigs?\.?(?:~|\s)+(S\d+[^;)]*)")
+    tab_cited = _first_citations(body, r"\bTables?(?:~|\s)+(S\d+[^;)]*)")
+    assert fig_cited == figs_defined, f"Supplementary figures cited {fig_cited}, defined {figs_defined} (first-citation order)"
+    assert tab_cited == tabs_defined, f"Supplementary tables cited {tab_cited}, defined {tabs_defined} (first-citation order)"
+    listing = tex.split("\\section*{Additional files}")[1]
+    assert f"Figures S1--S{len(figs_defined)}" in listing and f"Tables S1--S{len(tabs_defined)}" in listing
+
+    # Every supplementary item named inside the Additional file exists, and every record of Table S3 is in the archive.
+    for noun, count in ((r"Figs?\.?|Figures?", len(figs_defined)), (r"Tables?", len(tabs_defined))):
+        for m in re.finditer(rf"\b(?:{noun})\s+([^|;()]*)", add):
+            for n in re.findall(r"\bS(\d+)", m.group(1).split(". ")[0]):
+                assert int(n) <= count, f"Additional file names {noun.split('?')[0]} S{n}, which does not exist"
+    tab3 = add.split("**Table S3.")[1].split("\n\n")[1]
+    records = re.findall(r"^\| [^|]+ \| `([^`]+)` \|", tab3, flags=re.M)
+    archived = {AP.archive_path(r) for r in SUPPORT_RECORDS}
+    assert records and set(records) <= archived, f"Table S3 records missing from the archive: {set(records) - archived}"
 
     # Verify structured abstract <= 350 words
     m_abs = re.search(r"\\noindent\\textbf\{Background\.\}(.*?)\\noindent\\textbf\{Keywords:\}", tex, flags=re.S)
@@ -122,19 +125,26 @@ def verify_cross_references() -> None:
     abs_clean = re.sub(r"[\\{}%()$]|\\vspace\{[^}]*\}", " ", abs_clean)
     words = [w for w in abs_clean.split() if w.strip()]
     assert len(words) <= 350, f"Abstract exceeds 350 words: {len(words)}"
-    print(f"scRL3 cross-reference audit OK ({sorted(defined)}); structured abstract ~{len(words)} words.")
+    print(f"scRL3 cross-reference audit OK (Figures S1-S{len(figs_defined)}, Tables S1-S{len(tabs_defined)}, "
+          f"{len(records)} records of Table S3 in the archive); structured abstract ~{len(words)} words.")
 
 
 def build_and_verify_support_zip(zip_path: Path) -> None:
     zip_path.parent.mkdir(parents=True, exist_ok=True)
-    manifest_rows = ["archive_path\tbytes\tsha256"]
+    manifest_rows = ["archive_path\tbytes\tsha256\tsource_sha256"]
+    stamp = (2026, 12, 2, 0, 0, 0)
+    order = sorted(SUPPORT_RECORDS, key=AP.archive_path)
+    assert len({AP.archive_path(r) for r in order}) == len(order), "two records share an archive path"
     with zipfile.ZipFile(zip_path, "w") as zf:
-        for rel in sorted(SUPPORT_RECORDS):
-            data = (REPO_ROOT / rel).read_bytes()
-            zf.writestr(zipfile.ZipInfo(rel, (2026, 12, 2, 0, 0, 0)), data, compress_type=zipfile.ZIP_DEFLATED)
-            manifest_rows.append(f"{rel}\t{len(data)}\t{sha256_bytes(data)}")
+        for rel in order:
+            src = (REPO_ROOT / rel).read_bytes()
+            data = AP.archived_bytes(rel)
+            ap = AP.archive_path(rel)
+            zf.writestr(zipfile.ZipInfo(ap, stamp), data, compress_type=zipfile.ZIP_DEFLATED)
+            manifest_rows.append(f"{ap}\t{len(data)}\t{sha256_bytes(data)}\t{'' if data == src else sha256_bytes(src)}")
+        zf.writestr(zipfile.ZipInfo("README.txt", stamp), AP.NOTES.encode(), compress_type=zipfile.ZIP_DEFLATED)
         zf.writestr(
-            zipfile.ZipInfo("CONTENTS.tsv", (2026, 12, 2, 0, 0, 0)),
+            zipfile.ZipInfo("CONTENTS.tsv", stamp),
             ("\n".join(manifest_rows) + "\n").encode(),
             compress_type=zipfile.ZIP_DEFLATED,
         )
@@ -144,14 +154,27 @@ def build_and_verify_support_zip(zip_path: Path) -> None:
         assert bad is None, f"Corrupt member in {zip_path}: {bad}"
         names = zf.namelist()
         rows = list(csv.DictReader(io.StringIO(zf.read("CONTENTS.tsv").decode()), delimiter="\t"))
-        assert len(names) == len(rows) + 1 == len(set(names))
-        assert set(names) == {"CONTENTS.tsv", *(r["archive_path"] for r in rows)}
+        assert len(names) == len(rows) + 2 == len(set(names))
+        assert set(names) == {"CONTENTS.tsv", "README.txt", *(r["archive_path"] for r in rows)}
+        by_path = {AP.archive_path(r): r for r in SUPPORT_RECORDS}
+        left = []
         for row in rows:
             ap = row["archive_path"]
+            rel = by_path[ap]
             data = zf.read(ap)
-            assert data == (REPO_ROOT / ap).read_bytes()
+            src = (REPO_ROOT / rel).read_bytes()
+            assert data == AP.archived_bytes(rel)
             assert int(row["bytes"]) == len(data)
             assert row["sha256"] == sha256_bytes(data)
+            assert row["source_sha256"] == ("" if data == src else sha256_bytes(src))
+            if rel in AP.pinned():
+                assert data == src, f"pinned record changed in the archive: {rel}"
+            if AP.LEFTOVER.search(data):
+                left.append(ap)
+        assert all(by_path[ap] in AP.pinned() for ap in left), f"machine paths left in unpinned files: {left}"
+    changed = sum(1 for r in rows if r["source_sha256"])
+    print(f"Supporting records: {len(rows)} files ({changed} with machine paths or names replaced); "
+          f"machine paths left only in pinned files: {left}")
 
 
 def check_latex_log(log_path: Path) -> None:
@@ -190,7 +213,7 @@ def embed_zip_and_package(zip_path: Path) -> list[str]:
         "scRL3-supporting-records.zip",
     ]
     for fig_asset in (
-        *(f"Fig{i}.svg" for i in range(1, 6)),
+        *(f"Fig{i}.svg" for i in range(1, 7)),
         "Fig1_schematic_overview.svg",
         "Fig1_schematic_overview.html",
         "scRL3-figures.html",
@@ -232,6 +255,7 @@ def write_manifest(deliverables: list[str]) -> None:
 
 def main() -> None:
     verify_and_build_figures_and_addfile()
+    refresh_records()
     verify_cross_references()
     zip_path = OUTPUT_DIR / "scRL3-supporting-records.zip"
     build_and_verify_support_zip(zip_path)

@@ -1,0 +1,323 @@
+figure	panel	label	value	file	json_path
+FigS3	a	e23a GA invivo: thinned-fate error q25	0.02496218350890441	results/prep/E23/analysis.json	e23a.errors_vs_full_GA.GA.datasets.invivo.abs_err_thinned.q25
+FigS3	a	e23a GA invivo: thinned-fate error median	0.04712777446029956	results/prep/E23/analysis.json	e23a.errors_vs_full_GA.GA.datasets.invivo.abs_err_thinned.median
+FigS3	a	e23a GA invivo: thinned-fate error q75	0.06447299406187929	results/prep/E23/analysis.json	e23a.errors_vs_full_GA.GA.datasets.invivo.abs_err_thinned.q75
+FigS3	a	e23a GA invivo: thinned-fate error p95	0.19630479578444068	results/prep/E23/analysis.json	e23a.errors_vs_full_GA.GA.datasets.invivo.abs_err_thinned.p95
+FigS3	a	e23a GA invivo: thinned-fate error max	0.36992883912013175	results/prep/E23/analysis.json	e23a.errors_vs_full_GA.GA.datasets.invivo.abs_err_thinned.max
+FigS3	a	e23a GA-w_nominal invivo: thinned-fate error q25	0.009459808385109236	results/prep/E23/analysis.json	e23a.errors_vs_full_GA.GA-w_nominal.datasets.invivo.abs_err_thinned.q25
+FigS3	a	e23a GA-w_nominal invivo: thinned-fate error median	0.018117167121930337	results/prep/E23/analysis.json	e23a.errors_vs_full_GA.GA-w_nominal.datasets.invivo.abs_err_thinned.median
+FigS3	a	e23a GA-w_nominal invivo: thinned-fate error q75	0.03561572904488135	results/prep/E23/analysis.json	e23a.errors_vs_full_GA.GA-w_nominal.datasets.invivo.abs_err_thinned.q75
+FigS3	a	e23a GA-w_nominal invivo: thinned-fate error p95	0.0663783583615307	results/prep/E23/analysis.json	e23a.errors_vs_full_GA.GA-w_nominal.datasets.invivo.abs_err_thinned.p95
+FigS3	a	e23a GA-w_nominal invivo: thinned-fate error max	0.3210171422181885	results/prep/E23/analysis.json	e23a.errors_vs_full_GA.GA-w_nominal.datasets.invivo.abs_err_thinned.max
+FigS3	a	e23a GA-w_exact invivo: thinned-fate error q25	0.009087191028101176	results/prep/E23/analysis.json	e23a.errors_vs_full_GA.GA-w_exact.datasets.invivo.abs_err_thinned.q25
+FigS3	a	e23a GA-w_exact invivo: thinned-fate error median	0.017924025709030705	results/prep/E23/analysis.json	e23a.errors_vs_full_GA.GA-w_exact.datasets.invivo.abs_err_thinned.median
+FigS3	a	e23a GA-w_exact invivo: thinned-fate error q75	0.0364787501790782	results/prep/E23/analysis.json	e23a.errors_vs_full_GA.GA-w_exact.datasets.invivo.abs_err_thinned.q75
+FigS3	a	e23a GA-w_exact invivo: thinned-fate error p95	0.06663588021678875	results/prep/E23/analysis.json	e23a.errors_vs_full_GA.GA-w_exact.datasets.invivo.abs_err_thinned.p95
+FigS3	a	e23a GA-w_exact invivo: thinned-fate error max	0.3209407286698925	results/prep/E23/analysis.json	e23a.errors_vs_full_GA.GA-w_exact.datasets.invivo.abs_err_thinned.max
+FigS3	a	e23a twin invivo: thinned-fate error q25	0.000679287974913359	results/prep/E23/analysis.json	e23a.errors_vs_full_GA.twin.datasets.invivo.abs_err_thinned.q25
+FigS3	a	e23a twin invivo: thinned-fate error median	0.0015619672037755286	results/prep/E23/analysis.json	e23a.errors_vs_full_GA.twin.datasets.invivo.abs_err_thinned.median
+FigS3	a	e23a twin invivo: thinned-fate error q75	0.004933482945377143	results/prep/E23/analysis.json	e23a.errors_vs_full_GA.twin.datasets.invivo.abs_err_thinned.q75
+FigS3	a	e23a twin invivo: thinned-fate error p95	0.018594315897303967	results/prep/E23/analysis.json	e23a.errors_vs_full_GA.twin.datasets.invivo.abs_err_thinned.p95
+FigS3	a	e23a twin invivo: thinned-fate error max	0.16844300596803846	results/prep/E23/analysis.json	e23a.errors_vs_full_GA.twin.datasets.invivo.abs_err_thinned.max
+FigS3	a	e23a GA cytokine: thinned-fate error q25	0.0072884208793318455	results/prep/E23/analysis.json	e23a.errors_vs_full_GA.GA.datasets.cytokine.abs_err_thinned.q25
+FigS3	a	e23a GA cytokine: thinned-fate error median	0.03067739494061707	results/prep/E23/analysis.json	e23a.errors_vs_full_GA.GA.datasets.cytokine.abs_err_thinned.median
+FigS3	a	e23a GA cytokine: thinned-fate error q75	0.05237119196025895	results/prep/E23/analysis.json	e23a.errors_vs_full_GA.GA.datasets.cytokine.abs_err_thinned.q75
+FigS3	a	e23a GA cytokine: thinned-fate error p95	0.1339763877065555	results/prep/E23/analysis.json	e23a.errors_vs_full_GA.GA.datasets.cytokine.abs_err_thinned.p95
+FigS3	a	e23a GA cytokine: thinned-fate error max	0.4183589400529394	results/prep/E23/analysis.json	e23a.errors_vs_full_GA.GA.datasets.cytokine.abs_err_thinned.max
+FigS3	a	e23a GA-w_nominal cytokine: thinned-fate error q25	0.004627521778344912	results/prep/E23/analysis.json	e23a.errors_vs_full_GA.GA-w_nominal.datasets.cytokine.abs_err_thinned.q25
+FigS3	a	e23a GA-w_nominal cytokine: thinned-fate error median	0.009049778468398745	results/prep/E23/analysis.json	e23a.errors_vs_full_GA.GA-w_nominal.datasets.cytokine.abs_err_thinned.median
+FigS3	a	e23a GA-w_nominal cytokine: thinned-fate error q75	0.020450374961857073	results/prep/E23/analysis.json	e23a.errors_vs_full_GA.GA-w_nominal.datasets.cytokine.abs_err_thinned.q75
+FigS3	a	e23a GA-w_nominal cytokine: thinned-fate error p95	0.038968968037090705	results/prep/E23/analysis.json	e23a.errors_vs_full_GA.GA-w_nominal.datasets.cytokine.abs_err_thinned.p95
+FigS3	a	e23a GA-w_nominal cytokine: thinned-fate error max	0.3570188094627036	results/prep/E23/analysis.json	e23a.errors_vs_full_GA.GA-w_nominal.datasets.cytokine.abs_err_thinned.max
+FigS3	a	e23a GA-w_exact cytokine: thinned-fate error q25	0.00451098619844674	results/prep/E23/analysis.json	e23a.errors_vs_full_GA.GA-w_exact.datasets.cytokine.abs_err_thinned.q25
+FigS3	a	e23a GA-w_exact cytokine: thinned-fate error median	0.008858106292264384	results/prep/E23/analysis.json	e23a.errors_vs_full_GA.GA-w_exact.datasets.cytokine.abs_err_thinned.median
+FigS3	a	e23a GA-w_exact cytokine: thinned-fate error q75	0.020436623862892057	results/prep/E23/analysis.json	e23a.errors_vs_full_GA.GA-w_exact.datasets.cytokine.abs_err_thinned.q75
+FigS3	a	e23a GA-w_exact cytokine: thinned-fate error p95	0.03839132982358174	results/prep/E23/analysis.json	e23a.errors_vs_full_GA.GA-w_exact.datasets.cytokine.abs_err_thinned.p95
+FigS3	a	e23a GA-w_exact cytokine: thinned-fate error max	0.3496281276112083	results/prep/E23/analysis.json	e23a.errors_vs_full_GA.GA-w_exact.datasets.cytokine.abs_err_thinned.max
+FigS3	a	e23a twin cytokine: thinned-fate error q25	0.00033790205387599845	results/prep/E23/analysis.json	e23a.errors_vs_full_GA.twin.datasets.cytokine.abs_err_thinned.q25
+FigS3	a	e23a twin cytokine: thinned-fate error median	0.0010770902438610695	results/prep/E23/analysis.json	e23a.errors_vs_full_GA.twin.datasets.cytokine.abs_err_thinned.median
+FigS3	a	e23a twin cytokine: thinned-fate error q75	0.003918384498534572	results/prep/E23/analysis.json	e23a.errors_vs_full_GA.twin.datasets.cytokine.abs_err_thinned.q75
+FigS3	a	e23a twin cytokine: thinned-fate error p95	0.01368699836523428	results/prep/E23/analysis.json	e23a.errors_vs_full_GA.twin.datasets.cytokine.abs_err_thinned.p95
+FigS3	a	e23a twin cytokine: thinned-fate error max	0.10528152810454368	results/prep/E23/analysis.json	e23a.errors_vs_full_GA.twin.datasets.cytokine.abs_err_thinned.max
+FigS3	a	e23a GA ctm_lsk: thinned-fate error q25	0.00048799073313774804	results/prep/E23/analysis.json	e23a.errors_vs_full_GA.GA.datasets.ctm_lsk.abs_err_thinned.q25
+FigS3	a	e23a GA ctm_lsk: thinned-fate error median	0.02271217532758432	results/prep/E23/analysis.json	e23a.errors_vs_full_GA.GA.datasets.ctm_lsk.abs_err_thinned.median
+FigS3	a	e23a GA ctm_lsk: thinned-fate error q75	0.11190390574992232	results/prep/E23/analysis.json	e23a.errors_vs_full_GA.GA.datasets.ctm_lsk.abs_err_thinned.q75
+FigS3	a	e23a GA ctm_lsk: thinned-fate error p95	0.24494472633395648	results/prep/E23/analysis.json	e23a.errors_vs_full_GA.GA.datasets.ctm_lsk.abs_err_thinned.p95
+FigS3	a	e23a GA ctm_lsk: thinned-fate error max	0.4777802829963606	results/prep/E23/analysis.json	e23a.errors_vs_full_GA.GA.datasets.ctm_lsk.abs_err_thinned.max
+FigS3	a	e23a GA-w_nominal ctm_lsk: thinned-fate error q25	0.0007503946130143272	results/prep/E23/analysis.json	e23a.errors_vs_full_GA.GA-w_nominal.datasets.ctm_lsk.abs_err_thinned.q25
+FigS3	a	e23a GA-w_nominal ctm_lsk: thinned-fate error median	0.005949112522004392	results/prep/E23/analysis.json	e23a.errors_vs_full_GA.GA-w_nominal.datasets.ctm_lsk.abs_err_thinned.median
+FigS3	a	e23a GA-w_nominal ctm_lsk: thinned-fate error q75	0.02906913005285225	results/prep/E23/analysis.json	e23a.errors_vs_full_GA.GA-w_nominal.datasets.ctm_lsk.abs_err_thinned.q75
+FigS3	a	e23a GA-w_nominal ctm_lsk: thinned-fate error p95	0.10736960688056225	results/prep/E23/analysis.json	e23a.errors_vs_full_GA.GA-w_nominal.datasets.ctm_lsk.abs_err_thinned.p95
+FigS3	a	e23a GA-w_nominal ctm_lsk: thinned-fate error max	0.40063902496962367	results/prep/E23/analysis.json	e23a.errors_vs_full_GA.GA-w_nominal.datasets.ctm_lsk.abs_err_thinned.max
+FigS3	a	e23a GA-w_exact ctm_lsk: thinned-fate error q25	0.0007411731802302438	results/prep/E23/analysis.json	e23a.errors_vs_full_GA.GA-w_exact.datasets.ctm_lsk.abs_err_thinned.q25
+FigS3	a	e23a GA-w_exact ctm_lsk: thinned-fate error median	0.00589383391187171	results/prep/E23/analysis.json	e23a.errors_vs_full_GA.GA-w_exact.datasets.ctm_lsk.abs_err_thinned.median
+FigS3	a	e23a GA-w_exact ctm_lsk: thinned-fate error q75	0.028445560402384582	results/prep/E23/analysis.json	e23a.errors_vs_full_GA.GA-w_exact.datasets.ctm_lsk.abs_err_thinned.q75
+FigS3	a	e23a GA-w_exact ctm_lsk: thinned-fate error p95	0.10541305062235228	results/prep/E23/analysis.json	e23a.errors_vs_full_GA.GA-w_exact.datasets.ctm_lsk.abs_err_thinned.p95
+FigS3	a	e23a GA-w_exact ctm_lsk: thinned-fate error max	0.40038713912066665	results/prep/E23/analysis.json	e23a.errors_vs_full_GA.GA-w_exact.datasets.ctm_lsk.abs_err_thinned.max
+FigS3	a	e23a twin ctm_lsk: thinned-fate error q25	1.8428091842868157e-05	results/prep/E23/analysis.json	e23a.errors_vs_full_GA.twin.datasets.ctm_lsk.abs_err_thinned.q25
+FigS3	a	e23a twin ctm_lsk: thinned-fate error median	0.0008625487283425229	results/prep/E23/analysis.json	e23a.errors_vs_full_GA.twin.datasets.ctm_lsk.abs_err_thinned.median
+FigS3	a	e23a twin ctm_lsk: thinned-fate error q75	0.005281784214919863	results/prep/E23/analysis.json	e23a.errors_vs_full_GA.twin.datasets.ctm_lsk.abs_err_thinned.q75
+FigS3	a	e23a twin ctm_lsk: thinned-fate error p95	0.04052395394112585	results/prep/E23/analysis.json	e23a.errors_vs_full_GA.twin.datasets.ctm_lsk.abs_err_thinned.p95
+FigS3	a	e23a twin ctm_lsk: thinned-fate error max	0.1809259260382744	results/prep/E23/analysis.json	e23a.errors_vs_full_GA.twin.datasets.ctm_lsk.abs_err_thinned.max
+FigS3	a	e23a GA ctm_iep: thinned-fate error q25	0.14967158837494482	results/prep/E23/analysis.json	e23a.errors_vs_full_GA.GA.datasets.ctm_iep.abs_err_thinned.q25
+FigS3	a	e23a GA ctm_iep: thinned-fate error median	0.23505660728036643	results/prep/E23/analysis.json	e23a.errors_vs_full_GA.GA.datasets.ctm_iep.abs_err_thinned.median
+FigS3	a	e23a GA ctm_iep: thinned-fate error q75	0.3150417217780305	results/prep/E23/analysis.json	e23a.errors_vs_full_GA.GA.datasets.ctm_iep.abs_err_thinned.q75
+FigS3	a	e23a GA ctm_iep: thinned-fate error p95	0.3401433868942825	results/prep/E23/analysis.json	e23a.errors_vs_full_GA.GA.datasets.ctm_iep.abs_err_thinned.p95
+FigS3	a	e23a GA ctm_iep: thinned-fate error max	0.38973663530165414	results/prep/E23/analysis.json	e23a.errors_vs_full_GA.GA.datasets.ctm_iep.abs_err_thinned.max
+FigS3	a	e23a GA-w_nominal ctm_iep: thinned-fate error q25	0.030960116899476767	results/prep/E23/analysis.json	e23a.errors_vs_full_GA.GA-w_nominal.datasets.ctm_iep.abs_err_thinned.q25
+FigS3	a	e23a GA-w_nominal ctm_iep: thinned-fate error median	0.04199526234970563	results/prep/E23/analysis.json	e23a.errors_vs_full_GA.GA-w_nominal.datasets.ctm_iep.abs_err_thinned.median
+FigS3	a	e23a GA-w_nominal ctm_iep: thinned-fate error q75	0.05952482403171115	results/prep/E23/analysis.json	e23a.errors_vs_full_GA.GA-w_nominal.datasets.ctm_iep.abs_err_thinned.q75
+FigS3	a	e23a GA-w_nominal ctm_iep: thinned-fate error p95	0.0892445644391926	results/prep/E23/analysis.json	e23a.errors_vs_full_GA.GA-w_nominal.datasets.ctm_iep.abs_err_thinned.p95
+FigS3	a	e23a GA-w_nominal ctm_iep: thinned-fate error max	0.1496548081649579	results/prep/E23/analysis.json	e23a.errors_vs_full_GA.GA-w_nominal.datasets.ctm_iep.abs_err_thinned.max
+FigS3	a	e23a GA-w_exact ctm_iep: thinned-fate error q25	0.030336889599562683	results/prep/E23/analysis.json	e23a.errors_vs_full_GA.GA-w_exact.datasets.ctm_iep.abs_err_thinned.q25
+FigS3	a	e23a GA-w_exact ctm_iep: thinned-fate error median	0.04127300223496086	results/prep/E23/analysis.json	e23a.errors_vs_full_GA.GA-w_exact.datasets.ctm_iep.abs_err_thinned.median
+FigS3	a	e23a GA-w_exact ctm_iep: thinned-fate error q75	0.059391311449345646	results/prep/E23/analysis.json	e23a.errors_vs_full_GA.GA-w_exact.datasets.ctm_iep.abs_err_thinned.q75
+FigS3	a	e23a GA-w_exact ctm_iep: thinned-fate error p95	0.08917039555248182	results/prep/E23/analysis.json	e23a.errors_vs_full_GA.GA-w_exact.datasets.ctm_iep.abs_err_thinned.p95
+FigS3	a	e23a GA-w_exact ctm_iep: thinned-fate error max	0.1490722533516352	results/prep/E23/analysis.json	e23a.errors_vs_full_GA.GA-w_exact.datasets.ctm_iep.abs_err_thinned.max
+FigS3	a	e23a twin ctm_iep: thinned-fate error q25	0.0005081949151400367	results/prep/E23/analysis.json	e23a.errors_vs_full_GA.twin.datasets.ctm_iep.abs_err_thinned.q25
+FigS3	a	e23a twin ctm_iep: thinned-fate error median	0.0011595133256662726	results/prep/E23/analysis.json	e23a.errors_vs_full_GA.twin.datasets.ctm_iep.abs_err_thinned.median
+FigS3	a	e23a twin ctm_iep: thinned-fate error q75	0.002132080988846277	results/prep/E23/analysis.json	e23a.errors_vs_full_GA.twin.datasets.ctm_iep.abs_err_thinned.q75
+FigS3	a	e23a twin ctm_iep: thinned-fate error p95	0.005108949472579838	results/prep/E23/analysis.json	e23a.errors_vs_full_GA.twin.datasets.ctm_iep.abs_err_thinned.p95
+FigS3	a	e23a twin ctm_iep: thinned-fate error max	0.03210459767609164	results/prep/E23/analysis.json	e23a.errors_vs_full_GA.twin.datasets.ctm_iep.abs_err_thinned.max
+FigS3	a	e23a GA crest: thinned-fate error q25	0.005894740792154189	results/prep/E23/analysis.json	e23a.errors_vs_full_GA.GA.datasets.crest.abs_err_thinned.q25
+FigS3	a	e23a GA crest: thinned-fate error median	0.023782293845029737	results/prep/E23/analysis.json	e23a.errors_vs_full_GA.GA.datasets.crest.abs_err_thinned.median
+FigS3	a	e23a GA crest: thinned-fate error q75	0.05655268847968771	results/prep/E23/analysis.json	e23a.errors_vs_full_GA.GA.datasets.crest.abs_err_thinned.q75
+FigS3	a	e23a GA crest: thinned-fate error p95	0.1691081795742405	results/prep/E23/analysis.json	e23a.errors_vs_full_GA.GA.datasets.crest.abs_err_thinned.p95
+FigS3	a	e23a GA crest: thinned-fate error max	0.22144969285934268	results/prep/E23/analysis.json	e23a.errors_vs_full_GA.GA.datasets.crest.abs_err_thinned.max
+FigS3	a	e23a GA-w_nominal crest: thinned-fate error q25	0.00678172472529523	results/prep/E23/analysis.json	e23a.errors_vs_full_GA.GA-w_nominal.datasets.crest.abs_err_thinned.q25
+FigS3	a	e23a GA-w_nominal crest: thinned-fate error median	0.013265845922123501	results/prep/E23/analysis.json	e23a.errors_vs_full_GA.GA-w_nominal.datasets.crest.abs_err_thinned.median
+FigS3	a	e23a GA-w_nominal crest: thinned-fate error q75	0.03022305297598975	results/prep/E23/analysis.json	e23a.errors_vs_full_GA.GA-w_nominal.datasets.crest.abs_err_thinned.q75
+FigS3	a	e23a GA-w_nominal crest: thinned-fate error p95	0.10061731938400875	results/prep/E23/analysis.json	e23a.errors_vs_full_GA.GA-w_nominal.datasets.crest.abs_err_thinned.p95
+FigS3	a	e23a GA-w_nominal crest: thinned-fate error max	0.14920856541759592	results/prep/E23/analysis.json	e23a.errors_vs_full_GA.GA-w_nominal.datasets.crest.abs_err_thinned.max
+FigS3	a	e23a GA-w_exact crest: thinned-fate error q25	0.006653783329397476	results/prep/E23/analysis.json	e23a.errors_vs_full_GA.GA-w_exact.datasets.crest.abs_err_thinned.q25
+FigS3	a	e23a GA-w_exact crest: thinned-fate error median	0.013379243331127982	results/prep/E23/analysis.json	e23a.errors_vs_full_GA.GA-w_exact.datasets.crest.abs_err_thinned.median
+FigS3	a	e23a GA-w_exact crest: thinned-fate error q75	0.030202246981949548	results/prep/E23/analysis.json	e23a.errors_vs_full_GA.GA-w_exact.datasets.crest.abs_err_thinned.q75
+FigS3	a	e23a GA-w_exact crest: thinned-fate error p95	0.11399850739856518	results/prep/E23/analysis.json	e23a.errors_vs_full_GA.GA-w_exact.datasets.crest.abs_err_thinned.p95
+FigS3	a	e23a GA-w_exact crest: thinned-fate error max	0.1492403578739523	results/prep/E23/analysis.json	e23a.errors_vs_full_GA.GA-w_exact.datasets.crest.abs_err_thinned.max
+FigS3	a	e23a twin crest: thinned-fate error q25	0.0011216210561692738	results/prep/E23/analysis.json	e23a.errors_vs_full_GA.twin.datasets.crest.abs_err_thinned.q25
+FigS3	a	e23a twin crest: thinned-fate error median	0.005860787389763036	results/prep/E23/analysis.json	e23a.errors_vs_full_GA.twin.datasets.crest.abs_err_thinned.median
+FigS3	a	e23a twin crest: thinned-fate error q75	0.013784991885985635	results/prep/E23/analysis.json	e23a.errors_vs_full_GA.twin.datasets.crest.abs_err_thinned.q75
+FigS3	a	e23a twin crest: thinned-fate error p95	0.040844627565595266	results/prep/E23/analysis.json	e23a.errors_vs_full_GA.twin.datasets.crest.abs_err_thinned.p95
+FigS3	a	e23a twin crest: thinned-fate error max	0.05619160891749224	results/prep/E23/analysis.json	e23a.errors_vs_full_GA.twin.datasets.crest.abs_err_thinned.max
+FigS3	a	e23a GA cordblood: thinned-fate error q25	0.0035241030445568194	results/prep/E23/analysis.json	e23a.errors_vs_full_GA.GA.datasets.cordblood.abs_err_thinned.q25
+FigS3	a	e23a GA cordblood: thinned-fate error median	0.009861203232936863	results/prep/E23/analysis.json	e23a.errors_vs_full_GA.GA.datasets.cordblood.abs_err_thinned.median
+FigS3	a	e23a GA cordblood: thinned-fate error q75	0.04455990318136871	results/prep/E23/analysis.json	e23a.errors_vs_full_GA.GA.datasets.cordblood.abs_err_thinned.q75
+FigS3	a	e23a GA cordblood: thinned-fate error p95	0.1361278564423591	results/prep/E23/analysis.json	e23a.errors_vs_full_GA.GA.datasets.cordblood.abs_err_thinned.p95
+FigS3	a	e23a GA cordblood: thinned-fate error max	0.26280157352379624	results/prep/E23/analysis.json	e23a.errors_vs_full_GA.GA.datasets.cordblood.abs_err_thinned.max
+FigS3	a	e23a GA-w_nominal cordblood: thinned-fate error q25	0.002369335339811883	results/prep/E23/analysis.json	e23a.errors_vs_full_GA.GA-w_nominal.datasets.cordblood.abs_err_thinned.q25
+FigS3	a	e23a GA-w_nominal cordblood: thinned-fate error median	0.004525318445966181	results/prep/E23/analysis.json	e23a.errors_vs_full_GA.GA-w_nominal.datasets.cordblood.abs_err_thinned.median
+FigS3	a	e23a GA-w_nominal cordblood: thinned-fate error q75	0.010332683471151433	results/prep/E23/analysis.json	e23a.errors_vs_full_GA.GA-w_nominal.datasets.cordblood.abs_err_thinned.q75
+FigS3	a	e23a GA-w_nominal cordblood: thinned-fate error p95	0.045767611273394675	results/prep/E23/analysis.json	e23a.errors_vs_full_GA.GA-w_nominal.datasets.cordblood.abs_err_thinned.p95
+FigS3	a	e23a GA-w_nominal cordblood: thinned-fate error max	0.22971617386838172	results/prep/E23/analysis.json	e23a.errors_vs_full_GA.GA-w_nominal.datasets.cordblood.abs_err_thinned.max
+FigS3	a	e23a GA-w_exact cordblood: thinned-fate error q25	0.0022946747055921472	results/prep/E23/analysis.json	e23a.errors_vs_full_GA.GA-w_exact.datasets.cordblood.abs_err_thinned.q25
+FigS3	a	e23a GA-w_exact cordblood: thinned-fate error median	0.004437543418751833	results/prep/E23/analysis.json	e23a.errors_vs_full_GA.GA-w_exact.datasets.cordblood.abs_err_thinned.median
+FigS3	a	e23a GA-w_exact cordblood: thinned-fate error q75	0.009700631616906374	results/prep/E23/analysis.json	e23a.errors_vs_full_GA.GA-w_exact.datasets.cordblood.abs_err_thinned.q75
+FigS3	a	e23a GA-w_exact cordblood: thinned-fate error p95	0.045670034789229534	results/prep/E23/analysis.json	e23a.errors_vs_full_GA.GA-w_exact.datasets.cordblood.abs_err_thinned.p95
+FigS3	a	e23a GA-w_exact cordblood: thinned-fate error max	0.2290383666746636	results/prep/E23/analysis.json	e23a.errors_vs_full_GA.GA-w_exact.datasets.cordblood.abs_err_thinned.max
+FigS3	a	e23a twin cordblood: thinned-fate error q25	0.0004240692697862619	results/prep/E23/analysis.json	e23a.errors_vs_full_GA.twin.datasets.cordblood.abs_err_thinned.q25
+FigS3	a	e23a twin cordblood: thinned-fate error median	0.0015365714417452433	results/prep/E23/analysis.json	e23a.errors_vs_full_GA.twin.datasets.cordblood.abs_err_thinned.median
+FigS3	a	e23a twin cordblood: thinned-fate error q75	0.0039223955561705996	results/prep/E23/analysis.json	e23a.errors_vs_full_GA.twin.datasets.cordblood.abs_err_thinned.q75
+FigS3	a	e23a twin cordblood: thinned-fate error p95	0.014792615507633841	results/prep/E23/analysis.json	e23a.errors_vs_full_GA.twin.datasets.cordblood.abs_err_thinned.p95
+FigS3	a	e23a twin cordblood: thinned-fate error max	0.05167468246162846	results/prep/E23/analysis.json	e23a.errors_vs_full_GA.twin.datasets.cordblood.abs_err_thinned.max
+FigS3	a	e23a GA pooled: thinned-fate error q25	0.007292362003720224	results/prep/E23/analysis.json	e23a.errors_vs_full_GA.GA.pooled.abs_err_thinned.q25
+FigS3	a	e23a GA pooled: thinned-fate error median	0.03212631036338115	results/prep/E23/analysis.json	e23a.errors_vs_full_GA.GA.pooled.abs_err_thinned.median
+FigS3	a	e23a GA pooled: thinned-fate error q75	0.06963120043282492	results/prep/E23/analysis.json	e23a.errors_vs_full_GA.GA.pooled.abs_err_thinned.q75
+FigS3	a	e23a GA pooled: thinned-fate error p95	0.20456736144534615	results/prep/E23/analysis.json	e23a.errors_vs_full_GA.GA.pooled.abs_err_thinned.p95
+FigS3	a	e23a GA pooled: thinned-fate error max	0.4777802829963606	results/prep/E23/analysis.json	e23a.errors_vs_full_GA.GA.pooled.abs_err_thinned.max
+FigS3	a	e23a GA-w_nominal pooled: thinned-fate error q25	0.005006057750127066	results/prep/E23/analysis.json	e23a.errors_vs_full_GA.GA-w_nominal.pooled.abs_err_thinned.q25
+FigS3	a	e23a GA-w_nominal pooled: thinned-fate error median	0.012870242385131413	results/prep/E23/analysis.json	e23a.errors_vs_full_GA.GA-w_nominal.pooled.abs_err_thinned.median
+FigS3	a	e23a GA-w_nominal pooled: thinned-fate error q75	0.02990927238904507	results/prep/E23/analysis.json	e23a.errors_vs_full_GA.GA-w_nominal.pooled.abs_err_thinned.q75
+FigS3	a	e23a GA-w_nominal pooled: thinned-fate error p95	0.07141908695524084	results/prep/E23/analysis.json	e23a.errors_vs_full_GA.GA-w_nominal.pooled.abs_err_thinned.p95
+FigS3	a	e23a GA-w_nominal pooled: thinned-fate error max	0.40063902496962367	results/prep/E23/analysis.json	e23a.errors_vs_full_GA.GA-w_nominal.pooled.abs_err_thinned.max
+FigS3	a	e23a GA-w_exact pooled: thinned-fate error q25	0.0048491410122599036	results/prep/E23/analysis.json	e23a.errors_vs_full_GA.GA-w_exact.pooled.abs_err_thinned.q25
+FigS3	a	e23a GA-w_exact pooled: thinned-fate error median	0.012720137681160024	results/prep/E23/analysis.json	e23a.errors_vs_full_GA.GA-w_exact.pooled.abs_err_thinned.median
+FigS3	a	e23a GA-w_exact pooled: thinned-fate error q75	0.02940392766618958	results/prep/E23/analysis.json	e23a.errors_vs_full_GA.GA-w_exact.pooled.abs_err_thinned.q75
+FigS3	a	e23a GA-w_exact pooled: thinned-fate error p95	0.07805531140732588	results/prep/E23/analysis.json	e23a.errors_vs_full_GA.GA-w_exact.pooled.abs_err_thinned.p95
+FigS3	a	e23a GA-w_exact pooled: thinned-fate error max	0.40038713912066665	results/prep/E23/analysis.json	e23a.errors_vs_full_GA.GA-w_exact.pooled.abs_err_thinned.max
+FigS3	a	e23a twin pooled: thinned-fate error q25	0.0005402967447334268	results/prep/E23/analysis.json	e23a.errors_vs_full_GA.twin.pooled.abs_err_thinned.q25
+FigS3	a	e23a twin pooled: thinned-fate error median	0.001853803603219517	results/prep/E23/analysis.json	e23a.errors_vs_full_GA.twin.pooled.abs_err_thinned.median
+FigS3	a	e23a twin pooled: thinned-fate error q75	0.008006465730256155	results/prep/E23/analysis.json	e23a.errors_vs_full_GA.twin.pooled.abs_err_thinned.q75
+FigS3	a	e23a twin pooled: thinned-fate error p95	0.02894563053977435	results/prep/E23/analysis.json	e23a.errors_vs_full_GA.twin.pooled.abs_err_thinned.p95
+FigS3	a	e23a twin pooled: thinned-fate error max	0.1809259260382744	results/prep/E23/analysis.json	e23a.errors_vs_full_GA.twin.pooled.abs_err_thinned.max
+FigS3	b	e23b CR-CK invivo: thinned-fate error q25	0.027678251431855025	results/prep/E23/analysis.json	e23b.errors_vs_full_CRCK.CR-CK.datasets.invivo.abs_err_thinned.q25
+FigS3	b	e23b CR-CK invivo: thinned-fate error median	0.04829150799723824	results/prep/E23/analysis.json	e23b.errors_vs_full_CRCK.CR-CK.datasets.invivo.abs_err_thinned.median
+FigS3	b	e23b CR-CK invivo: thinned-fate error q75	0.06545808631500612	results/prep/E23/analysis.json	e23b.errors_vs_full_CRCK.CR-CK.datasets.invivo.abs_err_thinned.q75
+FigS3	b	e23b CR-CK invivo: thinned-fate error p95	0.20301316075580483	results/prep/E23/analysis.json	e23b.errors_vs_full_CRCK.CR-CK.datasets.invivo.abs_err_thinned.p95
+FigS3	b	e23b CR-CK invivo: thinned-fate error max	0.4311638939399557	results/prep/E23/analysis.json	e23b.errors_vs_full_CRCK.CR-CK.datasets.invivo.abs_err_thinned.max
+FigS3	b	e23b CR-CK-w_nominal invivo: thinned-fate error q25	0.010394136751350813	results/prep/E23/analysis.json	e23b.errors_vs_full_CRCK.CR-CK-w_nominal.datasets.invivo.abs_err_thinned.q25
+FigS3	b	e23b CR-CK-w_nominal invivo: thinned-fate error median	0.024847184895807964	results/prep/E23/analysis.json	e23b.errors_vs_full_CRCK.CR-CK-w_nominal.datasets.invivo.abs_err_thinned.median
+FigS3	b	e23b CR-CK-w_nominal invivo: thinned-fate error q75	0.049491783919938484	results/prep/E23/analysis.json	e23b.errors_vs_full_CRCK.CR-CK-w_nominal.datasets.invivo.abs_err_thinned.q75
+FigS3	b	e23b CR-CK-w_nominal invivo: thinned-fate error p95	0.09254050855079683	results/prep/E23/analysis.json	e23b.errors_vs_full_CRCK.CR-CK-w_nominal.datasets.invivo.abs_err_thinned.p95
+FigS3	b	e23b CR-CK-w_nominal invivo: thinned-fate error max	0.5659662602246976	results/prep/E23/analysis.json	e23b.errors_vs_full_CRCK.CR-CK-w_nominal.datasets.invivo.abs_err_thinned.max
+FigS3	b	e23b CR-CK-w_exact invivo: thinned-fate error q25	0.0103756337459955	results/prep/E23/analysis.json	e23b.errors_vs_full_CRCK.CR-CK-w_exact.datasets.invivo.abs_err_thinned.q25
+FigS3	b	e23b CR-CK-w_exact invivo: thinned-fate error median	0.024957218186480612	results/prep/E23/analysis.json	e23b.errors_vs_full_CRCK.CR-CK-w_exact.datasets.invivo.abs_err_thinned.median
+FigS3	b	e23b CR-CK-w_exact invivo: thinned-fate error q75	0.04932168579665512	results/prep/E23/analysis.json	e23b.errors_vs_full_CRCK.CR-CK-w_exact.datasets.invivo.abs_err_thinned.q75
+FigS3	b	e23b CR-CK-w_exact invivo: thinned-fate error p95	0.09243349203580727	results/prep/E23/analysis.json	e23b.errors_vs_full_CRCK.CR-CK-w_exact.datasets.invivo.abs_err_thinned.p95
+FigS3	b	e23b CR-CK-w_exact invivo: thinned-fate error max	0.5659667551960764	results/prep/E23/analysis.json	e23b.errors_vs_full_CRCK.CR-CK-w_exact.datasets.invivo.abs_err_thinned.max
+FigS3	b	e23b CR-CK_twin invivo: thinned-fate error q25	0.000962453798307672	results/prep/E23/analysis.json	e23b.errors_vs_full_CRCK.CR-CK_twin.datasets.invivo.abs_err_thinned.q25
+FigS3	b	e23b CR-CK_twin invivo: thinned-fate error median	0.0023011287744819295	results/prep/E23/analysis.json	e23b.errors_vs_full_CRCK.CR-CK_twin.datasets.invivo.abs_err_thinned.median
+FigS3	b	e23b CR-CK_twin invivo: thinned-fate error q75	0.005942008886359817	results/prep/E23/analysis.json	e23b.errors_vs_full_CRCK.CR-CK_twin.datasets.invivo.abs_err_thinned.q75
+FigS3	b	e23b CR-CK_twin invivo: thinned-fate error p95	0.021744476772338803	results/prep/E23/analysis.json	e23b.errors_vs_full_CRCK.CR-CK_twin.datasets.invivo.abs_err_thinned.p95
+FigS3	b	e23b CR-CK_twin invivo: thinned-fate error max	0.30048887083659065	results/prep/E23/analysis.json	e23b.errors_vs_full_CRCK.CR-CK_twin.datasets.invivo.abs_err_thinned.max
+FigS3	b	e23b CR-CK cytokine: thinned-fate error q25	0.008643717969750038	results/prep/E23/analysis.json	e23b.errors_vs_full_CRCK.CR-CK.datasets.cytokine.abs_err_thinned.q25
+FigS3	b	e23b CR-CK cytokine: thinned-fate error median	0.03305762791527375	results/prep/E23/analysis.json	e23b.errors_vs_full_CRCK.CR-CK.datasets.cytokine.abs_err_thinned.median
+FigS3	b	e23b CR-CK cytokine: thinned-fate error q75	0.05710575007932982	results/prep/E23/analysis.json	e23b.errors_vs_full_CRCK.CR-CK.datasets.cytokine.abs_err_thinned.q75
+FigS3	b	e23b CR-CK cytokine: thinned-fate error p95	0.12802194656697877	results/prep/E23/analysis.json	e23b.errors_vs_full_CRCK.CR-CK.datasets.cytokine.abs_err_thinned.p95
+FigS3	b	e23b CR-CK cytokine: thinned-fate error max	0.5024068128522412	results/prep/E23/analysis.json	e23b.errors_vs_full_CRCK.CR-CK.datasets.cytokine.abs_err_thinned.max
+FigS3	b	e23b CR-CK-w_nominal cytokine: thinned-fate error q25	0.004877485400498585	results/prep/E23/analysis.json	e23b.errors_vs_full_CRCK.CR-CK-w_nominal.datasets.cytokine.abs_err_thinned.q25
+FigS3	b	e23b CR-CK-w_nominal cytokine: thinned-fate error median	0.009376332886295215	results/prep/E23/analysis.json	e23b.errors_vs_full_CRCK.CR-CK-w_nominal.datasets.cytokine.abs_err_thinned.median
+FigS3	b	e23b CR-CK-w_nominal cytokine: thinned-fate error q75	0.018810954155435534	results/prep/E23/analysis.json	e23b.errors_vs_full_CRCK.CR-CK-w_nominal.datasets.cytokine.abs_err_thinned.q75
+FigS3	b	e23b CR-CK-w_nominal cytokine: thinned-fate error p95	0.048851234933237744	results/prep/E23/analysis.json	e23b.errors_vs_full_CRCK.CR-CK-w_nominal.datasets.cytokine.abs_err_thinned.p95
+FigS3	b	e23b CR-CK-w_nominal cytokine: thinned-fate error max	0.4474010657594431	results/prep/E23/analysis.json	e23b.errors_vs_full_CRCK.CR-CK-w_nominal.datasets.cytokine.abs_err_thinned.max
+FigS3	b	e23b CR-CK-w_exact cytokine: thinned-fate error q25	0.0049123208642393515	results/prep/E23/analysis.json	e23b.errors_vs_full_CRCK.CR-CK-w_exact.datasets.cytokine.abs_err_thinned.q25
+FigS3	b	e23b CR-CK-w_exact cytokine: thinned-fate error median	0.00942567165699806	results/prep/E23/analysis.json	e23b.errors_vs_full_CRCK.CR-CK-w_exact.datasets.cytokine.abs_err_thinned.median
+FigS3	b	e23b CR-CK-w_exact cytokine: thinned-fate error q75	0.018765658894302338	results/prep/E23/analysis.json	e23b.errors_vs_full_CRCK.CR-CK-w_exact.datasets.cytokine.abs_err_thinned.q75
+FigS3	b	e23b CR-CK-w_exact cytokine: thinned-fate error p95	0.0487361598864021	results/prep/E23/analysis.json	e23b.errors_vs_full_CRCK.CR-CK-w_exact.datasets.cytokine.abs_err_thinned.p95
+FigS3	b	e23b CR-CK-w_exact cytokine: thinned-fate error max	0.4460707402026171	results/prep/E23/analysis.json	e23b.errors_vs_full_CRCK.CR-CK-w_exact.datasets.cytokine.abs_err_thinned.max
+FigS3	b	e23b CR-CK_twin cytokine: thinned-fate error q25	0.0002429878297939038	results/prep/E23/analysis.json	e23b.errors_vs_full_CRCK.CR-CK_twin.datasets.cytokine.abs_err_thinned.q25
+FigS3	b	e23b CR-CK_twin cytokine: thinned-fate error median	0.0012197753469758744	results/prep/E23/analysis.json	e23b.errors_vs_full_CRCK.CR-CK_twin.datasets.cytokine.abs_err_thinned.median
+FigS3	b	e23b CR-CK_twin cytokine: thinned-fate error q75	0.004075332021345718	results/prep/E23/analysis.json	e23b.errors_vs_full_CRCK.CR-CK_twin.datasets.cytokine.abs_err_thinned.q75
+FigS3	b	e23b CR-CK_twin cytokine: thinned-fate error p95	0.017072706500824073	results/prep/E23/analysis.json	e23b.errors_vs_full_CRCK.CR-CK_twin.datasets.cytokine.abs_err_thinned.p95
+FigS3	b	e23b CR-CK_twin cytokine: thinned-fate error max	0.2915074010964447	results/prep/E23/analysis.json	e23b.errors_vs_full_CRCK.CR-CK_twin.datasets.cytokine.abs_err_thinned.max
+FigS3	b	e23b CR-CK ctm_lsk: thinned-fate error q25	0.0003455682456517016	results/prep/E23/analysis.json	e23b.errors_vs_full_CRCK.CR-CK.datasets.ctm_lsk.abs_err_thinned.q25
+FigS3	b	e23b CR-CK ctm_lsk: thinned-fate error median	0.018536296185938578	results/prep/E23/analysis.json	e23b.errors_vs_full_CRCK.CR-CK.datasets.ctm_lsk.abs_err_thinned.median
+FigS3	b	e23b CR-CK ctm_lsk: thinned-fate error q75	0.09452863796975701	results/prep/E23/analysis.json	e23b.errors_vs_full_CRCK.CR-CK.datasets.ctm_lsk.abs_err_thinned.q75
+FigS3	b	e23b CR-CK ctm_lsk: thinned-fate error p95	0.2367928777579585	results/prep/E23/analysis.json	e23b.errors_vs_full_CRCK.CR-CK.datasets.ctm_lsk.abs_err_thinned.p95
+FigS3	b	e23b CR-CK ctm_lsk: thinned-fate error max	0.5945168703234374	results/prep/E23/analysis.json	e23b.errors_vs_full_CRCK.CR-CK.datasets.ctm_lsk.abs_err_thinned.max
+FigS3	b	e23b CR-CK-w_nominal ctm_lsk: thinned-fate error q25	0.0005305357859674209	results/prep/E23/analysis.json	e23b.errors_vs_full_CRCK.CR-CK-w_nominal.datasets.ctm_lsk.abs_err_thinned.q25
+FigS3	b	e23b CR-CK-w_nominal ctm_lsk: thinned-fate error median	0.005788897900724224	results/prep/E23/analysis.json	e23b.errors_vs_full_CRCK.CR-CK-w_nominal.datasets.ctm_lsk.abs_err_thinned.median
+FigS3	b	e23b CR-CK-w_nominal ctm_lsk: thinned-fate error q75	0.03477629766766048	results/prep/E23/analysis.json	e23b.errors_vs_full_CRCK.CR-CK-w_nominal.datasets.ctm_lsk.abs_err_thinned.q75
+FigS3	b	e23b CR-CK-w_nominal ctm_lsk: thinned-fate error p95	0.12360701875935617	results/prep/E23/analysis.json	e23b.errors_vs_full_CRCK.CR-CK-w_nominal.datasets.ctm_lsk.abs_err_thinned.p95
+FigS3	b	e23b CR-CK-w_nominal ctm_lsk: thinned-fate error max	0.4143120507403558	results/prep/E23/analysis.json	e23b.errors_vs_full_CRCK.CR-CK-w_nominal.datasets.ctm_lsk.abs_err_thinned.max
+FigS3	b	e23b CR-CK-w_exact ctm_lsk: thinned-fate error q25	0.0005289888120138695	results/prep/E23/analysis.json	e23b.errors_vs_full_CRCK.CR-CK-w_exact.datasets.ctm_lsk.abs_err_thinned.q25
+FigS3	b	e23b CR-CK-w_exact ctm_lsk: thinned-fate error median	0.005770342735307358	results/prep/E23/analysis.json	e23b.errors_vs_full_CRCK.CR-CK-w_exact.datasets.ctm_lsk.abs_err_thinned.median
+FigS3	b	e23b CR-CK-w_exact ctm_lsk: thinned-fate error q75	0.03484771659573853	results/prep/E23/analysis.json	e23b.errors_vs_full_CRCK.CR-CK-w_exact.datasets.ctm_lsk.abs_err_thinned.q75
+FigS3	b	e23b CR-CK-w_exact ctm_lsk: thinned-fate error p95	0.12372212095783326	results/prep/E23/analysis.json	e23b.errors_vs_full_CRCK.CR-CK-w_exact.datasets.ctm_lsk.abs_err_thinned.p95
+FigS3	b	e23b CR-CK-w_exact ctm_lsk: thinned-fate error max	0.4143368647214991	results/prep/E23/analysis.json	e23b.errors_vs_full_CRCK.CR-CK-w_exact.datasets.ctm_lsk.abs_err_thinned.max
+FigS3	b	e23b CR-CK_twin ctm_lsk: thinned-fate error q25	1.774572968394341e-05	results/prep/E23/analysis.json	e23b.errors_vs_full_CRCK.CR-CK_twin.datasets.ctm_lsk.abs_err_thinned.q25
+FigS3	b	e23b CR-CK_twin ctm_lsk: thinned-fate error median	0.0007687755235735302	results/prep/E23/analysis.json	e23b.errors_vs_full_CRCK.CR-CK_twin.datasets.ctm_lsk.abs_err_thinned.median
+FigS3	b	e23b CR-CK_twin ctm_lsk: thinned-fate error q75	0.0048282221306341945	results/prep/E23/analysis.json	e23b.errors_vs_full_CRCK.CR-CK_twin.datasets.ctm_lsk.abs_err_thinned.q75
+FigS3	b	e23b CR-CK_twin ctm_lsk: thinned-fate error p95	0.04607772741817417	results/prep/E23/analysis.json	e23b.errors_vs_full_CRCK.CR-CK_twin.datasets.ctm_lsk.abs_err_thinned.p95
+FigS3	b	e23b CR-CK_twin ctm_lsk: thinned-fate error max	0.2700091641544527	results/prep/E23/analysis.json	e23b.errors_vs_full_CRCK.CR-CK_twin.datasets.ctm_lsk.abs_err_thinned.max
+FigS3	b	e23b CR-CK ctm_iep: thinned-fate error q25	0.14298756337414065	results/prep/E23/analysis.json	e23b.errors_vs_full_CRCK.CR-CK.datasets.ctm_iep.abs_err_thinned.q25
+FigS3	b	e23b CR-CK ctm_iep: thinned-fate error median	0.22605776304498565	results/prep/E23/analysis.json	e23b.errors_vs_full_CRCK.CR-CK.datasets.ctm_iep.abs_err_thinned.median
+FigS3	b	e23b CR-CK ctm_iep: thinned-fate error q75	0.2971134714871132	results/prep/E23/analysis.json	e23b.errors_vs_full_CRCK.CR-CK.datasets.ctm_iep.abs_err_thinned.q75
+FigS3	b	e23b CR-CK ctm_iep: thinned-fate error p95	0.3213094016238567	results/prep/E23/analysis.json	e23b.errors_vs_full_CRCK.CR-CK.datasets.ctm_iep.abs_err_thinned.p95
+FigS3	b	e23b CR-CK ctm_iep: thinned-fate error max	0.39436826769884126	results/prep/E23/analysis.json	e23b.errors_vs_full_CRCK.CR-CK.datasets.ctm_iep.abs_err_thinned.max
+FigS3	b	e23b CR-CK-w_nominal ctm_iep: thinned-fate error q25	0.016980941132069133	results/prep/E23/analysis.json	e23b.errors_vs_full_CRCK.CR-CK-w_nominal.datasets.ctm_iep.abs_err_thinned.q25
+FigS3	b	e23b CR-CK-w_nominal ctm_iep: thinned-fate error median	0.02734142158483563	results/prep/E23/analysis.json	e23b.errors_vs_full_CRCK.CR-CK-w_nominal.datasets.ctm_iep.abs_err_thinned.median
+FigS3	b	e23b CR-CK-w_nominal ctm_iep: thinned-fate error q75	0.04318685811977409	results/prep/E23/analysis.json	e23b.errors_vs_full_CRCK.CR-CK-w_nominal.datasets.ctm_iep.abs_err_thinned.q75
+FigS3	b	e23b CR-CK-w_nominal ctm_iep: thinned-fate error p95	0.0708038161108678	results/prep/E23/analysis.json	e23b.errors_vs_full_CRCK.CR-CK-w_nominal.datasets.ctm_iep.abs_err_thinned.p95
+FigS3	b	e23b CR-CK-w_nominal ctm_iep: thinned-fate error max	0.1602630600025245	results/prep/E23/analysis.json	e23b.errors_vs_full_CRCK.CR-CK-w_nominal.datasets.ctm_iep.abs_err_thinned.max
+FigS3	b	e23b CR-CK-w_exact ctm_iep: thinned-fate error q25	0.016429267902888296	results/prep/E23/analysis.json	e23b.errors_vs_full_CRCK.CR-CK-w_exact.datasets.ctm_iep.abs_err_thinned.q25
+FigS3	b	e23b CR-CK-w_exact ctm_iep: thinned-fate error median	0.02687786196559365	results/prep/E23/analysis.json	e23b.errors_vs_full_CRCK.CR-CK-w_exact.datasets.ctm_iep.abs_err_thinned.median
+FigS3	b	e23b CR-CK-w_exact ctm_iep: thinned-fate error q75	0.0429329628939058	results/prep/E23/analysis.json	e23b.errors_vs_full_CRCK.CR-CK-w_exact.datasets.ctm_iep.abs_err_thinned.q75
+FigS3	b	e23b CR-CK-w_exact ctm_iep: thinned-fate error p95	0.0707425831406435	results/prep/E23/analysis.json	e23b.errors_vs_full_CRCK.CR-CK-w_exact.datasets.ctm_iep.abs_err_thinned.p95
+FigS3	b	e23b CR-CK-w_exact ctm_iep: thinned-fate error max	0.16215199693862808	results/prep/E23/analysis.json	e23b.errors_vs_full_CRCK.CR-CK-w_exact.datasets.ctm_iep.abs_err_thinned.max
+FigS3	b	e23b CR-CK_twin ctm_iep: thinned-fate error q25	0.0005451993309320974	results/prep/E23/analysis.json	e23b.errors_vs_full_CRCK.CR-CK_twin.datasets.ctm_iep.abs_err_thinned.q25
+FigS3	b	e23b CR-CK_twin ctm_iep: thinned-fate error median	0.0012730172606581214	results/prep/E23/analysis.json	e23b.errors_vs_full_CRCK.CR-CK_twin.datasets.ctm_iep.abs_err_thinned.median
+FigS3	b	e23b CR-CK_twin ctm_iep: thinned-fate error q75	0.0022747487973449054	results/prep/E23/analysis.json	e23b.errors_vs_full_CRCK.CR-CK_twin.datasets.ctm_iep.abs_err_thinned.q75
+FigS3	b	e23b CR-CK_twin ctm_iep: thinned-fate error p95	0.005615118563469239	results/prep/E23/analysis.json	e23b.errors_vs_full_CRCK.CR-CK_twin.datasets.ctm_iep.abs_err_thinned.p95
+FigS3	b	e23b CR-CK_twin ctm_iep: thinned-fate error max	0.03849292578377983	results/prep/E23/analysis.json	e23b.errors_vs_full_CRCK.CR-CK_twin.datasets.ctm_iep.abs_err_thinned.max
+FigS3	b	e23b CR-CK crest: thinned-fate error q25	0.006142631255220814	results/prep/E23/analysis.json	e23b.errors_vs_full_CRCK.CR-CK.datasets.crest.abs_err_thinned.q25
+FigS3	b	e23b CR-CK crest: thinned-fate error median	0.025174029930801506	results/prep/E23/analysis.json	e23b.errors_vs_full_CRCK.CR-CK.datasets.crest.abs_err_thinned.median
+FigS3	b	e23b CR-CK crest: thinned-fate error q75	0.05787480945245882	results/prep/E23/analysis.json	e23b.errors_vs_full_CRCK.CR-CK.datasets.crest.abs_err_thinned.q75
+FigS3	b	e23b CR-CK crest: thinned-fate error p95	0.14073985982123433	results/prep/E23/analysis.json	e23b.errors_vs_full_CRCK.CR-CK.datasets.crest.abs_err_thinned.p95
+FigS3	b	e23b CR-CK crest: thinned-fate error max	0.19674464467735933	results/prep/E23/analysis.json	e23b.errors_vs_full_CRCK.CR-CK.datasets.crest.abs_err_thinned.max
+FigS3	b	e23b CR-CK-w_nominal crest: thinned-fate error q25	0.00488451210424005	results/prep/E23/analysis.json	e23b.errors_vs_full_CRCK.CR-CK-w_nominal.datasets.crest.abs_err_thinned.q25
+FigS3	b	e23b CR-CK-w_nominal crest: thinned-fate error median	0.01266864746482051	results/prep/E23/analysis.json	e23b.errors_vs_full_CRCK.CR-CK-w_nominal.datasets.crest.abs_err_thinned.median
+FigS3	b	e23b CR-CK-w_nominal crest: thinned-fate error q75	0.028612403993133115	results/prep/E23/analysis.json	e23b.errors_vs_full_CRCK.CR-CK-w_nominal.datasets.crest.abs_err_thinned.q75
+FigS3	b	e23b CR-CK-w_nominal crest: thinned-fate error p95	0.09189629300412262	results/prep/E23/analysis.json	e23b.errors_vs_full_CRCK.CR-CK-w_nominal.datasets.crest.abs_err_thinned.p95
+FigS3	b	e23b CR-CK-w_nominal crest: thinned-fate error max	0.32838796241486745	results/prep/E23/analysis.json	e23b.errors_vs_full_CRCK.CR-CK-w_nominal.datasets.crest.abs_err_thinned.max
+FigS3	b	e23b CR-CK-w_exact crest: thinned-fate error q25	0.004882898309830435	results/prep/E23/analysis.json	e23b.errors_vs_full_CRCK.CR-CK-w_exact.datasets.crest.abs_err_thinned.q25
+FigS3	b	e23b CR-CK-w_exact crest: thinned-fate error median	0.012772968865576644	results/prep/E23/analysis.json	e23b.errors_vs_full_CRCK.CR-CK-w_exact.datasets.crest.abs_err_thinned.median
+FigS3	b	e23b CR-CK-w_exact crest: thinned-fate error q75	0.02860956131728541	results/prep/E23/analysis.json	e23b.errors_vs_full_CRCK.CR-CK-w_exact.datasets.crest.abs_err_thinned.q75
+FigS3	b	e23b CR-CK-w_exact crest: thinned-fate error p95	0.09920845045763889	results/prep/E23/analysis.json	e23b.errors_vs_full_CRCK.CR-CK-w_exact.datasets.crest.abs_err_thinned.p95
+FigS3	b	e23b CR-CK-w_exact crest: thinned-fate error max	0.3295278050141466	results/prep/E23/analysis.json	e23b.errors_vs_full_CRCK.CR-CK-w_exact.datasets.crest.abs_err_thinned.max
+FigS3	b	e23b CR-CK_twin crest: thinned-fate error q25	0.0016896396791266982	results/prep/E23/analysis.json	e23b.errors_vs_full_CRCK.CR-CK_twin.datasets.crest.abs_err_thinned.q25
+FigS3	b	e23b CR-CK_twin crest: thinned-fate error median	0.005078435910246499	results/prep/E23/analysis.json	e23b.errors_vs_full_CRCK.CR-CK_twin.datasets.crest.abs_err_thinned.median
+FigS3	b	e23b CR-CK_twin crest: thinned-fate error q75	0.018192699291380638	results/prep/E23/analysis.json	e23b.errors_vs_full_CRCK.CR-CK_twin.datasets.crest.abs_err_thinned.q75
+FigS3	b	e23b CR-CK_twin crest: thinned-fate error p95	0.05746654686684525	results/prep/E23/analysis.json	e23b.errors_vs_full_CRCK.CR-CK_twin.datasets.crest.abs_err_thinned.p95
+FigS3	b	e23b CR-CK_twin crest: thinned-fate error max	0.07071482689921828	results/prep/E23/analysis.json	e23b.errors_vs_full_CRCK.CR-CK_twin.datasets.crest.abs_err_thinned.max
+FigS3	b	e23b CR-CK cordblood: thinned-fate error q25	0.004516505695692218	results/prep/E23/analysis.json	e23b.errors_vs_full_CRCK.CR-CK.datasets.cordblood.abs_err_thinned.q25
+FigS3	b	e23b CR-CK cordblood: thinned-fate error median	0.012114465089242459	results/prep/E23/analysis.json	e23b.errors_vs_full_CRCK.CR-CK.datasets.cordblood.abs_err_thinned.median
+FigS3	b	e23b CR-CK cordblood: thinned-fate error q75	0.041895943959176576	results/prep/E23/analysis.json	e23b.errors_vs_full_CRCK.CR-CK.datasets.cordblood.abs_err_thinned.q75
+FigS3	b	e23b CR-CK cordblood: thinned-fate error p95	0.13792338398593804	results/prep/E23/analysis.json	e23b.errors_vs_full_CRCK.CR-CK.datasets.cordblood.abs_err_thinned.p95
+FigS3	b	e23b CR-CK cordblood: thinned-fate error max	0.27007295014106236	results/prep/E23/analysis.json	e23b.errors_vs_full_CRCK.CR-CK.datasets.cordblood.abs_err_thinned.max
+FigS3	b	e23b CR-CK-w_nominal cordblood: thinned-fate error q25	0.0020340586087218685	results/prep/E23/analysis.json	e23b.errors_vs_full_CRCK.CR-CK-w_nominal.datasets.cordblood.abs_err_thinned.q25
+FigS3	b	e23b CR-CK-w_nominal cordblood: thinned-fate error median	0.0044186096950598105	results/prep/E23/analysis.json	e23b.errors_vs_full_CRCK.CR-CK-w_nominal.datasets.cordblood.abs_err_thinned.median
+FigS3	b	e23b CR-CK-w_nominal cordblood: thinned-fate error q75	0.007906041823063342	results/prep/E23/analysis.json	e23b.errors_vs_full_CRCK.CR-CK-w_nominal.datasets.cordblood.abs_err_thinned.q75
+FigS3	b	e23b CR-CK-w_nominal cordblood: thinned-fate error p95	0.030458608168220824	results/prep/E23/analysis.json	e23b.errors_vs_full_CRCK.CR-CK-w_nominal.datasets.cordblood.abs_err_thinned.p95
+FigS3	b	e23b CR-CK-w_nominal cordblood: thinned-fate error max	0.07929751864680668	results/prep/E23/analysis.json	e23b.errors_vs_full_CRCK.CR-CK-w_nominal.datasets.cordblood.abs_err_thinned.max
+FigS3	b	e23b CR-CK-w_exact cordblood: thinned-fate error q25	0.002032929965025394	results/prep/E23/analysis.json	e23b.errors_vs_full_CRCK.CR-CK-w_exact.datasets.cordblood.abs_err_thinned.q25
+FigS3	b	e23b CR-CK-w_exact cordblood: thinned-fate error median	0.0044437674611963515	results/prep/E23/analysis.json	e23b.errors_vs_full_CRCK.CR-CK-w_exact.datasets.cordblood.abs_err_thinned.median
+FigS3	b	e23b CR-CK-w_exact cordblood: thinned-fate error q75	0.007920918498902446	results/prep/E23/analysis.json	e23b.errors_vs_full_CRCK.CR-CK-w_exact.datasets.cordblood.abs_err_thinned.q75
+FigS3	b	e23b CR-CK-w_exact cordblood: thinned-fate error p95	0.030699292475542612	results/prep/E23/analysis.json	e23b.errors_vs_full_CRCK.CR-CK-w_exact.datasets.cordblood.abs_err_thinned.p95
+FigS3	b	e23b CR-CK-w_exact cordblood: thinned-fate error max	0.07942464366730961	results/prep/E23/analysis.json	e23b.errors_vs_full_CRCK.CR-CK-w_exact.datasets.cordblood.abs_err_thinned.max
+FigS3	b	e23b CR-CK_twin cordblood: thinned-fate error q25	0.0005917378229700135	results/prep/E23/analysis.json	e23b.errors_vs_full_CRCK.CR-CK_twin.datasets.cordblood.abs_err_thinned.q25
+FigS3	b	e23b CR-CK_twin cordblood: thinned-fate error median	0.0015784402053373578	results/prep/E23/analysis.json	e23b.errors_vs_full_CRCK.CR-CK_twin.datasets.cordblood.abs_err_thinned.median
+FigS3	b	e23b CR-CK_twin cordblood: thinned-fate error q75	0.004035820470196655	results/prep/E23/analysis.json	e23b.errors_vs_full_CRCK.CR-CK_twin.datasets.cordblood.abs_err_thinned.q75
+FigS3	b	e23b CR-CK_twin cordblood: thinned-fate error p95	0.020279707953852887	results/prep/E23/analysis.json	e23b.errors_vs_full_CRCK.CR-CK_twin.datasets.cordblood.abs_err_thinned.p95
+FigS3	b	e23b CR-CK_twin cordblood: thinned-fate error max	0.05634422590514615	results/prep/E23/analysis.json	e23b.errors_vs_full_CRCK.CR-CK_twin.datasets.cordblood.abs_err_thinned.max
+FigS3	b	e23b CR-CK pooled: thinned-fate error q25	0.008987066234265997	results/prep/E23/analysis.json	e23b.errors_vs_full_CRCK.CR-CK.pooled.abs_err_thinned.q25
+FigS3	b	e23b CR-CK pooled: thinned-fate error median	0.032468356012863235	results/prep/E23/analysis.json	e23b.errors_vs_full_CRCK.CR-CK.pooled.abs_err_thinned.median
+FigS3	b	e23b CR-CK pooled: thinned-fate error q75	0.06892291231715053	results/prep/E23/analysis.json	e23b.errors_vs_full_CRCK.CR-CK.pooled.abs_err_thinned.q75
+FigS3	b	e23b CR-CK pooled: thinned-fate error p95	0.19887614368920586	results/prep/E23/analysis.json	e23b.errors_vs_full_CRCK.CR-CK.pooled.abs_err_thinned.p95
+FigS3	b	e23b CR-CK pooled: thinned-fate error max	0.5945168703234374	results/prep/E23/analysis.json	e23b.errors_vs_full_CRCK.CR-CK.pooled.abs_err_thinned.max
+FigS3	b	e23b CR-CK-w_nominal pooled: thinned-fate error q25	0.004870675737774792	results/prep/E23/analysis.json	e23b.errors_vs_full_CRCK.CR-CK-w_nominal.pooled.abs_err_thinned.q25
+FigS3	b	e23b CR-CK-w_nominal pooled: thinned-fate error median	0.012701644133322976	results/prep/E23/analysis.json	e23b.errors_vs_full_CRCK.CR-CK-w_nominal.pooled.abs_err_thinned.median
+FigS3	b	e23b CR-CK-w_nominal pooled: thinned-fate error q75	0.03006982467827972	results/prep/E23/analysis.json	e23b.errors_vs_full_CRCK.CR-CK-w_nominal.pooled.abs_err_thinned.q75
+FigS3	b	e23b CR-CK-w_nominal pooled: thinned-fate error p95	0.08977829752906588	results/prep/E23/analysis.json	e23b.errors_vs_full_CRCK.CR-CK-w_nominal.pooled.abs_err_thinned.p95
+FigS3	b	e23b CR-CK-w_nominal pooled: thinned-fate error max	0.5659662602246976	results/prep/E23/analysis.json	e23b.errors_vs_full_CRCK.CR-CK-w_nominal.pooled.abs_err_thinned.max
+FigS3	b	e23b CR-CK-w_exact pooled: thinned-fate error q25	0.004875851990739874	results/prep/E23/analysis.json	e23b.errors_vs_full_CRCK.CR-CK-w_exact.pooled.abs_err_thinned.q25
+FigS3	b	e23b CR-CK-w_exact pooled: thinned-fate error median	0.012714387524734992	results/prep/E23/analysis.json	e23b.errors_vs_full_CRCK.CR-CK-w_exact.pooled.abs_err_thinned.median
+FigS3	b	e23b CR-CK-w_exact pooled: thinned-fate error q75	0.0299951226391171	results/prep/E23/analysis.json	e23b.errors_vs_full_CRCK.CR-CK-w_exact.pooled.abs_err_thinned.q75
+FigS3	b	e23b CR-CK-w_exact pooled: thinned-fate error p95	0.09114831327045471	results/prep/E23/analysis.json	e23b.errors_vs_full_CRCK.CR-CK-w_exact.pooled.abs_err_thinned.p95
+FigS3	b	e23b CR-CK-w_exact pooled: thinned-fate error max	0.5659667551960764	results/prep/E23/analysis.json	e23b.errors_vs_full_CRCK.CR-CK-w_exact.pooled.abs_err_thinned.max
+FigS3	b	e23b CR-CK_twin pooled: thinned-fate error q25	0.0005984550381807657	results/prep/E23/analysis.json	e23b.errors_vs_full_CRCK.CR-CK_twin.pooled.abs_err_thinned.q25
+FigS3	b	e23b CR-CK_twin pooled: thinned-fate error median	0.0024960752443901786	results/prep/E23/analysis.json	e23b.errors_vs_full_CRCK.CR-CK_twin.pooled.abs_err_thinned.median
+FigS3	b	e23b CR-CK_twin pooled: thinned-fate error q75	0.008366418582456129	results/prep/E23/analysis.json	e23b.errors_vs_full_CRCK.CR-CK_twin.pooled.abs_err_thinned.q75
+FigS3	b	e23b CR-CK_twin pooled: thinned-fate error p95	0.0317337601098585	results/prep/E23/analysis.json	e23b.errors_vs_full_CRCK.CR-CK_twin.pooled.abs_err_thinned.p95
+FigS3	b	e23b CR-CK_twin pooled: thinned-fate error max	0.30048887083659065	results/prep/E23/analysis.json	e23b.errors_vs_full_CRCK.CR-CK_twin.pooled.abs_err_thinned.max
+FigS3	c	invivo GAw_share (%)	0.20833333333333334	results/prep/E23/analysis.json	reading_rule.datasets.invivo.GAw_share
+FigS3	c	invivo GAw_count of 48	10	results/prep/E23/analysis.json	reading_rule.datasets.invivo.GAw_count
+FigS3	d	invivo e23a largest per-cell change	0.1958921533106082	results/prep/E23/analysis.json	e23a.tie_sensitivity.vs_E1.datasets.invivo.max_col.cell_summary.max
+FigS3	c	invivo CRCK_share (%)	0.0625	results/prep/E23/analysis.json	reading_rule.datasets.invivo.CRCK_share
+FigS3	c	invivo CRCK_count of 48	3	results/prep/E23/analysis.json	reading_rule.datasets.invivo.CRCK_count
+FigS3	d	invivo e23b largest per-cell change	0.13079726087212018	results/prep/E23/analysis.json	e23b.tie_sensitivity.vs_E1.datasets.invivo.max_col.cell_summary.max
+FigS3	c	cytokine GAw_share (%)	0.08333333333333333	results/prep/E23/analysis.json	reading_rule.datasets.cytokine.GAw_share
+FigS3	c	cytokine GAw_count of 48	4	results/prep/E23/analysis.json	reading_rule.datasets.cytokine.GAw_count
+FigS3	d	cytokine e23a largest per-cell change	0.16179373278590098	results/prep/E23/analysis.json	e23a.tie_sensitivity.vs_E1.datasets.cytokine.max_col.cell_summary.max
+FigS3	c	cytokine CRCK_share (%)	0.0	results/prep/E23/analysis.json	reading_rule.datasets.cytokine.CRCK_share
+FigS3	c	cytokine CRCK_count of 48	0	results/prep/E23/analysis.json	reading_rule.datasets.cytokine.CRCK_count
+FigS3	d	cytokine e23b largest per-cell change	0.04125775986686697	results/prep/E23/analysis.json	e23b.tie_sensitivity.vs_E1.datasets.cytokine.max_col.cell_summary.max
+FigS3	c	ctm_lsk GAw_share (%)	0.11904761904761904	results/prep/E23/analysis.json	reading_rule.datasets.ctm_lsk.GAw_share
+FigS3	c	ctm_lsk GAw_count of 42	5	results/prep/E23/analysis.json	reading_rule.datasets.ctm_lsk.GAw_count
+FigS3	d	ctm_lsk e23a largest per-cell change	0.158691693942831	results/prep/E23/analysis.json	e23a.tie_sensitivity.vs_E1.datasets.ctm_lsk.max_col.cell_summary.max
+FigS3	c	ctm_lsk CRCK_share (%)	0.0	results/prep/E23/analysis.json	reading_rule.datasets.ctm_lsk.CRCK_share
+FigS3	c	ctm_lsk CRCK_count of 42	0	results/prep/E23/analysis.json	reading_rule.datasets.ctm_lsk.CRCK_count
+FigS3	d	ctm_lsk e23b largest per-cell change	0.0375560742689065	results/prep/E23/analysis.json	e23b.tie_sensitivity.vs_E1.datasets.ctm_lsk.max_col.cell_summary.max
+FigS3	c	ctm_iep GAw_share (%)	0.0	results/prep/E23/analysis.json	reading_rule.datasets.ctm_iep.GAw_share
+FigS3	c	ctm_iep GAw_count of 12	0	results/prep/E23/analysis.json	reading_rule.datasets.ctm_iep.GAw_count
+FigS3	d	ctm_iep e23a largest per-cell change	0.013610368164384767	results/prep/E23/analysis.json	e23a.tie_sensitivity.vs_E1.datasets.ctm_iep.max_col.cell_summary.max
+FigS3	c	ctm_iep CRCK_share (%)	0.0	results/prep/E23/analysis.json	reading_rule.datasets.ctm_iep.CRCK_share
+FigS3	c	ctm_iep CRCK_count of 12	0	results/prep/E23/analysis.json	reading_rule.datasets.ctm_iep.CRCK_count
+FigS3	d	ctm_iep e23b largest per-cell change	0.01093014178074636	results/prep/E23/analysis.json	e23b.tie_sensitivity.vs_E1.datasets.ctm_iep.max_col.cell_summary.max
+FigS3	c	crest GAw_share (%)	0.030303030303030304	results/prep/E23/analysis.json	reading_rule.datasets.crest.GAw_share
+FigS3	c	crest GAw_count of 66	2	results/prep/E23/analysis.json	reading_rule.datasets.crest.GAw_count
+FigS3	d	crest e23a largest per-cell change	0.16741611885577282	results/prep/E23/analysis.json	e23a.tie_sensitivity.vs_E1.datasets.crest.max_col.cell_summary.max
+FigS3	c	crest CRCK_share (%)	0.015151515151515152	results/prep/E23/analysis.json	reading_rule.datasets.crest.CRCK_share
+FigS3	c	crest CRCK_count of 66	1	results/prep/E23/analysis.json	reading_rule.datasets.crest.CRCK_count
+FigS3	d	crest e23b largest per-cell change	0.0659206271433451	results/prep/E23/analysis.json	e23b.tie_sensitivity.vs_E1.datasets.crest.max_col.cell_summary.max
+FigS3	c	cordblood GAw_share (%)	0.0	results/prep/E23/analysis.json	reading_rule.datasets.cordblood.GAw_share
+FigS3	c	cordblood GAw_count of 18	0	results/prep/E23/analysis.json	reading_rule.datasets.cordblood.GAw_count
+FigS3	d	cordblood e23a largest per-cell change	0.012507055030592018	results/prep/E23/analysis.json	e23a.tie_sensitivity.vs_E1.datasets.cordblood.max_col.cell_summary.max
+FigS3	c	cordblood CRCK_share (%)	0.0	results/prep/E23/analysis.json	reading_rule.datasets.cordblood.CRCK_share
+FigS3	c	cordblood CRCK_count of 18	0	results/prep/E23/analysis.json	reading_rule.datasets.cordblood.CRCK_count
+FigS3	d	cordblood e23b largest per-cell change	0.016237209788943496	results/prep/E23/analysis.json	e23b.tie_sensitivity.vs_E1.datasets.cordblood.max_col.cell_summary.max
+FigS3	c	pooled GAw_share (%)	0.08974358974358974	results/prep/E23/analysis.json	reading_rule.pooled.GAw_share
+FigS3	c	pooled GAw_count of 234	21	results/prep/E23/analysis.json	reading_rule.pooled.GAw_count
+FigS3	d	pooled e23a largest per-cell change	0.1958921533106082	results/prep/E23/analysis.json	e23a.tie_sensitivity.vs_E1.pooled.max_col.cell_summary.max
+FigS3	c	pooled CRCK_share (%)	0.017094017094017096	results/prep/E23/analysis.json	reading_rule.pooled.CRCK_share
+FigS3	c	pooled CRCK_count of 234	4	results/prep/E23/analysis.json	reading_rule.pooled.CRCK_count
+FigS3	d	pooled e23b largest per-cell change	0.13079726087212018	results/prep/E23/analysis.json	e23b.tie_sensitivity.vs_E1.pooled.max_col.cell_summary.max

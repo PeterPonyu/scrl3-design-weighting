@@ -1,0 +1,11 @@
+Estimator	Weights	n	e_S_mean	e_S_upper	q_mean	q_upper	K_mean	K_upper	Rules_met
+Palantir	nominal	1	NA	NA	NA	NA	NA	NA	no verdict (guard on 1 of 6)
+Palantir	exact	1	NA	NA	NA	NA	NA	NA	no verdict (guard on 1 of 6)
+Waddington-OT	nominal	6	0.00056	0.007216	0.057195	0.101831	-0.029266	0.258061	S, P
+Waddington-OT	exact	6	0.000366	0.006998	0.057183	0.101805	-0.028093	0.260766	S, P
+moscot	nominal	6	0.586184	0.706747	0.560622	0.837512	0.045539	0.171912	none (S fails)
+moscot	exact	6	0.585797	0.706439	0.560062	0.835576	0.046096	0.173431	none (S fails)
+StationaryOT	nominal	6	0.008139	0.017655	0.023713	0.046998	-0.1397	-0.027552	S, P, K
+StationaryOT	exact	6	0.008158	0.017626	0.023718	0.047149	-0.138164	-0.025283	S, P, K
+STEMNET	nominal	4	0.141589	0.306368	-0.000892	0.279949	0.011837	0.529466	S, P
+STEMNET	exact	4	0.143064	0.307207	-0.001851	0.280281	0.012301	0.529971	S, P

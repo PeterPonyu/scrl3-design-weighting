@@ -1,184 +1,111 @@
 # Additional file 1
 
-## Concise verification, study-level uncertainty and archive guide
+Figures S1–S6 and Tables S1–S4 support the article. The values plotted in each figure, the tabulations behind the figures and the per-fate tables (28 files in `archived_tables/`) are in the attached `scRL3-supporting-records.zip`.
 
-This supplement summarises the locked confirmation results, exploratory sensitivity tables, paired estimator contrasts, study-level uncertainty, physical-sort library audit, and protocol deviations (A1–A9). Full multi-page per-fate TSVs and verbatim frozen protocol files live inside `scRL3-supporting-records.zip`.
+## Supplementary figures
 
-### A1. Source records, code pins and public-input vignette
+![Figure S1](figures/FigS1.pdf)
 
-All numbers trace directly to the SHA-256-indexed JSON/TSV files below (`results/protocol/FIXED.md` and `harness_pin.json` record the exact code pins inside `scRL3-supporting-records.zip`).
+**Figure S1. Exploratory analyses E1–E17.** (a) Residual shift e_S, (b) added noise q and (c) clonal skill loss K, mean (dot) and one-sided 95% upper limit (bar end) over the datasets that passed the guard, with exact neighbours: six datasets, five for the pseudotime kernel. Values beyond the axis are printed as mean [upper limit]; dashed lines mark the rule limits.
 
-| Record | Path | SHA-256 prefix |
-|---|---|---|
-| Confirmation analysis | `results/protocol/confirmation/analysis.json` | `c0adfc3d8fb9ff64` |
-| Exploratory analyses (E1–E15) | `results/prep/analysis.json` | `04f3854a3c8a93ee` |
-| Frozen protocol & code hashes | `results/protocol/FIXED.md` | `a1483779bcf21249` |
-| Exploratory plan | `PREP_PROTOCOL.md` | `96b40f81791531f1` |
-| Paired GA-w vs TMD-w outcomes | `review/2026-12-02-round3/common_outcomes.json` | `b534212fe20a3db3` |
-| IV4 day-9 library cross-tab | `review/2026-12-02-round3/library_concordance.json` | `d8f66f212ea08134` |
-| Sample-size planning grid | `review/2026-12-02-round3/skill_loss_design.tsv` | `aee3fc1dc166fd92` |
-| Figure mark provenance (882 rows) | `manuscript_bmc/figures/provenance.tsv` | `ff28429cbad002c5` |
+At weight 5 the weighted covariance (E13) and replication of each kept cell (E1) gave the same rule decisions on every dataset; single-cell shares differed by at most 0.00013 (cord blood) to 0.065 (transplant) (`results/prep/e13_check.json`). The two routes compute the same weighted components with different arithmetic, and their rounding can reorder neighbours whose distances nearly tie.
 
-**Public-input vignette & reproduction.** The standalone vignette (`PUBLIC_VIGNETTE.md`, `public_vignette.py`) runs one controlled thinning on Scanpy’s PBMC example and checks predictions against `public_vignette_expected.json`. Run the commands below to reproduce the verification suite, Additional file 1, figures, and PDFs:
+![Figure S2](figures/FigS2.pdf)
 
-- Verify math & sample sizes: `python manuscript_bmc/verify_numbers.py`
-- Reproduce Additional file 1: `python -B manuscript_bmc/build_additional_file.py`
-- Reproduce public vignette: `python -B manuscript_bmc/public_vignette.py --check`
+**Figure S2. Draws, clones and studies as sources of uncertainty.** (a) Share (%) of the variance of each mean over datasets that comes from draws (dark grey; the mean jackknife variance within a dataset), clones (mid grey; the mean bootstrap variance, under 1%) and datasets (light grey; the remainder), at 6 and 24 draws per fate (E17). (b) Jackknife variance divided by the variance between disjoint blocks of 3, 6 or 12 draws: the median over the six datasets of the ratio of means over 200 random partitions; above 1 the jackknife is conservative. (c) Means over datasets (filled) and over studies (open) with one-sided 95% upper limits, for the locked approximate search and for exact search on the same five datasets (three studies) and on all six (four studies); study means average the datasets of each study first.
 
-### A2. Protocol-locked retrospective validation by cohort and CREST guard
+![Figure S3](figures/FigS3.pdf)
 
-Five longitudinal cohorts passed the shift guard (Twin/GA ≤ 0.25) under four-thread approximate neighbour search. CREST failed the approximate guard (Twin/GA = `0.4324`) and was excluded from the primary aggregate; under single-thread exact neighbours CREST passed (`0.109`), leaving the frozen confirmation verdict unchanged.
+**Figure S3. Single-cell error and sensitivity to near-ties (E23, post hoc).** (a, b) Absolute difference between the thinned fate's share in one draw and its unthinned share, over all scored cells of the 234 thinned samples, for graph absorption (a; GA, GA-w with nominal and exact weights, uniform twin) and CellRank 2's connectivity kernel (b; CK, CK-w with nominal and exact weights, twin), each against its own unthinned graph. Boxes span the quartiles, ticks mark medians, whiskers reach the 95th percentile and dots the largest value; log axis, with values below 1.5 × 10⁻⁴ drawn at that floor; dashed line at 0.05. (c) Thinned samples in which some cell's share changed by more than 0.05 between nominal and exact weights, for GA-w (filled) and CK-w (open), with the counts. (d) Largest such change over cells.
 
-| Dataset | Counted | Guard C(GA) | C(twin) | Twin/GA | e_S [95% CI] | Noise q [95% CI] | Skill loss K [95% CI] |
-|---|---:|---:|---:|---:|---:|---:|---:|
-| In vivo (LARRY) | yes | 0.0081 | 0.0002 | 0.0261 | 0.0039 [-0.0543 to 0.0621] | 0.1783 [0.1032 to 0.2534] | -0.0683 [-0.1105 to -0.0261] |
-| Cytokine (LARRY) | yes | 0.005 | 0.0001 | 0.0277 | 0.0204 [-0.0111 to 0.0519] | 0.1133 [0.0795 to 0.1472] | -0.0147 [-0.0182 to -0.0113] |
-| CellTag-multi LSK | yes | 0.0156 | 0.0003 | 0.02 | -0.0176 [-0.0555 to 0.0204] | 0.184 [0.136 to 0.2319] | -0.0641 [-0.09 to -0.0383] |
-| CellTag-multi iEP | yes | 0.1211 | 2.44e-05 | 0.0002 | 0.0339 [0.0173 to 0.0505] | 0.0073 [0.0011 to 0.0135] | -0.3711 [-0.4125 to -0.3297] |
-| CREST | no | 0.0095 | 0.0041 | 0.4324 | 0.2088 [-0.1333 to 0.551] | 0.5908 [0.0721 to 1.1096] | -0.0231 [-0.0473 to 0.0011] |
-| Cord blood | yes | 0.0054 | 8.04e-05 | 0.0148 | 0.0492 [-0.0739 to 0.1722] | 0.1949 [-0.0895 to 0.4792] | 0.0686 [0.0343 to 0.103] |
-| Transplant (non-longitudinal) | no | 0.0162 | 0.0002 | 0.0142 | 0.0806 [0.0474 to 0.1138] | 0.0484 [0.0226 to 0.0742] | -0.0203 [-0.0544 to 0.0138] |
+E23 read the stored units of E1 and E16 and ran the connectivity kernel with exact weights on the same 234 draws. Ten nominal-weight kernel units reproduced the stored results bit for bit, and the graph built with exact weights matched E16's in all 234 units (largest difference 0). The kernel was to be called less sensitive to near-ties if its share of samples changed by more than 0.05 was lower than GA-w's on at least four of the six datasets (`results/prep/E23/PLAN.md`).
 
-Across the 5 qualifying cohorts, Rules S (0.018, 0.0427) and P (0.1356, 0.2104) passed, whereas Rule K (-0.0899, 0.0689) missed the 0.02 margin. All 39 per-fate values (`e_S`, `q`, `K`, and Rule L) are archived in `archived_tables/per_fate_confirmation.tsv`.
+![Figure S4](figures/FigS4.pdf)
 
-### A3. Exploratory analyses (E1–E15) and implementation check
+**Figure S4. Full-size snapshots (E18, E24, E26) and joint thinning (E20).** (a) e_S, q and K from 12,000 cells to the full snapshot for cord blood, CREST, LSK, cytokine, in vivo and iEP (cells in brackets; iEP from E26, post hoc), with nominal (solid line, filled) and exact weights (dashed line, open). (b–d) e_S, q and K, mean and one-sided 95% upper limit, when two end populations were thinned to 0.1 and 0.5 (the reading named in advance) or both to 0.2, the three largest to 0.1, 0.2 and 0.5 (five datasets with three or more end populations), or one population to 0.1, 0.2 or 0.5; nominal (filled) and exact weights (open) over the datasets that passed the guard, and the 20 planning simulations with true weights (grey; not scored for K). Dashed lines mark the rule limits.
 
-Exploratory analyses opened the confirmation cohorts under single-thread exact Euclidean kNN search to test weight sensitivity (E2, E3, E13), sort purity (E4), boundary-cutting gates (E5), feature selection (E11), CellRank 2 kernels (E6), component ablation (E9, E12), reweighted diffusion (E15), and fractional-weight vs integer-replication equivalence (E13 check).
+E18 compared shares over the fates present at both sizes after renormalising over them; on the full cytokine and LSK snapshots the added end populations took 10.9% and 0.0% of GA-w's share. Shares over all full-size fates gave e_S 0.054 (upper limit 0.120), q 0.065 (0.103) and K −0.002 (0.060) with nominal weights. E26 solved the absorption by conjugate gradients preconditioned with smoothed-aggregation algebraic multigrid (Methods); on the six 12,000-cell snapshots, with and without weights, its absorption probabilities agreed with the sparse LU factorisation to within 3.1 × 10⁻¹², and it reproduced E24's in vivo e_S, q and K with both weightings to within 3.2 × 10⁻⁵. In E20 a joint draw keeps the intersection of the single-population draws; all 35 acceptance checks passed, among them that a pair with one retention set to 1 equals the single-population thinning bit for bit.
 
-| Code | Analysis summary | Family | Counted | S (mean, UL) | P (mean, UL) | K (mean, UL) |
-|---|---|---|---:|---:|---:|---:|
-| E1 | Exact kNN reference (f = 0.2, w = 5) | GA | 6 | 0.041, 0.0897 | 0.1525, 0.2253 | -0.0759, 0.0513 |
-| E1 | CellRank 2 weighted connectivity kernel | CR-CK | 6 | 0.044, 0.083 | 0.1939, 0.3922 | -0.062, 0.0623 |
-| E1 | CellRank 2 weighted pseudotime kernel | CR-PT | 5 | 0.1108, 0.1699 | 0.1095, 0.1965 | -0.0729, 0.0471 |
-| E9_pca | Ablation: PCA weighting only | GA | 6 | 1.0474, 1.1275 | 1.3762, 4.4673 | 0.0081, 0.0248 |
-| E9_lists | Ablation: neighbour-list cut weighting only | GA | 6 | 1.7628, 2.2969 | -0.0231, -0.0014 | 0.0284, 0.0774 |
-| E9_walk | Ablation: transition-walk weighting only | GA | 6 | 0.1843, 0.3319 | 0.1866, 0.367 | -0.0493, 0.0973 |
-| E12_walk_pca | Ablation: walk + PCA weighting | GA | 6 | 0.0887, 0.1671 | 0.1362, 0.2538 | -0.0601, 0.0825 |
-| E12_walk_lists | Ablation: walk + list-cut weighting | GA | 6 | 0.0916, 0.183 | 0.1899, 0.3102 | -0.0665, 0.0649 |
-| E12_pca_lists | Ablation: PCA + list-cut (no walk) | GA | 6 | 1.8224, 2.3023 | -0.0571, 0.0156 | 0.0356, 0.0935 |
-| E2_0.5 | Weight error 0.5× (f = 0.10, w = 5) | GA | 6 | 0.1907, 0.2415 | 0.1288, 0.2497 | -0.1313, 0.0565 |
-| E2_0.75 | Weight error 0.75× (f = 0.15, w = 5) | GA | 6 | 0.1067, 0.164 | 0.1366, 0.2078 | -0.1022, 0.0529 |
-| E2_1.25 | Weight error 1.25× (f = 0.25, w = 5) | GA | 6 | 0.0219, 0.0567 | 0.2554, 0.4556 | -0.0534, 0.0485 |
-| E2_1.5 | Weight error 1.5× (f = 0.30, w = 5) | GA | 6 | 0.068, 0.1469 | 0.2525, 0.4669 | -0.032, 0.0538 |
-| E3_0.1 | Severe thinning (f = 0.10, w = 10) | GA | 6 | 0.074, 0.1334 | 0.1932, 0.3541 | -0.1389, 0.0853 |
-| E3_0.5 | Mild thinning (f = 0.50, w = 2) | GA | 6 | 0.0037, 0.0535 | 0.11, 0.1939 | -0.0087, 0.0215 |
-| E13_0.5 | Fixed f = 0.2, weight 2.5 (weighted PCA) | GA | 6 | 0.2467, 0.2911 | 0.0955, 0.1618 | -0.0644, 0.0319 |
-| E13_0.75 | Fixed f = 0.2, weight 3.75 (weighted PCA) | GA | 6 | 0.0822, 0.1162 | 0.1129, 0.177 | -0.076, 0.0421 |
-| E13_1.0 | Fixed f = 0.2, true weight 5.0 (weighted PCA) | GA | 6 | 0.041, 0.0897 | 0.1525, 0.2253 | -0.0759, 0.0513 |
-| E13_1.25 | Fixed f = 0.2, weight 6.25 (weighted PCA) | GA | 6 | 0.0324, 0.0956 | 0.2092, 0.3251 | -0.0743, 0.058 |
-| E13_1.5 | Fixed f = 0.2, weight 7.5 (weighted PCA) | GA | 6 | 0.0561, 0.1486 | 0.2796, 0.4685 | -0.0682, 0.0685 |
-| E4_0.9 | Impure sort, 90% purity | GA | 6 | 0.0401, 0.1105 | 0.1607, 0.2759 | -0.0714, 0.0543 |
-| E4_0.8 | Impure sort, 80% purity | GA | 6 | 0.0423, 0.1174 | 0.1426, 0.224 | -0.0718, 0.0468 |
-| E5_0.25_label | Boundary gate +25% maturing, weighted by label | GA | 6 | 0.0973, 0.1634 | 0.1431, 0.2165 | -0.0846, 0.0339 |
-| E5_0.25_gate | Boundary gate +25% maturing, weighted by gate | GA | 6 | 0.0405, 0.0912 | 0.1494, 0.2351 | -0.0747, 0.0526 |
-| E5_0.5_label | Boundary gate +50% maturing, weighted by label | GA | 6 | 0.1547, 0.2482 | 0.1418, 0.2356 | -0.0864, 0.0366 |
-| E5_0.5_gate | Boundary gate +50% maturing, weighted by gate | GA | 6 | 0.0278, 0.0564 | 0.1938, 0.3852 | -0.0831, 0.0545 |
-| E11 | 2,000 HVGs reselected on kept cells only | GA | 6 | 0.0231, 0.0587 | 0.1458, 0.2573 | -0.0797, 0.0469 |
-| E15 | Reweighted target-measure diffusion (TMD-w) | TMD | 6 | 0.238, 0.3142 | 0.0815, 0.1694 | -0.0528, 0.0379 |
+![Figure S5](figures/FigS5.pdf)
 
-At weight 5, weighted-covariance PCA (E13) and integer cell replication (E1) produced the same rule decisions across all cohorts (`e13_check.json`); maximum single-cell fate-share difference was `0.00013` (Cord blood), `0.00059` (iEP), `0.00073` (CREST), `0.00762` (In vivo), `0.01711` (LSK), `0.02294` (Cytokine), and `0.06522` (Transplant).
+**Figure S5. Clonal error of weighted GA and weighted TMD, the diagnostic by study, and the IV4 libraries.** (a) Raw clonal Brier error with weights minus without, for GA (filled; 95% clone-bootstrap interval, and for the study mean a two-sided 95% t interval over four studies) and TMD (open), by dataset, for equal weighting of datasets or of studies, and with one study left out. (b) Squared-error difference, weighted GA minus weighted TMD, to the full GA graph (filled) and to the full TMD graph (open); negative values favour weighted GA. (c) Fates classified correctly by the re-thinning diagnostic (filled) and by always predicting benefit (open), with each study left out; ρ, rank correlation between predicted and measured ratios over n paired fates. (d) Cells of each day-9 IV4 library by expression annotation; blank cells hold none.
 
-### A4. Absolute graph errors and clonal calibration mechanism
+The public metadata of the in vivo day-9 IV4 harvest (GEO GSM4185643) list 7,342 cells in six libraries. The source study reports harvest fractions (about 10% of Gr1+, 50% of Ter119+ and all other cells), but neither GEO nor its supplement links each library to a gate, a tissue and a retention fraction (metadata SHA-256 `6da971028a622d07`).
 
-Under exact neighbours (E1), single-draw total variation (TV) and squared deviation (C + N) measure proximity to the full snapshot, while raw clonal Brier score compares thinned versus weighted forecasts against clonal outcomes (`e14.json`). Weighting moves predictions toward the unthinned graph, improving skill on iEP (−0.283 to +0.286, matching unthinned +0.323) while restoring an existing unthinned mast-cell overprediction on cord blood (−0.459 to −0.715, matching unthinned −0.827).
+![Figure S6](figures/FigS6.pdf)
 
-| Cohort | TV (GA → GA-w → twin) | Squared dev. (GA → GA-w → twin) | Raw Brier GA-w − GA [95% CI] |
-|---|---|---|---:|
-| In vivo (LARRY) | 0.066 → 0.032 → 0.016 | 0.0082 → 0.0018 → 0.0004 | -0.0048 [-0.0052 to -0.0043] |
-| Cytokine (LARRY) | 0.045 → 0.019 → 0.011 | 0.0053 → 0.0009 → 0.0003 | -0.0064 [-0.0071 to -0.0056] |
-| CellTag-multi LSK | 0.069 → 0.03 → 0.016 | 0.0164 → 0.0036 → 0.001 | -0.0129 [-0.015 to -0.0108] |
-| CellTag-multi iEP | 0.233 → 0.046 → 0.002 | 0.1216 → 0.0052 → 1.58e-05 | -0.1368 [-0.1478 to -0.1259] |
-| CREST | 0.08 → 0.061 → 0.05 | 0.0083 → 0.0041 → 0.0025 | 0.0035 [0.0026 to 0.0043] |
-| Cord blood | 0.033 → 0.012 → 0.005 | 0.0055 → 0.0015 → 0.0001 | 0.0282 [0.0217 to 0.0348] |
-| Transplant (non-longitudinal) | 0.087 → 0.032 → 0.01 | 0.0158 → 0.0022 → 0.0003 | -0.0018 [-0.0036 to -0.0001] |
+**Figure S6. Other estimators, the neighbour-list cut and moscot's readout.** (a) e_S, q and K, mean and one-sided 95% upper limit over the datasets that passed the guard, with nominal (filled) and exact weights (open) in five other estimators (E19); arrowheads mark limits beyond the axis, and dashed lines the rule limits. (b) Simulations, of 20, in which a variant of the neighbour-list cut left less shift than the locked cut, by neighbour number k and retention f (E21). (c) e_S on the six datasets, mean and one-sided 95% upper limit, for the locked cut and the three variants at f = 0.02 (filled) and 0.05 (open), for description only. (d) moscot's e_S and q with the pull's default division by the target marginals and without it (E22). (e) Largest absolute difference at unit weights between moscot's two readouts by dataset (filled; open, 99th percentile), and between each wrapper with its weighted code forced to run and the unmodified estimator on cord blood (0, identical output).
 
-| Calibration contrast (`e10.json`) | Thinned fate | Corrected Brier (floor / GA / GA-w) | Skill (full / GA / GA-w) |
-|---|---|---:|---:|
-| Cord blood | Mast cell | 0.43 / 0.627 / 0.737 | -0.827 / -0.459 / -0.715 |
-| Cord blood | Monocyte | 0.43 / 0.811 / 0.783 | -0.827 / -0.888 / -0.822 |
-| Cord blood | DC | 0.43 / 0.784 / 0.787 | -0.827 / -0.824 / -0.831 |
-| CellTag-multi iEP | reprogramming | 0.368 / 0.472 / 0.263 | 0.323 / -0.283 / 0.286 |
-| CellTag-multi iEP | dead-end | 0.368 / 0.32 / 0.256 | 0.323 / 0.129 / 0.304 |
+## Absent values
 
-Detailed per-outcome prediction biases are archived in `archived_tables/calibration_by_fate.tsv`.
+**Table S1. Absent values.** Values that a figure leads the reader to expect but does not show, with their cause and the record that holds the reason.
 
-### A5. Disjoint-draw diagnostic at the tested threshold
+| Where | Absent value | Cause | Record |
+|---|---|---|---|
+| Fig. 4c; Fig. S5a–b | Transplant dataset under weighted TMD | Not computed: the common-outcome comparison matched draws on the six longitudinal datasets; the transplant dataset is analysed separately | `results/supplementary/common_outcomes.json` |
+| Fig. 5b | Predicted q̂ for LSK Ccr7_DC, CREST GLUAL1, CREST GLUBM2 and cord blood DC; measured q for CREST GABABI | Undefined: the estimated or measured shift removed was not positive | `results/prep/e7b.json` |
+| Fig. 6a; Fig. S6a | Palantir means | No verdict: the guard held on 1 of 6 datasets, and a mean needs 4 | `results/prep/E19_entrants/analysis.json` |
+| Fig. 6a | Palantir e_S and q on CREST | Undefined (0/0): thinning moved no Palantir share on CREST, so C of GA, GA-w and the twin were all 0 | `results/prep/E19_entrants/analysis.json` |
+| Fig. 3; Fig. S4b–d | Three end populations thinned on iEP | Not applicable: iEP has two end populations (5 datasets remain) | `results/prep/E20/analysis.json` |
 
-Across 34 paired fates (draw 1 predicting q ≥ 1 on draws 2–6), the diagnostic achieved 27/34 (0.794) accuracy versus 30/34 (0.882) for always predicting benefit, with 6 of 9 alarms false and 3 of 5 true harms flagged (1 missed, 1 abstained). Overall Spearman ρ was 0.582 (dataset-bootstrap 95% CI 0.18–0.85); leave-one-study-out checks follow, and all 39 fate rows live in `archived_tables/diagnostic_39fates.tsv`.
+## Estimator settings
 
-| Omitted study | Paired fates | Spearman ρ | Diagnostic accuracy | Always-benefit accuracy |
-|---|---:|---:|---:|---:|
-| None (all studies) | 34 | 0.582 | 0.794 | 0.882 |
-| Gao and Barile | 32 | 0.593 | 0.781 | 0.875 |
-| Jindal | 26 | 0.474 | 0.769 | 0.885 |
-| Weinreb | 18 | 0.381 | 0.889 | 0.889 |
-| Xie | 26 | 0.804 | 0.769 | 0.885 |
+**Table S2. Settings of the five estimators that took the design weights (E19, E22).** Each read the kept cells of a draw: the 50 principal components of the kept cells (ARPACK, seed 0) or their log1p expression on the snapshot's 2,000 genes. m is the design weight of a cell.
 
-### A6. Paired comparison of weighted GA and weighted TMD on common outcomes
+| Estimator | Input | Settings | Where the weights enter |
+|---|---|---|---|
+| Palantir 1.4.6 | Principal components | Diffusion map with 10 components and 30 neighbours (α = 0) and its multiscale space; 1,200 waypoints, 30 neighbours, at most 25 iterations, seed 20; one terminal cell per end population | The affinity of each transition into waypoint j, multiplied by m_j before row normalisation |
+| Waddington-OT 1.0.8 | log1p expression | Local principal components (30); ε = 0.05, λ1 = 1, λ2 = 50, ε0 = 1, τ = 10,000; growth rate 1, one growth iteration; duality-gap solver, tolerance 10⁻⁸ | Source and target cell measures, and the measures of the cost scaling, local components and duality gap |
+| moscot 0.5.2 | log1p expression | Temporal problem on consecutive time points; local principal components (30); squared Euclidean cost scaled by its mean; ε = 10⁻³; τ_a = τ_b = 1 (balanced); full rank; default pull, which divides by the target marginals and renormalises at each time point | Source and target marginals, m_j / Σ_i m_i within each time point |
+| StationaryOT 0.0.14 | Principal components | Entropic transport on the squared Euclidean cost, ε = 0.025 × the mean cost; dt = 0.25; growth 1 outside and 0 in the end populations, which are sinks; at most 5,000 Sinkhorn iterations, tolerance 10⁻⁹ | Source mass g^dt m, a target measure proportional to m, and the mean cost that sets ε |
+| STEMNET 0.1 | log1p expression | Multinomial elastic net (glmnet, α = 0.1) on the end-state cells; λ, the largest within one standard error of the minimum 10-fold cross-validated misclassification; seed 1234 | Observation weights of the end-state cells in the fit and the cross-validation |
 
-Across all 39 fates (234 paired draws, 25,540 scored cell–fate entries), weighted GA lowered raw clonal Brier error relative to weighted TMD in five of six cohorts (equal-cohort mean −0.01144; equal-study −0.01347, 95% CI −0.02704 to +0.00011).
+## Records, protocol and deviations
 
-| Cohort / omission | Weighted GA − weighted TMD [95% CI] | Weighted − plain GA | Weighted − plain TMD | GA − TMD MSE (full GA / full TMD) |
-|---|---:|---:|---:|---:|
-| In vivo (LARRY) | -0.00174 [-0.00262, -0.00083] | -0.00476 | -0.00448 | -0.00164 / -0.00032 |
-| Cytokine (LARRY) | -0.00326 [-0.00519, -0.00133] | -0.00637 | -0.00441 | -0.00103 / +0.00042 |
-| CellTag-multi LSK | +0.00313 [-0.00134, +0.00758] | -0.01287 | -0.00747 | -0.00335 / +0.00129 |
-| CellTag-multi iEP | -0.02770 [-0.03008, -0.02527] | -0.13677 | -0.09367 | -0.02323 / -0.02369 |
-| CREST | -0.02291 [-0.02529, -0.02045] | +0.00345 | -0.00103 | -0.00645 / -0.00113 |
-| Cord blood | -0.01617 [-0.02466, -0.00850] | +0.02815 | +0.02899 | +0.00014 / +0.00105 |
-| Equal datasets | -0.01144 | -0.02153 | -0.01368 | — |
-| Equal studies | -0.01347 | -0.01219 | -0.00676 | — |
-| Without Gao and Barile | -0.01050 | -0.03146 | -0.02221 | — |
-| Without Jindal | -0.01102 | +0.00512 | +0.00477 | — |
-| Without Weinreb | -0.01591 | -0.02951 | -0.01829 | — |
-| Without Xie | -0.00915 | -0.02652 | -0.01621 | — |
+**Table S3. Records.** The values in the article and in this file are read from these records, all in the attached archive; SHA-256 prefixes identify the versions.
 
-### A7. Study-level uncertainty and neighbour-search comparison
+| Contents | Record | SHA-256 prefix | Used in |
+|---|---|---|---|
+| Locked confirmation | `results/protocol/confirmation/analysis.json` | `c0adfc3d8fb9ff64` | Figs 1, 2 |
+| Fixed protocol and code hashes | `results/protocol/FIXED.md` | `a1483779bcf21249` | Methods |
+| Exploratory plan | `PREP_PROTOCOL.md` | `5b1c12a4046604cd` | Methods |
+| Planning power, corrected interval | `results/protocol/planning/power_fixed.json` | `30768787a8978e8b` | Methods; Table S4 |
+| Exploratory analyses E1–E15 | `results/prep/analysis.json` | `04f3854a3c8a93ee` | Figs 1–4, S1 |
+| Re-thinning diagnostic, E7 | `results/prep/e7b.json` | `c8f4356ebe2f1277` | Figs 5b, S5c |
+| Clonal calibration, E10 | `results/prep/e10.json` | `88ae08e147626cb0` | Fig. 5a |
+| Absolute error and raw Brier, E14 | `results/prep/e14.json` | `4e6e8225a2166073` | Fig. S5a |
+| Exact inclusion probabilities, E16 | `results/prep/E16/analysis.json` | `820f64c1e1cf627e` | Figs 3, S1 |
+| Twenty-four draws per fate, E17 | `results/prep/E17/analysis.json` | `28220b7087cb130c` | Figs S1, S2 |
+| Full-size snapshots, E18 | `results/prep/E18/analysis.json` | `d249ac7d31b70caf` | Fig. S4a |
+| Five other estimators, E19 | `results/prep/E19_entrants/analysis.json` | `2fc3dc145759633d` | Figs 6a, S6a |
+| Unit-weight acceptance of the wrappers, E19 | `results/prep/E19_entrants/acceptance.json` | `530f48bd8d02afa0` | Methods |
+| Simulated failure map, E19 | `results/prep/E19_failure_map/analysis.json` | `831b5a92e854357f` | Fig. 6b |
+| Joint thinning, E20 | `results/prep/E20/analysis.json` | `5d8cc5e33bd74a98` | Figs 3, S4b–d |
+| Neighbour-list cut, E21 | `results/prep/E21/analysis.json` | `12a7c862a4656bd6` | Figs 6c, S6b–c |
+| moscot readouts, E22 | `results/prep/E22/analysis.json` | `dbb484dac819424e` | Fig. S6d–e |
+| Forced unit-weight check, E22 | `results/prep/E22/forced_m1_check.json` | `b7ad8fc0f8116862` | Fig. S6e |
+| Single-cell error and near-ties, E23 | `results/prep/E23/analysis.json` | `5c4c6e05c81df801` | Fig. S3 |
+| Full-size in vivo and iEP, E24 | `results/prep/E24/analysis.json` | `da0a3b29a978a628` | Results; Fig. S4a |
+| Failure map with exact search, E25 | `results/prep/E25/analysis.json` | `bf7ff6544c5496f6` | Methods |
+| Full-size in vivo and iEP by conjugate gradients, E26 | `results/prep/E26/analysis.json` | `0899fc32323f5a3e` | Results; Fig. S4a |
+| Thread dependence of the pseudotime kernel, E27 | `results/prep/E27/analysis.json` | `995add0a24fdea22` | Results; Methods |
+| Weighted GA and TMD on common outcomes | `results/supplementary/common_outcomes.json` | `b534212fe20a3db3` | Figs 4c, S5a–b |
+| IV4 day-9 libraries | `results/supplementary/library_concordance.json` | `d8f66f212ea08134` | Fig. S5d |
+| Sample-size grid | `results/supplementary/skill_loss_design.tsv` | `aee3fc1dc166fd92` | Fig. 5c |
+| Figure values, Figs 2–6 (1,261 rows) | `manuscript_bmc/figures/provenance.tsv` | `38c3e29dfba4870b` | Figs 2–6 |
+| Figure values, Fig. 1 (30 rows) | `manuscript_bmc/figures/Fig1.provenance.tsv` | `56299455aa69dd99` | Fig. 1 |
 
-Cohorts within the same publication were averaged first before applying one-sided 95% Student t upper limits (t(0.95, k−1) SD / √k) across independent studies. Restricting exact neighbours to the original five cohorts isolates search algorithmic differences from CREST’s eligibility change.
+The values plotted in Figures S1–S6 (1,218 rows) are in `manuscript_bmc/figures/FigS<n>.provenance.tsv`. `PREP_PROTOCOL.md` is the plan of E1–E15; from E17 on, each record's folder also holds the plan written before its run (`PLAN.md`), its report and its run log. The code is under `code/`, and `CONTENTS.tsv` in the archive gives the SHA-256 of every file. `public_vignette.py` runs one controlled thinning on Scanpy's PBMC example, compares the four prediction matrices with `public_vignette_expected.json`, and recomputes the cord-blood value of Fig. 4c from the saved clonal Brier scores (`python -B manuscript_bmc/public_vignette.py --check`). `python manuscript_bmc/verify_numbers.py` recomputes the article's values from the records, and `python -B manuscript_bmc/build_additional_file.py` rebuilds this file.
 
-| Pipeline and cohort set | Unit | n | Residual shift e_S [95% UL] | Added noise q [95% UL] | Skill loss K [95% UL] |
-|---|---|---:|---:|---:|---:|
-| Locked approximate (4 threads) | Cohort | 5 | 0.0180 [0.0427] | 0.1356 [0.2104] | -0.0899 [0.0689] |
-| Locked approximate (4 threads) | Study | 3 | 0.0232 [0.0613] | 0.1454 [0.2291] | -0.0635 [0.1799] |
-| Exact neighbours, same five (1 thread) | Cohort | 5 | 0.0191 [0.0456] | 0.1291 [0.2010] | -0.0934 [0.0650] |
-| Exact neighbours, same five (1 thread) | Study | 3 | 0.0237 [0.0600] | 0.1372 [0.2077] | -0.0669 [0.1712] |
-| Exact neighbours, all qualifying (1 thread) | Cohort | 6 | 0.0410 [0.0897] | 0.1525 [0.2253] | -0.0759 [0.0513] |
-| Exact neighbours, all qualifying (1 thread) | Study | 4 | 0.0554 [0.1329] | 0.1703 [0.2578] | -0.0473 [0.0960] |
+The confirmation protocol and code were fixed on 26 November 2026, before any weighting result on the confirmation data was computed. Although unweighted baseline behaviour on these public datasets had been observed previously, the estimands, thresholds and adapter mappings were fixed before scoring. The reserved quarter of each dataset's clones was never scored, but its cells stayed in the snapshots and entered the graphs. `FIXED.md`, `DEVIATIONS.md` and `PREP_PROTOCOL.md` are in the archive.
 
-| Study-level paired raw Brier contrast (4 studies, df = 3) | Mean | Two-sided 95% t interval |
-|---|---:|---:|
-| Weighted GA minus weighted TMD | -0.01347 | [-0.02704, +0.00011] |
-| Weighted minus unweighted GA | -0.01219 | [-0.08239, +0.05801] |
+**Table S4. Deviations from the confirmation protocol.** None changed the design, the estimators, the rules or the datasets.
 
-### A8. Day-9 IV4 library and expression annotations
+| Deviation | Scope | Change | Effect on the decision |
+|---|---|---|---|
+| D1 | Transplant design B | Not run: the prepared per-cell fields hold no HSC or Kit library; design A ran as fixed on the transplant dataset and on every longitudinal dataset | None |
+| D2 | Expression check | On CellTag-multi LSK and iEP the stored values are counts scaled per cell before log1p; the adapter's check accepts one scaling factor per cell (largest spread 8.5×10⁻⁷) | None; no value changed |
+| D3 | Truth code hashed at the run | Seven truth and scoring modules, each dataset's inputs and the adapter were hashed in `harness_pin.json` before the first unit; a later mismatch stops the run | None |
+| D4 | Fate names with a slash | LSK fates Baso/Eos and Ery/Meg map to nested unit paths; the four parent folders were created and the run resumed | None; no code or unit changed |
 
-Public metadata for the Weinreb in vivo day-9 IV4 harvest contain 7,342 cells across six libraries (GEO GSM4185643; Weinreb Supplementary Methods §2.6). Although overall cohort harvest fractions (~10% Gr1+, ~50% Ter119+, ~100% other) are reported, neither GEO nor the supplement maps each individual IV4 library to specific gate and tissue retention fractions (SHA-256 `6da971028a622d07`).
-
-| Library | B | Baso | DC | Ery | Mono | NK | Neu | Prog | T | Undifferentiated | Total |
-|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| IV4_Ebm | 3 | 0 | 15 | 289 | 3 | 9 | 72 | 3 | 1 | 24 | 419 |
-| IV4_Esp | 0 | 0 | 1 | 353 | 1 | 0 | 10 | 8 | 0 | 3 | 376 |
-| IV4_Mo | 4 | 16 | 278 | 39 | 92 | 9 | 438 | 21 | 0 | 7 | 904 |
-| IV4_Neu | 1 | 0 | 4 | 0 | 5 | 0 | 2023 | 0 | 0 | 0 | 2033 |
-| IV4_Rest_1 | 17 | 22 | 47 | 119 | 21 | 13 | 1617 | 64 | 5 | 7 | 1932 |
-| IV4_Rest_2 | 16 | 24 | 76 | 99 | 11 | 15 | 1366 | 62 | 4 | 5 | 1678 |
-
-### A9. Protocol deviations, prior exposure and archive index
-
-The confirmation protocol and code were frozen on 26 November before weighting results were computed. Before running confirmation, the analyst had inspected prior benchmark outcomes (`scRL2`) on these datasets; all weighting estimands, decision thresholds, and adapter mappings were locked prior to scoring. Verbatim protocol logs (`FIXED.md`, `DEVIATIONS.md`, `PREP_PROTOCOL.md`) are preserved in `scRL3-supporting-records.zip`.
-
-| Deviation | Scope | Summary and impact on primary verdict |
-|---|---|---|
-| D1 | Transplant Design B omitted | Prepared per-cell fields lacked HSC/Kit library IDs; Transplant Design A and all primary tier-1 cohorts ran as specified (unaffected). |
-| D2 | Expression scaling tolerance | `CellTag-multi` snapshots (`ctm_lsk`, `ctm_iep`) were count-normalised per cell before log1p; adapter verifies per-cell scaling factor (max spread ≤ 8.5×10⁻⁷), changing zero values. |
-| D3 | Confirmation harness SHA pins | Seven benchmark truth/scoring modules plus dataset inputs and adapter were SHA-256 pinned in `harness_pin.json` before execution; runs abort on mismatch. |
-| D4 | Subdirectories for slash fates | CellTag LSK fates `Baso/Eos` and `Ery/Meg` map onto nested unit paths; parent directories (`A_Baso/`, `A_Ery/`, `TA_*`) were created with zero change to code or unit contents. |
-
-| Archive entry inside `scRL3-supporting-records.zip` | Contents archived for source verification | Linked figure or section |
-|---|---|---|
-| `results/protocol/confirmation/analysis.json`, `FIXED.md`, `DEVIATIONS.md`, `harness_pin.json` | Frozen confirmation results, code pins, and complete verbatim deviation ledger | Fig. 2, A2, A9 |
-| `PREP_PROTOCOL.md`, `results/prep/analysis.json`, `e7*.json`, `e10*.json`, `e13_check.json`, `e14.json` | Exploratory specifications and full exact-neighbour result JSONs (E0–E15) | Figs 2–5, A3–A5 |
-| `archived_tables/per_fate_confirmation.tsv`, `diagnostic_39fates.tsv`, `calibration_by_fate.tsv` | Complete multi-page per-fate confirmation (39 rows), diagnostic (39 rows), and bias breakdown tables | A2, A4, A5 |
-| `review/2026-12-02-round3/{common_outcomes,library_concordance}.json`, `skill_loss_design.tsv` | Paired GA-w/TMD-w Brier matrices, IV4 library cross-tab, and sample-size planning grid | Figs 4c, 5c, A6–A8 |
-| `manuscript_bmc/figures/provenance.tsv`, `public_vignette*` | Mark-level figure provenance (882 rows) and self-contained PBMC public vignette | Figs 1–5, A1 |
+Planning correction. The locked planning script (`code/protocol_planning_run.py`) used the number of Monte Carlo rows, not the number of datasets, as the size of its t interval, and so gave the joint rules a power of 0.94 with four and 0.97 with six datasets. With the number of datasets (`code/protocol_planning_fix.py`) the power is 0.61 and 0.84, all of the loss coming from rule K.

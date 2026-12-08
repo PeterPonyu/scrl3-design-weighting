@@ -38,7 +38,7 @@ import scipy.sparse as sp
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 FOLDER = os.path.dirname(HERE)
-BENCH = '/home/zeyufu/Desktop/labs/active/scrl2-paper'
+BENCH = '../external-envs'
 sys.path.insert(0, HERE)
 sys.path.insert(1, os.path.join(BENCH, 'benchmark'))
 sys.path.insert(2, os.path.join(BENCH, 'benchmark', 'stageb'))

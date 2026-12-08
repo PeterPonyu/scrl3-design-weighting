@@ -107,7 +107,7 @@ For each analysis:
 
 E7 reports its two agreement numbers, and E8 its table. Nothing here changes the confirmation's verdict.
 
-## Additions after the Codex reading, before the main run (2026-12-01)
+## Additions after pre-run review, before the main run (2026-12-01)
 
 - **E9. Where the weights act.** On E1's thinnings, the weights are placed in one part only:
   - the components only (weighted PCA, unweighted binary lists);
@@ -151,7 +151,7 @@ Every unit is therefore made at one thread under `parallel_units.CONTRACT` (the 
 
 ## Additions after the round-2 review (2026-12-01, evening, before they ran)
 
-These come from `review/2026-12-01-round2/01_codex.md`, item 2 of its highest-value changes plus its audit points. They
+These come from `internal pre-run review notes`, item 2 of its highest-value changes plus its audit points. They
 use E1's thinnings: the same masks and seeds, with f = 0.2 and six draws, on all seven datasets. They are exploratory,
 as above.
 

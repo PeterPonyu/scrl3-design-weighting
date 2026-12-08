@@ -26,7 +26,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 import protocol_confirm as PC  # noqa: E402
 
-HARNESS = '/home/zeyufu/Desktop/labs/active/scrl2-paper'
+HARNESS = '../external-envs'
 HARNESS_FILES = ('benchmark/confirm/score.py', 'benchmark/confirm/meta.py', 'benchmark/confirm/snapshot.py',
                  'benchmark/scores.py', 'benchmark/truth.py', 'benchmark/stats.py', 'benchmark/decide.py')
 INPUT_FILES = ('manifest.json', 'obs.csv', 'X_hvg_log1p.npz', 'X_hvg_stored.npz', 'genes_hvg.txt')

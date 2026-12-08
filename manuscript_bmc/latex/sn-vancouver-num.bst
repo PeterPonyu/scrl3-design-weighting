@@ -1679,7 +1679,11 @@ FUNCTION {article}
   "journal" bibinfo.check
   "journal" output.check
   format.journal.date "year" output.check
-  add.semicolon
+  % local change: no semicolon after the year when volume, number and pages are all empty
+  volume empty$ number empty$ and pages empty$ and
+    'skip$
+    'add.semicolon
+  if$
   format.vol.num.pages output
   new.block
   format.note output

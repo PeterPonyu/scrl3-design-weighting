@@ -1,0 +1,6 @@
+Dataset	Thinned_fate	Corrected_Brier_floor	Corrected_Brier_GA	Corrected_Brier_GAw	Skill_unthinned	Skill_GA	Skill_GAw
+Cord blood	Mast cell	0.42987	0.627256	0.737115	-0.8275	-0.459176	-0.714739
+Cord blood	Monocyte	0.42987	0.811474	0.78329	-0.8275	-0.88772	-0.822156
+Cord blood	DC	0.42987	0.784139	0.786924	-0.8275	-0.824129	-0.830608
+CellTag-multi iEP	reprogramming	0.36765	0.471864	0.262574	0.322648	-0.28346	0.285803
+CellTag-multi iEP	dead-end	0.36765	0.32014	0.25589	0.322648	0.129225	0.303984

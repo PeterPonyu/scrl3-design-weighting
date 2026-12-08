@@ -9,7 +9,7 @@
 # One line per step goes to results/test_b/run.log.
 set -uo pipefail
 cd "$(dirname "${BASH_SOURCE[0]}")/.."
-PY=/home/zeyufu/Desktop/labs/active/scrl2-paper/env/matrix/bin/python
+PY=../external-envs/env/matrix/bin/python
 RULING=results/test_b/ruling_section10.json
 LOG=results/test_b/run.log
 mkdir -p results/test_b

@@ -1,0 +1,5 @@
+Readout	Weights	e_S_mean	e_S_upper	q_mean	q_upper	K_mean	K_upper	Rules_met
+scaled	nominal	0.586185	0.706748	0.560631	0.837531	0.045538	0.171912	none (S fails)
+scaled	exact	0.585799	0.706442	0.56007	0.835594	0.046094	0.17343	none (S fails)
+unscaled	nominal	0.595951	0.728429	0.823394	1.400685	0.074723	0.202481	none (S fails)
+unscaled	exact	0.595142	0.727401	0.818203	1.385562	0.075515	0.204527	none (S fails)

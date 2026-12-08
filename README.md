@@ -1,37 +1,44 @@
-# scRL3 Design-Weighted Graph Absorption
+# Design-Weighted Graph Absorption
 
-Reproducible code, frozen protocols, public-input vignette, independent numerical verification, vector figures, and LaTeX manuscript sources for:
+Code, locked protocols, public-input example, verification scripts, figures, and LaTeX manuscript sources for:
 
-> **Recovering graph-based cell-fate predictions after random thinning of terminal populations**  
+> **Inverse-probability weights in the graph walk recover cell-fate predictions after thinning of terminal populations**  
 > Zeyu Fu (ORCID: 0009-0001-8329-0108), Army Medical University
 
-## Overview
+## Summary
 
-Under controlled 20% random thinning of terminal populations across longitudinal single-cell cohorts, inverse-probability weighting (`1/f`) inside principal components, weight-cut kNN neighbour lists, and the transition walk recovers nearly all of the unthinned graph absorption shift (`e_S = 0.018`, 95% UL `0.043` locked; `0.041`, UL `0.090` exact) while keeping added variance modest (`q` UL `0.210–0.225`) and extending cleanly to CellRank 2 kernels. Clonal noninferiority remains unresolved (`K` UL `0.069` locked, `0.051` exact vs `0.02` margin), and we quantify the specimen sample sizes needed to test clonal noninferiority under physical sorting.
+Under 20% random retention of terminal populations across longitudinal single-cell cohorts, inverse-probability weighting (`1/f`) in weighted principal components, weight-cut neighbour lists, and graph transition probabilities removes nearly all excess squared shift beyond uniform subsampling (`e_S = 0.018`, 95% UL `0.043` locked; `0.041`, UL `0.090` exact) while keeping added draw variance modest (`q` UL `0.210-0.225`). Recovery extends to CellRank 2 kernels, Waddington-OT, StationaryOT, and STEMNET, joint multi-population thinning, and full-size snapshots up to 226,614 cells (`e_S` UL `0.081`, `q` UL `0.075` pooled across all six datasets). Clonal noninferiority remains undecided (`K` UL `0.069` locked, `0.051` exact vs `0.02` margin), and prospective sample-size tables quantify the specimens required to test it under physical sorting.
 
-## Archives & DOIs
+## Repositories and archives
 
-Raw single-cell datasets (`*.h5ad`) and full per-draw result matrices (`results/`, ~2.9 GB) are excluded from the Git repository and linked externally:
+Raw single-cell expression files (`*.h5ad`) and per-draw matrix outputs (`results/`, ~2.9 GB) are stored outside Git:
 
-- **GitHub (code, vignette & LaTeX sources):** https://github.com/PeterPonyu/scrl3-design-weighting
-- **Zenodo (archived code, protocols & vector figure bundle):** https://doi.org/10.5281/zenodo.24774349
-- **Figshare (source data archive `scRL3-supporting-records.zip` & workbook `Supplementary_Source_Data.xlsx`):** https://doi.org/10.6084/m9.figshare.35203708
+- GitHub (code, public example, figures, and LaTeX sources): https://github.com/PeterPonyu/scrl3-design-weighting
+- Zenodo (archived code release): https://doi.org/10.5281/zenodo.24774349
+- Figshare (`scRL3-supporting-records.zip` and `Supplementary_Source_Data.xlsx`): https://doi.org/10.6084/m9.figshare.35203708
 
-## Repository structure
+## Layout
 
-- `code/` — Design-weighted graph absorption, CellRank 2 and target-measure diffusion comparisons, confirmation harness, and exploratory unit scripts.
-- `PREP_PROTOCOL.md`, `results/protocol/FIXED.md`, `results/protocol/DEVIATIONS.md` — Frozen confirmation and exploratory protocol records.
-- `manuscript_bmc/` — Manuscript text (`DRAFT_v1.md`), public-input vignette (`PUBLIC_VIGNETTE.md`, `public_vignette.py`), Additional file 1 builder (`build_additional_file.py`, sections `A1–A9`), numerical verifier (`verify_numbers.py`), standalone vector SVGs and interactive HTML viewers (`figures/*.svg`, `figures/Fig1_schematic_overview.html`, `figures/scRL3-figures.html`), and canonical LaTeX builder (`build_latex.py`).
-- `DATA_RECORD.md` — Public accessions (GEO, Figshare, scLTdb) for all seven cohorts.
+- `code/`: Design-weighted graph absorption, AMG conjugate-gradient solver, CellRank 2 and target-measure diffusion comparisons, confirmation harness, and exploratory scripts.
+- `PREP_PROTOCOL.md`, `results/protocol/FIXED.md`, `results/protocol/DEVIATIONS.md`: Locked confirmation and exploratory protocol records.
+- `manuscript_bmc/`: Public-input example (`PUBLIC_VIGNETTE.md`, `public_vignette.py`), Additional file 1 builder (`build_additional_file.py`), numerical verifier (`verify_numbers.py`), figure SVGs and HTML viewers (`figures/`), and manuscript builder (`build_latex.py`).
+- `DATA_RECORD.md`: Public accessions (GEO, Figshare, scLTdb) for all seven cohorts.
 
-## Quick verification
+## Verification and build
+
+Run the standalone public-input example directly from a fresh clone (see `manuscript_bmc/PUBLIC_VIGNETTE.md` for pinned dependencies):
+
+```sh
+python3 -B manuscript_bmc/public_vignette.py --check
+```
+
+To verify all manuscript numbers and rebuild the PDFs (requires unpacking `scRL3-supporting-records.zip` from Figshare into the repository root):
 
 ```sh
 python3 manuscript_bmc/verify_numbers.py
-python3 -B manuscript_bmc/public_vignette.py --check
 python3 manuscript_bmc/build_latex.py
 ```
 
 ## License
 
-Code is released under the MIT License (`LICENSE`).
+MIT License (`LICENSE`).

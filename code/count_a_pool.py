@@ -15,7 +15,7 @@ import numpy as np
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(os.path.dirname(HERE), 'results', 'count_a')
-BENCH = '/home/zeyufu/Desktop/labs/active/scrl2-paper'
+BENCH = '../external-envs'
 sys.path.insert(0, os.path.join(BENCH, 'benchmark'))
 import truth as T  # noqa: E402
 

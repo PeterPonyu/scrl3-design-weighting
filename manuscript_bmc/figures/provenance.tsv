@@ -332,6 +332,8 @@ Fig3	a	E13_1.25|GA: mean of 6	0.032355252355379845	results/prep/analysis.json	an
 Fig3	a	E13_1.25|GA: one-sided 95% upper	0.0956236905195477	results/prep/analysis.json	analyses."E13_1.25|GA".across.S.upper
 Fig3	a	E13_1.5|GA: mean of 6	0.05612027738688999	results/prep/analysis.json	analyses."E13_1.5|GA".across.S.mean
 Fig3	a	E13_1.5|GA: one-sided 95% upper	0.14858155041837856	results/prep/analysis.json	analyses."E13_1.5|GA".across.S.upper
+Fig3	a	E16|GA: mean of 6	0.02938488905098281	results/prep/E16/analysis.json	variants.exact.across_six.S.mean
+Fig3	a	E16|GA: one-sided 95% upper	0.05893396872814341	results/prep/E16/analysis.json	variants.exact.across_six.S.upper
 Fig3	a	E3_0.1|GA: mean of 6	0.07402883465661733	results/prep/analysis.json	analyses."E3_0.1|GA".across.S.mean
 Fig3	a	E3_0.1|GA: one-sided 95% upper	0.13341877878897918	results/prep/analysis.json	analyses."E3_0.1|GA".across.S.upper
 Fig3	a	E3_0.5|GA: mean of 6	0.0036909239357174896	results/prep/analysis.json	analyses."E3_0.5|GA".across.S.mean
@@ -350,6 +352,15 @@ Fig3	a	E5_0.5_gate|GA: mean of 6	0.027814457545317195	results/prep/analysis.json
 Fig3	a	E5_0.5_gate|GA: one-sided 95% upper	0.05642280396846017	results/prep/analysis.json	analyses."E5_0.5_gate|GA".across.S.upper
 Fig3	a	E11|GA: mean of 6	0.02308795709359295	results/prep/analysis.json	analyses."E11|GA".across.S.mean
 Fig3	a	E11|GA: one-sided 95% upper	0.05874453284414004	results/prep/analysis.json	analyses."E11|GA".across.S.upper
+Fig3	a	E20|unequal_pairs: mean over counted datasets	0.07239357850634164	results/prep/E20/analysis.json	real.nominal.arms.unequal_pairs.across.S.mean
+Fig3	a	E20|unequal_pairs: one-sided 95% upper	0.13196181482999808	results/prep/E20/analysis.json	real.nominal.arms.unequal_pairs.across.S.upper
+Fig3	a	E20|unequal_pairs: datasets counted	6	results/prep/E20/analysis.json	real.nominal.arms.unequal_pairs.across.datasets
+Fig3	a	E20|equal_pairs: mean over counted datasets	0.02592633906595257	results/prep/E20/analysis.json	real.nominal.arms.equal_pairs.across.S.mean
+Fig3	a	E20|equal_pairs: one-sided 95% upper	0.051349990364475406	results/prep/E20/analysis.json	real.nominal.arms.equal_pairs.across.S.upper
+Fig3	a	E20|equal_pairs: datasets counted	6	results/prep/E20/analysis.json	real.nominal.arms.equal_pairs.across.datasets
+Fig3	a	E20|triple: mean over counted datasets	0.011861107499808565	results/prep/E20/analysis.json	real.nominal.arms.triple.across.S.mean
+Fig3	a	E20|triple: one-sided 95% upper	0.053197092910736356	results/prep/E20/analysis.json	real.nominal.arms.triple.across.S.upper
+Fig3	a	E20|triple: datasets counted	5	results/prep/E20/analysis.json	real.nominal.arms.triple.across.datasets
 Fig3	b	rule limit 1.0	1.0	code/protocol_b.py	rule P
 Fig3	b	E1|GA: mean of 6	0.15250250456173028	results/prep/analysis.json	analyses."E1|GA".across.P.mean
 Fig3	b	E1|GA: one-sided 95% upper	0.2252613264422575	results/prep/analysis.json	analyses."E1|GA".across.P.upper
@@ -371,6 +382,8 @@ Fig3	b	E13_1.25|GA: mean of 6	0.20920403369549798	results/prep/analysis.json	ana
 Fig3	b	E13_1.25|GA: one-sided 95% upper	0.3251356738215032	results/prep/analysis.json	analyses."E13_1.25|GA".across.P.upper
 Fig3	b	E13_1.5|GA: mean of 6	0.2795638481050804	results/prep/analysis.json	analyses."E13_1.5|GA".across.P.mean
 Fig3	b	E13_1.5|GA: one-sided 95% upper	0.46851927132593846	results/prep/analysis.json	analyses."E13_1.5|GA".across.P.upper
+Fig3	b	E16|GA: mean of 6	0.1706054191520945	results/prep/E16/analysis.json	variants.exact.across_six.P.mean
+Fig3	b	E16|GA: one-sided 95% upper	0.27259863495284076	results/prep/E16/analysis.json	variants.exact.across_six.P.upper
 Fig3	b	E3_0.1|GA: mean of 6	0.19320910965024082	results/prep/analysis.json	analyses."E3_0.1|GA".across.P.mean
 Fig3	b	E3_0.1|GA: one-sided 95% upper	0.3540578465265968	results/prep/analysis.json	analyses."E3_0.1|GA".across.P.upper
 Fig3	b	E3_0.5|GA: mean of 6	0.10996221755940161	results/prep/analysis.json	analyses."E3_0.5|GA".across.P.mean
@@ -389,6 +402,15 @@ Fig3	b	E5_0.5_gate|GA: mean of 6	0.19375025174607388	results/prep/analysis.json	
 Fig3	b	E5_0.5_gate|GA: one-sided 95% upper	0.38522947966683085	results/prep/analysis.json	analyses."E5_0.5_gate|GA".across.P.upper
 Fig3	b	E11|GA: mean of 6	0.14581097041689894	results/prep/analysis.json	analyses."E11|GA".across.P.mean
 Fig3	b	E11|GA: one-sided 95% upper	0.25727668399928677	results/prep/analysis.json	analyses."E11|GA".across.P.upper
+Fig3	b	E20|unequal_pairs: mean over counted datasets	0.1796600614153154	results/prep/E20/analysis.json	real.nominal.arms.unequal_pairs.across.P.mean
+Fig3	b	E20|unequal_pairs: one-sided 95% upper	0.311999479538149	results/prep/E20/analysis.json	real.nominal.arms.unequal_pairs.across.P.upper
+Fig3	b	E20|unequal_pairs: datasets counted	6	results/prep/E20/analysis.json	real.nominal.arms.unequal_pairs.across.datasets
+Fig3	b	E20|equal_pairs: mean over counted datasets	0.17369013336036346	results/prep/E20/analysis.json	real.nominal.arms.equal_pairs.across.P.mean
+Fig3	b	E20|equal_pairs: one-sided 95% upper	0.24668480748808755	results/prep/E20/analysis.json	real.nominal.arms.equal_pairs.across.P.upper
+Fig3	b	E20|equal_pairs: datasets counted	6	results/prep/E20/analysis.json	real.nominal.arms.equal_pairs.across.datasets
+Fig3	b	E20|triple: mean over counted datasets	0.26496910896117026	results/prep/E20/analysis.json	real.nominal.arms.triple.across.P.mean
+Fig3	b	E20|triple: one-sided 95% upper	0.4270699919330725	results/prep/E20/analysis.json	real.nominal.arms.triple.across.P.upper
+Fig3	b	E20|triple: datasets counted	5	results/prep/E20/analysis.json	real.nominal.arms.triple.across.datasets
 Fig4	a	E1|GA: e_S, mean over counted (bar)	0.04099199844125464	results/prep/analysis.json	analyses."E1|GA".across.S.mean
 Fig4	a	E1|GA: e_S, one-sided 95% upper (hatched)	0.08965912172173171	results/prep/analysis.json	analyses."E1|GA".across.S.upper
 Fig4	a	E1|GA: datasets in the mean	6	results/prep/analysis.json	analyses."E1|GA".across.datasets
@@ -881,3 +903,360 @@ Fig5	c	mu=0.005, SD=0.05: min n (80%)	76	review/2026-12-02-round3/skill_loss_des
 Fig5	c	mu=0.005, SD=0.05: min n (90%)	165	review/2026-12-02-round3/skill_loss_design.tsv	mu=0.005,sd=0.05,target=0.9
 Fig5	c	mu=0.005, SD=0.167: min n (80%)	797	review/2026-12-02-round3/skill_loss_design.tsv	mu=0.005,sd=0.167,target=0.8
 Fig5	c	mu=0.005, SD=0.167: min n (90%)	1833	review/2026-12-02-round3/skill_loss_design.tsv	mu=0.005,sd=0.167,target=0.9
+Fig6	a	palantir: datasets passing the guard	1	results/prep/E19_entrants/analysis.json	tools.palantir.nominal.counted
+Fig6	a	palantir: In vivo e_S	1.2902372872974324	results/prep/E19_entrants/analysis.json	tools.palantir.nominal.datasets.invivo.e_S.value
+Fig6	a	palantir: Cytokine e_S	2.542956813215549	results/prep/E19_entrants/analysis.json	tools.palantir.nominal.datasets.cytokine.e_S.value
+Fig6	a	palantir: LSK e_S	1.9190778364633558	results/prep/E19_entrants/analysis.json	tools.palantir.nominal.datasets.ctm_lsk.e_S.value
+Fig6	a	palantir: iEP e_S	0.5715389329192126	results/prep/E19_entrants/analysis.json	tools.palantir.nominal.datasets.ctm_iep.e_S.value
+Fig6	a	palantir: Cord blood e_S	2.8899591419270876	results/prep/E19_entrants/analysis.json	tools.palantir.nominal.datasets.cordblood.e_S.value
+Fig6	a	wot: datasets passing the guard	6	results/prep/E19_entrants/analysis.json	tools.wot.nominal.counted
+Fig6	a	wot: e_S, mean over guarded datasets (bar)	0.0005602458507702931	results/prep/E19_entrants/analysis.json	tools.wot.nominal.across_six.S.mean
+Fig6	a	wot: e_S, one-sided 95% upper (hatched)	0.007216250053910872	results/prep/E19_entrants/analysis.json	tools.wot.nominal.across_six.S.upper
+Fig6	a	wot: In vivo e_S	0.010172730671257525	results/prep/E19_entrants/analysis.json	tools.wot.nominal.datasets.invivo.e_S.value
+Fig6	a	wot: Cytokine e_S	0.002332811866165204	results/prep/E19_entrants/analysis.json	tools.wot.nominal.datasets.cytokine.e_S.value
+Fig6	a	wot: LSK e_S	-0.0026818536804893603	results/prep/E19_entrants/analysis.json	tools.wot.nominal.datasets.ctm_lsk.e_S.value
+Fig6	a	wot: iEP e_S	0.006172775527520575	results/prep/E19_entrants/analysis.json	tools.wot.nominal.datasets.ctm_iep.e_S.value
+Fig6	a	wot: CREST e_S	0.0005804593049156747	results/prep/E19_entrants/analysis.json	tools.wot.nominal.datasets.crest.e_S.value
+Fig6	a	wot: Cord blood e_S	-0.013215448584747859	results/prep/E19_entrants/analysis.json	tools.wot.nominal.datasets.cordblood.e_S.value
+Fig6	a	moscot: datasets passing the guard	6	results/prep/E19_entrants/analysis.json	tools.moscot.nominal.counted
+Fig6	a	moscot: e_S, mean over guarded datasets (bar)	0.5861843540690095	results/prep/E19_entrants/analysis.json	tools.moscot.nominal.across_six.S.mean
+Fig6	a	moscot: e_S, one-sided 95% upper (hatched)	0.7067474024698515	results/prep/E19_entrants/analysis.json	tools.moscot.nominal.across_six.S.upper
+Fig6	a	moscot: In vivo e_S	0.6806210523674927	results/prep/E19_entrants/analysis.json	tools.moscot.nominal.datasets.invivo.e_S.value
+Fig6	a	moscot: Cytokine e_S	0.45444165224254646	results/prep/E19_entrants/analysis.json	tools.moscot.nominal.datasets.cytokine.e_S.value
+Fig6	a	moscot: LSK e_S	0.7186348761466088	results/prep/E19_entrants/analysis.json	tools.moscot.nominal.datasets.ctm_lsk.e_S.value
+Fig6	a	moscot: iEP e_S	0.3557780301723868	results/prep/E19_entrants/analysis.json	tools.moscot.nominal.datasets.ctm_iep.e_S.value
+Fig6	a	moscot: CREST e_S	0.6797108380733072	results/prep/E19_entrants/analysis.json	tools.moscot.nominal.datasets.crest.e_S.value
+Fig6	a	moscot: Cord blood e_S	0.627919675411715	results/prep/E19_entrants/analysis.json	tools.moscot.nominal.datasets.cordblood.e_S.value
+Fig6	a	statot: datasets passing the guard	6	results/prep/E19_entrants/analysis.json	tools.statot.nominal.counted
+Fig6	a	statot: e_S, mean over guarded datasets (bar)	0.008138621472967024	results/prep/E19_entrants/analysis.json	tools.statot.nominal.across_six.S.mean
+Fig6	a	statot: e_S, one-sided 95% upper (hatched)	0.01765496896208392	results/prep/E19_entrants/analysis.json	tools.statot.nominal.across_six.S.upper
+Fig6	a	statot: In vivo e_S	0.02804570630951627	results/prep/E19_entrants/analysis.json	tools.statot.nominal.datasets.invivo.e_S.value
+Fig6	a	statot: Cytokine e_S	0.014110951015063135	results/prep/E19_entrants/analysis.json	tools.statot.nominal.datasets.cytokine.e_S.value
+Fig6	a	statot: LSK e_S	-0.00441481158368974	results/prep/E19_entrants/analysis.json	tools.statot.nominal.datasets.ctm_lsk.e_S.value
+Fig6	a	statot: iEP e_S	0.004913362535037284	results/prep/E19_entrants/analysis.json	tools.statot.nominal.datasets.ctm_iep.e_S.value
+Fig6	a	statot: CREST e_S	0.006099552223385264	results/prep/E19_entrants/analysis.json	tools.statot.nominal.datasets.crest.e_S.value
+Fig6	a	statot: Cord blood e_S	7.696833848992883e-05	results/prep/E19_entrants/analysis.json	tools.statot.nominal.datasets.cordblood.e_S.value
+Fig6	a	stemnet: datasets passing the guard	4	results/prep/E19_entrants/analysis.json	tools.stemnet.nominal.counted
+Fig6	a	stemnet: e_S, mean over guarded datasets (bar)	0.14158872099627695	results/prep/E19_entrants/analysis.json	tools.stemnet.nominal.across_six.S.mean
+Fig6	a	stemnet: e_S, one-sided 95% upper (hatched)	0.30636849043976555	results/prep/E19_entrants/analysis.json	tools.stemnet.nominal.across_six.S.upper
+Fig6	a	stemnet: In vivo e_S	0.3484670613770082	results/prep/E19_entrants/analysis.json	tools.stemnet.nominal.datasets.invivo.e_S.value
+Fig6	a	stemnet: Cytokine e_S	0.05810596851617046	results/prep/E19_entrants/analysis.json	tools.stemnet.nominal.datasets.cytokine.e_S.value
+Fig6	a	stemnet: LSK e_S	0.10682042994649324	results/prep/E19_entrants/analysis.json	tools.stemnet.nominal.datasets.ctm_lsk.e_S.value
+Fig6	a	stemnet: iEP e_S	2.1316944737034675	results/prep/E19_entrants/analysis.json	tools.stemnet.nominal.datasets.ctm_iep.e_S.value
+Fig6	a	stemnet: CREST e_S	0.8020693564840182	results/prep/E19_entrants/analysis.json	tools.stemnet.nominal.datasets.crest.e_S.value
+Fig6	a	stemnet: Cord blood e_S	0.052961424145435906	results/prep/E19_entrants/analysis.json	tools.stemnet.nominal.datasets.cordblood.e_S.value
+Fig6	a	palantir: In vivo q	-1.3229241303958366	results/prep/E19_entrants/analysis.json	tools.palantir.nominal.datasets.invivo.q.value
+Fig6	a	palantir: Cytokine q	0.03097731980127273	results/prep/E19_entrants/analysis.json	tools.palantir.nominal.datasets.cytokine.q.value
+Fig6	a	palantir: LSK q	-0.3654146007828093	results/prep/E19_entrants/analysis.json	tools.palantir.nominal.datasets.ctm_lsk.q.value
+Fig6	a	palantir: iEP q	0.06491639844000305	results/prep/E19_entrants/analysis.json	tools.palantir.nominal.datasets.ctm_iep.q.value
+Fig6	a	palantir: Cord blood q	-0.5217180808672598	results/prep/E19_entrants/analysis.json	tools.palantir.nominal.datasets.cordblood.q.value
+Fig6	a	wot: q, mean over guarded datasets (bar)	0.05719507333351256	results/prep/E19_entrants/analysis.json	tools.wot.nominal.across_six.P.mean
+Fig6	a	wot: q, one-sided 95% upper (hatched)	0.10183066368850341	results/prep/E19_entrants/analysis.json	tools.wot.nominal.across_six.P.upper
+Fig6	a	wot: In vivo q	0.09195446001677404	results/prep/E19_entrants/analysis.json	tools.wot.nominal.datasets.invivo.q.value
+Fig6	a	wot: Cytokine q	0.1292025519002982	results/prep/E19_entrants/analysis.json	tools.wot.nominal.datasets.cytokine.q.value
+Fig6	a	wot: LSK q	0.02801537031267485	results/prep/E19_entrants/analysis.json	tools.wot.nominal.datasets.ctm_lsk.q.value
+Fig6	a	wot: iEP q	-0.0019718831560180056	results/prep/E19_entrants/analysis.json	tools.wot.nominal.datasets.ctm_iep.q.value
+Fig6	a	wot: CREST q	0.0043670628869453085	results/prep/E19_entrants/analysis.json	tools.wot.nominal.datasets.crest.q.value
+Fig6	a	wot: Cord blood q	0.09160287804040095	results/prep/E19_entrants/analysis.json	tools.wot.nominal.datasets.cordblood.q.value
+Fig6	a	moscot: q, mean over guarded datasets (bar)	0.5606221447711026	results/prep/E19_entrants/analysis.json	tools.moscot.nominal.across_six.P.mean
+Fig6	a	moscot: q, one-sided 95% upper (hatched)	0.8375122626093923	results/prep/E19_entrants/analysis.json	tools.moscot.nominal.across_six.P.upper
+Fig6	a	moscot: In vivo q	0.5762320234023154	results/prep/E19_entrants/analysis.json	tools.moscot.nominal.datasets.invivo.q.value
+Fig6	a	moscot: Cytokine q	0.5652899862904562	results/prep/E19_entrants/analysis.json	tools.moscot.nominal.datasets.cytokine.q.value
+Fig6	a	moscot: LSK q	0.5010414273982468	results/prep/E19_entrants/analysis.json	tools.moscot.nominal.datasets.ctm_lsk.q.value
+Fig6	a	moscot: iEP q	-0.03791543248194497	results/prep/E19_entrants/analysis.json	tools.moscot.nominal.datasets.ctm_iep.q.value
+Fig6	a	moscot: CREST q	0.8574982794806401	results/prep/E19_entrants/analysis.json	tools.moscot.nominal.datasets.crest.q.value
+Fig6	a	moscot: Cord blood q	0.9015865845369024	results/prep/E19_entrants/analysis.json	tools.moscot.nominal.datasets.cordblood.q.value
+Fig6	a	statot: q, mean over guarded datasets (bar)	0.023713313632993557	results/prep/E19_entrants/analysis.json	tools.statot.nominal.across_six.P.mean
+Fig6	a	statot: q, one-sided 95% upper (hatched)	0.04699837937638508	results/prep/E19_entrants/analysis.json	tools.statot.nominal.across_six.P.upper
+Fig6	a	statot: In vivo q	0.03242317967298676	results/prep/E19_entrants/analysis.json	tools.statot.nominal.datasets.invivo.q.value
+Fig6	a	statot: Cytokine q	0.0019717229815017947	results/prep/E19_entrants/analysis.json	tools.statot.nominal.datasets.cytokine.q.value
+Fig6	a	statot: LSK q	0.0743448278187205	results/prep/E19_entrants/analysis.json	tools.statot.nominal.datasets.ctm_lsk.q.value
+Fig6	a	statot: iEP q	0.00530840947408275	results/prep/E19_entrants/analysis.json	tools.statot.nominal.datasets.ctm_iep.q.value
+Fig6	a	statot: CREST q	0.027733438602445388	results/prep/E19_entrants/analysis.json	tools.statot.nominal.datasets.crest.q.value
+Fig6	a	statot: Cord blood q	0.000498303248224152	results/prep/E19_entrants/analysis.json	tools.statot.nominal.datasets.cordblood.q.value
+Fig6	a	stemnet: q, mean over guarded datasets (bar)	-0.000892024035050322	results/prep/E19_entrants/analysis.json	tools.stemnet.nominal.across_six.P.mean
+Fig6	a	stemnet: q, one-sided 95% upper (hatched)	0.27994902397635163	results/prep/E19_entrants/analysis.json	tools.stemnet.nominal.across_six.P.upper
+Fig6	a	stemnet: In vivo q	0.18935320735716624	results/prep/E19_entrants/analysis.json	tools.stemnet.nominal.datasets.invivo.q.value
+Fig6	a	stemnet: Cytokine q	0.21521046576199984	results/prep/E19_entrants/analysis.json	tools.stemnet.nominal.datasets.cytokine.q.value
+Fig6	a	stemnet: LSK q	-0.2562208723754454	results/prep/E19_entrants/analysis.json	tools.stemnet.nominal.datasets.ctm_lsk.q.value
+Fig6	a	stemnet: iEP q	-0.40515868169535696	results/prep/E19_entrants/analysis.json	tools.stemnet.nominal.datasets.ctm_iep.q.value
+Fig6	a	stemnet: CREST q	-0.0362927784709433	results/prep/E19_entrants/analysis.json	tools.stemnet.nominal.datasets.crest.q.value
+Fig6	a	stemnet: Cord blood q	-0.15191089688392198	results/prep/E19_entrants/analysis.json	tools.stemnet.nominal.datasets.cordblood.q.value
+Fig6	a	palantir: In vivo loss	0.39482085944948137	results/prep/E19_entrants/analysis.json	tools.palantir.nominal.datasets.invivo.loss.value
+Fig6	a	palantir: Cytokine loss	-0.017481810876048425	results/prep/E19_entrants/analysis.json	tools.palantir.nominal.datasets.cytokine.loss.value
+Fig6	a	palantir: LSK loss	0.992608794375025	results/prep/E19_entrants/analysis.json	tools.palantir.nominal.datasets.ctm_lsk.loss.value
+Fig6	a	palantir: iEP loss	-0.0046816869160012	results/prep/E19_entrants/analysis.json	tools.palantir.nominal.datasets.ctm_iep.loss.value
+Fig6	a	palantir: CREST loss	0.0	results/prep/E19_entrants/analysis.json	tools.palantir.nominal.datasets.crest.loss.value
+Fig6	a	palantir: Cord blood loss	0.6482694304889123	results/prep/E19_entrants/analysis.json	tools.palantir.nominal.datasets.cordblood.loss.value
+Fig6	a	wot: loss, mean over guarded datasets (bar)	-0.029266174074680185	results/prep/E19_entrants/analysis.json	tools.wot.nominal.across_six.K.mean
+Fig6	a	wot: loss, one-sided 95% upper (hatched)	0.2580607904050948	results/prep/E19_entrants/analysis.json	tools.wot.nominal.across_six.K.upper
+Fig6	a	wot: In vivo loss	-0.46955464350091036	results/prep/E19_entrants/analysis.json	tools.wot.nominal.datasets.invivo.loss.value
+Fig6	a	wot: Cytokine loss	-0.013503686629413111	results/prep/E19_entrants/analysis.json	tools.wot.nominal.datasets.cytokine.loss.value
+Fig6	a	wot: LSK loss	0.098681328850808	results/prep/E19_entrants/analysis.json	tools.wot.nominal.datasets.ctm_lsk.loss.value
+Fig6	a	wot: iEP loss	0.5470460490739372	results/prep/E19_entrants/analysis.json	tools.wot.nominal.datasets.ctm_iep.loss.value
+Fig6	a	wot: CREST loss	-0.0503302860254044	results/prep/E19_entrants/analysis.json	tools.wot.nominal.datasets.crest.loss.value
+Fig6	a	wot: Cord blood loss	-0.2879358062170984	results/prep/E19_entrants/analysis.json	tools.wot.nominal.datasets.cordblood.loss.value
+Fig6	a	moscot: loss, mean over guarded datasets (bar)	0.04553850530413576	results/prep/E19_entrants/analysis.json	tools.moscot.nominal.across_six.K.mean
+Fig6	a	moscot: loss, one-sided 95% upper (hatched)	0.17191200074086546	results/prep/E19_entrants/analysis.json	tools.moscot.nominal.across_six.K.upper
+Fig6	a	moscot: In vivo loss	-0.021358999673097994	results/prep/E19_entrants/analysis.json	tools.moscot.nominal.datasets.invivo.loss.value
+Fig6	a	moscot: Cytokine loss	-0.010770353360716337	results/prep/E19_entrants/analysis.json	tools.moscot.nominal.datasets.cytokine.loss.value
+Fig6	a	moscot: LSK loss	0.14502564564238848	results/prep/E19_entrants/analysis.json	tools.moscot.nominal.datasets.ctm_lsk.loss.value
+Fig6	a	moscot: iEP loss	0.294410745583998	results/prep/E19_entrants/analysis.json	tools.moscot.nominal.datasets.ctm_iep.loss.value
+Fig6	a	moscot: CREST loss	0.014099712252670779	results/prep/E19_entrants/analysis.json	tools.moscot.nominal.datasets.crest.loss.value
+Fig6	a	moscot: Cord blood loss	-0.14817571862042836	results/prep/E19_entrants/analysis.json	tools.moscot.nominal.datasets.cordblood.loss.value
+Fig6	a	statot: loss, mean over guarded datasets (bar)	-0.13969956260768032	results/prep/E19_entrants/analysis.json	tools.statot.nominal.across_six.K.mean
+Fig6	a	statot: loss, one-sided 95% upper (hatched)	-0.02755156053141168	results/prep/E19_entrants/analysis.json	tools.statot.nominal.across_six.K.upper
+Fig6	a	statot: In vivo loss	-0.3336272265863261	results/prep/E19_entrants/analysis.json	tools.statot.nominal.datasets.invivo.loss.value
+Fig6	a	statot: Cytokine loss	-0.010739807519624	results/prep/E19_entrants/analysis.json	tools.statot.nominal.datasets.cytokine.loss.value
+Fig6	a	statot: LSK loss	-0.1254177030809328	results/prep/E19_entrants/analysis.json	tools.statot.nominal.datasets.ctm_lsk.loss.value
+Fig6	a	statot: iEP loss	-0.03514632934230597	results/prep/E19_entrants/analysis.json	tools.statot.nominal.datasets.ctm_iep.loss.value
+Fig6	a	statot: CREST loss	-0.0523956166980438	results/prep/E19_entrants/analysis.json	tools.statot.nominal.datasets.crest.loss.value
+Fig6	a	statot: Cord blood loss	-0.2808706924188493	results/prep/E19_entrants/analysis.json	tools.statot.nominal.datasets.cordblood.loss.value
+Fig6	a	stemnet: loss, mean over guarded datasets (bar)	0.011837155444309105	results/prep/E19_entrants/analysis.json	tools.stemnet.nominal.across_six.K.mean
+Fig6	a	stemnet: loss, one-sided 95% upper (hatched)	0.5294660075298198	results/prep/E19_entrants/analysis.json	tools.stemnet.nominal.across_six.K.upper
+Fig6	a	stemnet: In vivo loss	-0.49448830319945586	results/prep/E19_entrants/analysis.json	tools.stemnet.nominal.datasets.invivo.loss.value
+Fig6	a	stemnet: Cytokine loss	-0.020315876293367823	results/prep/E19_entrants/analysis.json	tools.stemnet.nominal.datasets.cytokine.loss.value
+Fig6	a	stemnet: LSK loss	-0.01739631607849923	results/prep/E19_entrants/analysis.json	tools.stemnet.nominal.datasets.ctm_lsk.loss.value
+Fig6	a	stemnet: iEP loss	-0.10276454608707343	results/prep/E19_entrants/analysis.json	tools.stemnet.nominal.datasets.ctm_iep.loss.value
+Fig6	a	stemnet: CREST loss	-0.2039100319252043	results/prep/E19_entrants/analysis.json	tools.stemnet.nominal.datasets.crest.loss.value
+Fig6	a	stemnet: Cord blood loss	0.5795491173485593	results/prep/E19_entrants/analysis.json	tools.stemnet.nominal.datasets.cordblood.loss.value
+Fig6	a	rule limit 0.25	0.25	code/protocol_b.py	rule S
+Fig6	a	rule limit 0.5	0.5	code/protocol_b.py	rule S
+Fig6	a	rule limit 1.0	1.0	code/protocol_b.py	rule P
+Fig6	a	rule limit 0.02	0.02	code/protocol_b.py	rule K
+Fig6	b	design A, k=10, f=0.02, weight 0.5x: e_S mean	0.26337692105470684	results/prep/E19_failure_map/analysis.json	grid[0].e_S.mean
+Fig6	b	design A, k=10, f=0.02, weight 0.5x: rules S and P	False	results/prep/E19_failure_map/analysis.json	grid[0].pass_SP
+Fig6	b	design A, k=10, f=0.02, weight 1.0x: e_S mean	0.20288973032762225	results/prep/E19_failure_map/analysis.json	grid[1].e_S.mean
+Fig6	b	design A, k=10, f=0.02, weight 1.0x: rules S and P	True	results/prep/E19_failure_map/analysis.json	grid[1].pass_SP
+Fig6	b	design A, k=10, f=0.02, weight 1.5x: e_S mean	0.18041426945897693	results/prep/E19_failure_map/analysis.json	grid[2].e_S.mean
+Fig6	b	design A, k=10, f=0.02, weight 1.5x: rules S and P	True	results/prep/E19_failure_map/analysis.json	grid[2].pass_SP
+Fig6	b	design A, k=10, f=0.05, weight 0.5x: e_S mean	0.19569652900304108	results/prep/E19_failure_map/analysis.json	grid[3].e_S.mean
+Fig6	b	design A, k=10, f=0.05, weight 0.5x: rules S and P	True	results/prep/E19_failure_map/analysis.json	grid[3].pass_SP
+Fig6	b	design A, k=10, f=0.05, weight 1.0x: e_S mean	0.08343185812520683	results/prep/E19_failure_map/analysis.json	grid[4].e_S.mean
+Fig6	b	design A, k=10, f=0.05, weight 1.0x: rules S and P	True	results/prep/E19_failure_map/analysis.json	grid[4].pass_SP
+Fig6	b	design A, k=10, f=0.05, weight 1.5x: e_S mean	0.04987649439487276	results/prep/E19_failure_map/analysis.json	grid[5].e_S.mean
+Fig6	b	design A, k=10, f=0.05, weight 1.5x: rules S and P	True	results/prep/E19_failure_map/analysis.json	grid[5].pass_SP
+Fig6	b	design A, k=10, f=0.1, weight 0.5x: e_S mean	0.16182363974151423	results/prep/E19_failure_map/analysis.json	grid[6].e_S.mean
+Fig6	b	design A, k=10, f=0.1, weight 0.5x: rules S and P	True	results/prep/E19_failure_map/analysis.json	grid[6].pass_SP
+Fig6	b	design A, k=10, f=0.1, weight 1.0x: e_S mean	0.05130809573226299	results/prep/E19_failure_map/analysis.json	grid[7].e_S.mean
+Fig6	b	design A, k=10, f=0.1, weight 1.0x: rules S and P	True	results/prep/E19_failure_map/analysis.json	grid[7].pass_SP
+Fig6	b	design A, k=10, f=0.1, weight 1.5x: e_S mean	0.009595208449680587	results/prep/E19_failure_map/analysis.json	grid[8].e_S.mean
+Fig6	b	design A, k=10, f=0.1, weight 1.5x: rules S and P	True	results/prep/E19_failure_map/analysis.json	grid[8].pass_SP
+Fig6	b	design A, k=10, f=0.2, weight 0.5x: e_S mean	0.175252004552606	results/prep/E19_failure_map/analysis.json	grid[9].e_S.mean
+Fig6	b	design A, k=10, f=0.2, weight 0.5x: rules S and P	True	results/prep/E19_failure_map/analysis.json	grid[9].pass_SP
+Fig6	b	design A, k=10, f=0.2, weight 1.0x: e_S mean	0.01282494803676595	results/prep/E19_failure_map/analysis.json	grid[10].e_S.mean
+Fig6	b	design A, k=10, f=0.2, weight 1.0x: rules S and P	True	results/prep/E19_failure_map/analysis.json	grid[10].pass_SP
+Fig6	b	design A, k=10, f=0.2, weight 1.5x: e_S mean	-0.006842070486136782	results/prep/E19_failure_map/analysis.json	grid[11].e_S.mean
+Fig6	b	design A, k=10, f=0.2, weight 1.5x: rules S and P	True	results/prep/E19_failure_map/analysis.json	grid[11].pass_SP
+Fig6	b	design A, k=10, f=0.5, weight 0.5x: e_S mean	1.0	results/prep/E19_failure_map/analysis.json	grid[12].e_S.mean
+Fig6	b	design A, k=10, f=0.5, weight 0.5x: rules S and P	False	results/prep/E19_failure_map/analysis.json	grid[12].pass_SP
+Fig6	b	design A, k=10, f=0.5, weight 1.0x: e_S mean	-0.02462443418918201	results/prep/E19_failure_map/analysis.json	grid[13].e_S.mean
+Fig6	b	design A, k=10, f=0.5, weight 1.0x: rules S and P	True	results/prep/E19_failure_map/analysis.json	grid[13].pass_SP
+Fig6	b	design A, k=10, f=0.5, weight 1.5x: e_S mean	0.10352441613456528	results/prep/E19_failure_map/analysis.json	grid[14].e_S.mean
+Fig6	b	design A, k=10, f=0.5, weight 1.5x: rules S and P	True	results/prep/E19_failure_map/analysis.json	grid[14].pass_SP
+Fig6	b	design A, k=15, f=0.02, weight 0.5x: e_S mean	0.22111562694271156	results/prep/E19_failure_map/analysis.json	grid[15].e_S.mean
+Fig6	b	design A, k=15, f=0.02, weight 0.5x: rules S and P	True	results/prep/E19_failure_map/analysis.json	grid[15].pass_SP
+Fig6	b	design A, k=15, f=0.02, weight 1.0x: e_S mean	0.15159576622606608	results/prep/E19_failure_map/analysis.json	grid[16].e_S.mean
+Fig6	b	design A, k=15, f=0.02, weight 1.0x: rules S and P	True	results/prep/E19_failure_map/analysis.json	grid[16].pass_SP
+Fig6	b	design A, k=15, f=0.02, weight 1.5x: e_S mean	0.1260975635864555	results/prep/E19_failure_map/analysis.json	grid[17].e_S.mean
+Fig6	b	design A, k=15, f=0.02, weight 1.5x: rules S and P	True	results/prep/E19_failure_map/analysis.json	grid[17].pass_SP
+Fig6	b	design A, k=15, f=0.05, weight 0.5x: e_S mean	0.15158346412398543	results/prep/E19_failure_map/analysis.json	grid[18].e_S.mean
+Fig6	b	design A, k=15, f=0.05, weight 0.5x: rules S and P	True	results/prep/E19_failure_map/analysis.json	grid[18].pass_SP
+Fig6	b	design A, k=15, f=0.05, weight 1.0x: e_S mean	0.06174630247944372	results/prep/E19_failure_map/analysis.json	grid[19].e_S.mean
+Fig6	b	design A, k=15, f=0.05, weight 1.0x: rules S and P	True	results/prep/E19_failure_map/analysis.json	grid[19].pass_SP
+Fig6	b	design A, k=15, f=0.05, weight 1.5x: e_S mean	0.027900726447699892	results/prep/E19_failure_map/analysis.json	grid[20].e_S.mean
+Fig6	b	design A, k=15, f=0.05, weight 1.5x: rules S and P	True	results/prep/E19_failure_map/analysis.json	grid[20].pass_SP
+Fig6	b	design A, k=15, f=0.1, weight 0.5x: e_S mean	0.1309956509899804	results/prep/E19_failure_map/analysis.json	grid[21].e_S.mean
+Fig6	b	design A, k=15, f=0.1, weight 0.5x: rules S and P	True	results/prep/E19_failure_map/analysis.json	grid[21].pass_SP
+Fig6	b	design A, k=15, f=0.1, weight 1.0x: e_S mean	0.02680146508870653	results/prep/E19_failure_map/analysis.json	grid[22].e_S.mean
+Fig6	b	design A, k=15, f=0.1, weight 1.0x: rules S and P	True	results/prep/E19_failure_map/analysis.json	grid[22].pass_SP
+Fig6	b	design A, k=15, f=0.1, weight 1.5x: e_S mean	0.004682080331744757	results/prep/E19_failure_map/analysis.json	grid[23].e_S.mean
+Fig6	b	design A, k=15, f=0.1, weight 1.5x: rules S and P	True	results/prep/E19_failure_map/analysis.json	grid[23].pass_SP
+Fig6	b	design A, k=15, f=0.2, weight 0.5x: e_S mean	0.16501321327252905	results/prep/E19_failure_map/analysis.json	grid[24].e_S.mean
+Fig6	b	design A, k=15, f=0.2, weight 0.5x: rules S and P	True	results/prep/E19_failure_map/analysis.json	grid[24].pass_SP
+Fig6	b	design A, k=15, f=0.2, weight 1.0x: e_S mean	-0.0012918539745514616	results/prep/E19_failure_map/analysis.json	grid[25].e_S.mean
+Fig6	b	design A, k=15, f=0.2, weight 1.0x: rules S and P	True	results/prep/E19_failure_map/analysis.json	grid[25].pass_SP
+Fig6	b	design A, k=15, f=0.2, weight 1.5x: e_S mean	-0.00034754275455455057	results/prep/E19_failure_map/analysis.json	grid[26].e_S.mean
+Fig6	b	design A, k=15, f=0.2, weight 1.5x: rules S and P	True	results/prep/E19_failure_map/analysis.json	grid[26].pass_SP
+Fig6	b	design A, k=15, f=0.5, weight 0.5x: e_S mean	1.0	results/prep/E19_failure_map/analysis.json	grid[27].e_S.mean
+Fig6	b	design A, k=15, f=0.5, weight 0.5x: rules S and P	False	results/prep/E19_failure_map/analysis.json	grid[27].pass_SP
+Fig6	b	design A, k=15, f=0.5, weight 1.0x: e_S mean	-0.029263652442115116	results/prep/E19_failure_map/analysis.json	grid[28].e_S.mean
+Fig6	b	design A, k=15, f=0.5, weight 1.0x: rules S and P	True	results/prep/E19_failure_map/analysis.json	grid[28].pass_SP
+Fig6	b	design A, k=15, f=0.5, weight 1.5x: e_S mean	0.14925612598375032	results/prep/E19_failure_map/analysis.json	grid[29].e_S.mean
+Fig6	b	design A, k=15, f=0.5, weight 1.5x: rules S and P	True	results/prep/E19_failure_map/analysis.json	grid[29].pass_SP
+Fig6	b	design A, k=30, f=0.02, weight 0.5x: e_S mean	0.1678283583525258	results/prep/E19_failure_map/analysis.json	grid[30].e_S.mean
+Fig6	b	design A, k=30, f=0.02, weight 0.5x: rules S and P	True	results/prep/E19_failure_map/analysis.json	grid[30].pass_SP
+Fig6	b	design A, k=30, f=0.02, weight 1.0x: e_S mean	0.09255267347291864	results/prep/E19_failure_map/analysis.json	grid[31].e_S.mean
+Fig6	b	design A, k=30, f=0.02, weight 1.0x: rules S and P	True	results/prep/E19_failure_map/analysis.json	grid[31].pass_SP
+Fig6	b	design A, k=30, f=0.02, weight 1.5x: e_S mean	0.06435767081185667	results/prep/E19_failure_map/analysis.json	grid[32].e_S.mean
+Fig6	b	design A, k=30, f=0.02, weight 1.5x: rules S and P	True	results/prep/E19_failure_map/analysis.json	grid[32].pass_SP
+Fig6	b	design A, k=30, f=0.05, weight 0.5x: e_S mean	0.10538234523012793	results/prep/E19_failure_map/analysis.json	grid[33].e_S.mean
+Fig6	b	design A, k=30, f=0.05, weight 0.5x: rules S and P	True	results/prep/E19_failure_map/analysis.json	grid[33].pass_SP
+Fig6	b	design A, k=30, f=0.05, weight 1.0x: e_S mean	0.031656109277780294	results/prep/E19_failure_map/analysis.json	grid[34].e_S.mean
+Fig6	b	design A, k=30, f=0.05, weight 1.0x: rules S and P	True	results/prep/E19_failure_map/analysis.json	grid[34].pass_SP
+Fig6	b	design A, k=30, f=0.05, weight 1.5x: e_S mean	0.01185974124088945	results/prep/E19_failure_map/analysis.json	grid[35].e_S.mean
+Fig6	b	design A, k=30, f=0.05, weight 1.5x: rules S and P	True	results/prep/E19_failure_map/analysis.json	grid[35].pass_SP
+Fig6	b	design A, k=30, f=0.1, weight 0.5x: e_S mean	0.10446051924255322	results/prep/E19_failure_map/analysis.json	grid[36].e_S.mean
+Fig6	b	design A, k=30, f=0.1, weight 0.5x: rules S and P	True	results/prep/E19_failure_map/analysis.json	grid[36].pass_SP
+Fig6	b	design A, k=30, f=0.1, weight 1.0x: e_S mean	0.005021239810047448	results/prep/E19_failure_map/analysis.json	grid[37].e_S.mean
+Fig6	b	design A, k=30, f=0.1, weight 1.0x: rules S and P	True	results/prep/E19_failure_map/analysis.json	grid[37].pass_SP
+Fig6	b	design A, k=30, f=0.1, weight 1.5x: e_S mean	-0.002217162162458802	results/prep/E19_failure_map/analysis.json	grid[38].e_S.mean
+Fig6	b	design A, k=30, f=0.1, weight 1.5x: rules S and P	True	results/prep/E19_failure_map/analysis.json	grid[38].pass_SP
+Fig6	b	design A, k=30, f=0.2, weight 0.5x: e_S mean	0.1541757254847361	results/prep/E19_failure_map/analysis.json	grid[39].e_S.mean
+Fig6	b	design A, k=30, f=0.2, weight 0.5x: rules S and P	True	results/prep/E19_failure_map/analysis.json	grid[39].pass_SP
+Fig6	b	design A, k=30, f=0.2, weight 1.0x: e_S mean	-0.008904396649834306	results/prep/E19_failure_map/analysis.json	grid[40].e_S.mean
+Fig6	b	design A, k=30, f=0.2, weight 1.0x: rules S and P	True	results/prep/E19_failure_map/analysis.json	grid[40].pass_SP
+Fig6	b	design A, k=30, f=0.2, weight 1.5x: e_S mean	0.014713747910542474	results/prep/E19_failure_map/analysis.json	grid[41].e_S.mean
+Fig6	b	design A, k=30, f=0.2, weight 1.5x: rules S and P	True	results/prep/E19_failure_map/analysis.json	grid[41].pass_SP
+Fig6	b	design A, k=30, f=0.5, weight 0.5x: e_S mean	1.0	results/prep/E19_failure_map/analysis.json	grid[42].e_S.mean
+Fig6	b	design A, k=30, f=0.5, weight 0.5x: rules S and P	False	results/prep/E19_failure_map/analysis.json	grid[42].pass_SP
+Fig6	b	design A, k=30, f=0.5, weight 1.0x: e_S mean	-0.032483819938049614	results/prep/E19_failure_map/analysis.json	grid[43].e_S.mean
+Fig6	b	design A, k=30, f=0.5, weight 1.0x: rules S and P	True	results/prep/E19_failure_map/analysis.json	grid[43].pass_SP
+Fig6	b	design A, k=30, f=0.5, weight 1.5x: e_S mean	0.20464166138165277	results/prep/E19_failure_map/analysis.json	grid[44].e_S.mean
+Fig6	b	design A, k=30, f=0.5, weight 1.5x: rules S and P	True	results/prep/E19_failure_map/analysis.json	grid[44].pass_SP
+Fig6	b	design A: settings where rules S and P held	41	results/prep/E19_failure_map/analysis.json	grid[*].pass_SP
+Fig6	b	design O, k=10, f=0.02, weight 0.5x: e_S mean	0.7236626780541929	results/prep/E19_failure_map/analysis.json	grid[45].e_S.mean
+Fig6	b	design O, k=10, f=0.02, weight 0.5x: rules S and P	False	results/prep/E19_failure_map/analysis.json	grid[45].pass_SP
+Fig6	b	design O, k=10, f=0.02, weight 1.0x: e_S mean	0.5977158039365964	results/prep/E19_failure_map/analysis.json	grid[46].e_S.mean
+Fig6	b	design O, k=10, f=0.02, weight 1.0x: rules S and P	False	results/prep/E19_failure_map/analysis.json	grid[46].pass_SP
+Fig6	b	design O, k=10, f=0.02, weight 1.5x: e_S mean	0.5479715477868788	results/prep/E19_failure_map/analysis.json	grid[47].e_S.mean
+Fig6	b	design O, k=10, f=0.02, weight 1.5x: rules S and P	False	results/prep/E19_failure_map/analysis.json	grid[47].pass_SP
+Fig6	b	design O, k=10, f=0.05, weight 0.5x: e_S mean	0.9093337567791121	results/prep/E19_failure_map/analysis.json	grid[48].e_S.mean
+Fig6	b	design O, k=10, f=0.05, weight 0.5x: rules S and P	False	results/prep/E19_failure_map/analysis.json	grid[48].pass_SP
+Fig6	b	design O, k=10, f=0.05, weight 1.0x: e_S mean	0.7016764192448494	results/prep/E19_failure_map/analysis.json	grid[49].e_S.mean
+Fig6	b	design O, k=10, f=0.05, weight 1.0x: rules S and P	False	results/prep/E19_failure_map/analysis.json	grid[49].pass_SP
+Fig6	b	design O, k=10, f=0.05, weight 1.5x: e_S mean	0.6345321959137997	results/prep/E19_failure_map/analysis.json	grid[50].e_S.mean
+Fig6	b	design O, k=10, f=0.05, weight 1.5x: rules S and P	False	results/prep/E19_failure_map/analysis.json	grid[50].pass_SP
+Fig6	b	design O, k=10, f=0.1, weight 0.5x: e_S mean	0.5001950096036022	results/prep/E19_failure_map/analysis.json	grid[51].e_S.mean
+Fig6	b	design O, k=10, f=0.1, weight 0.5x: rules S and P	False	results/prep/E19_failure_map/analysis.json	grid[51].pass_SP
+Fig6	b	design O, k=10, f=0.1, weight 1.0x: e_S mean	0.9930174648291967	results/prep/E19_failure_map/analysis.json	grid[52].e_S.mean
+Fig6	b	design O, k=10, f=0.1, weight 1.0x: rules S and P	False	results/prep/E19_failure_map/analysis.json	grid[52].pass_SP
+Fig6	b	design O, k=10, f=0.1, weight 1.5x: e_S mean	0.868578422157117	results/prep/E19_failure_map/analysis.json	grid[53].e_S.mean
+Fig6	b	design O, k=10, f=0.1, weight 1.5x: rules S and P	False	results/prep/E19_failure_map/analysis.json	grid[53].pass_SP
+Fig6	b	design O, k=10, f=0.2, weight 0.5x: e_S mean	0.2970160951729265	results/prep/E19_failure_map/analysis.json	grid[54].e_S.mean
+Fig6	b	design O, k=10, f=0.2, weight 0.5x: rules S and P	False	results/prep/E19_failure_map/analysis.json	grid[54].pass_SP
+Fig6	b	design O, k=10, f=0.2, weight 1.0x: e_S mean	0.21549152560502577	results/prep/E19_failure_map/analysis.json	grid[55].e_S.mean
+Fig6	b	design O, k=10, f=0.2, weight 1.0x: rules S and P	True	results/prep/E19_failure_map/analysis.json	grid[55].pass_SP
+Fig6	b	design O, k=10, f=0.2, weight 1.5x: e_S mean	0.027236195073312836	results/prep/E19_failure_map/analysis.json	grid[56].e_S.mean
+Fig6	b	design O, k=10, f=0.2, weight 1.5x: rules S and P	True	results/prep/E19_failure_map/analysis.json	grid[56].pass_SP
+Fig6	b	design O, k=10, f=0.5, weight 0.5x: e_S mean	1.0	results/prep/E19_failure_map/analysis.json	grid[57].e_S.mean
+Fig6	b	design O, k=10, f=0.5, weight 0.5x: rules S and P	False	results/prep/E19_failure_map/analysis.json	grid[57].pass_SP
+Fig6	b	design O, k=10, f=0.5, weight 1.0x: e_S mean	-0.0005026823412973187	results/prep/E19_failure_map/analysis.json	grid[58].e_S.mean
+Fig6	b	design O, k=10, f=0.5, weight 1.0x: rules S and P	True	results/prep/E19_failure_map/analysis.json	grid[58].pass_SP
+Fig6	b	design O, k=10, f=0.5, weight 1.5x: e_S mean	0.12767789270637322	results/prep/E19_failure_map/analysis.json	grid[59].e_S.mean
+Fig6	b	design O, k=10, f=0.5, weight 1.5x: rules S and P	True	results/prep/E19_failure_map/analysis.json	grid[59].pass_SP
+Fig6	b	design O, k=15, f=0.02, weight 0.5x: e_S mean	0.6736656355249526	results/prep/E19_failure_map/analysis.json	grid[60].e_S.mean
+Fig6	b	design O, k=15, f=0.02, weight 0.5x: rules S and P	False	results/prep/E19_failure_map/analysis.json	grid[60].pass_SP
+Fig6	b	design O, k=15, f=0.02, weight 1.0x: e_S mean	0.5219663114259157	results/prep/E19_failure_map/analysis.json	grid[61].e_S.mean
+Fig6	b	design O, k=15, f=0.02, weight 1.0x: rules S and P	False	results/prep/E19_failure_map/analysis.json	grid[61].pass_SP
+Fig6	b	design O, k=15, f=0.02, weight 1.5x: e_S mean	0.47121803249936284	results/prep/E19_failure_map/analysis.json	grid[62].e_S.mean
+Fig6	b	design O, k=15, f=0.02, weight 1.5x: rules S and P	False	results/prep/E19_failure_map/analysis.json	grid[62].pass_SP
+Fig6	b	design O, k=15, f=0.05, weight 0.5x: e_S mean	0.47592139683633167	results/prep/E19_failure_map/analysis.json	grid[63].e_S.mean
+Fig6	b	design O, k=15, f=0.05, weight 0.5x: rules S and P	False	results/prep/E19_failure_map/analysis.json	grid[63].pass_SP
+Fig6	b	design O, k=15, f=0.05, weight 1.0x: e_S mean	0.7879052683109455	results/prep/E19_failure_map/analysis.json	grid[64].e_S.mean
+Fig6	b	design O, k=15, f=0.05, weight 1.0x: rules S and P	False	results/prep/E19_failure_map/analysis.json	grid[64].pass_SP
+Fig6	b	design O, k=15, f=0.05, weight 1.5x: e_S mean	0.6960448889752442	results/prep/E19_failure_map/analysis.json	grid[65].e_S.mean
+Fig6	b	design O, k=15, f=0.05, weight 1.5x: rules S and P	False	results/prep/E19_failure_map/analysis.json	grid[65].pass_SP
+Fig6	b	design O, k=15, f=0.1, weight 0.5x: e_S mean	0.31550991507594506	results/prep/E19_failure_map/analysis.json	grid[66].e_S.mean
+Fig6	b	design O, k=15, f=0.1, weight 0.5x: rules S and P	False	results/prep/E19_failure_map/analysis.json	grid[66].pass_SP
+Fig6	b	design O, k=15, f=0.1, weight 1.0x: e_S mean	0.15520586027537725	results/prep/E19_failure_map/analysis.json	grid[67].e_S.mean
+Fig6	b	design O, k=15, f=0.1, weight 1.0x: rules S and P	True	results/prep/E19_failure_map/analysis.json	grid[67].pass_SP
+Fig6	b	design O, k=15, f=0.1, weight 1.5x: e_S mean	0.9837302789840365	results/prep/E19_failure_map/analysis.json	grid[68].e_S.mean
+Fig6	b	design O, k=15, f=0.1, weight 1.5x: rules S and P	False	results/prep/E19_failure_map/analysis.json	grid[68].pass_SP
+Fig6	b	design O, k=15, f=0.2, weight 0.5x: e_S mean	0.27580734374979665	results/prep/E19_failure_map/analysis.json	grid[69].e_S.mean
+Fig6	b	design O, k=15, f=0.2, weight 0.5x: rules S and P	False	results/prep/E19_failure_map/analysis.json	grid[69].pass_SP
+Fig6	b	design O, k=15, f=0.2, weight 1.0x: e_S mean	0.05189248463117426	results/prep/E19_failure_map/analysis.json	grid[70].e_S.mean
+Fig6	b	design O, k=15, f=0.2, weight 1.0x: rules S and P	True	results/prep/E19_failure_map/analysis.json	grid[70].pass_SP
+Fig6	b	design O, k=15, f=0.2, weight 1.5x: e_S mean	0.11237781659365435	results/prep/E19_failure_map/analysis.json	grid[71].e_S.mean
+Fig6	b	design O, k=15, f=0.2, weight 1.5x: rules S and P	True	results/prep/E19_failure_map/analysis.json	grid[71].pass_SP
+Fig6	b	design O, k=15, f=0.5, weight 0.5x: e_S mean	1.0	results/prep/E19_failure_map/analysis.json	grid[72].e_S.mean
+Fig6	b	design O, k=15, f=0.5, weight 0.5x: rules S and P	False	results/prep/E19_failure_map/analysis.json	grid[72].pass_SP
+Fig6	b	design O, k=15, f=0.5, weight 1.0x: e_S mean	0.009448139129797337	results/prep/E19_failure_map/analysis.json	grid[73].e_S.mean
+Fig6	b	design O, k=15, f=0.5, weight 1.0x: rules S and P	True	results/prep/E19_failure_map/analysis.json	grid[73].pass_SP
+Fig6	b	design O, k=15, f=0.5, weight 1.5x: e_S mean	0.3303720560273594	results/prep/E19_failure_map/analysis.json	grid[74].e_S.mean
+Fig6	b	design O, k=15, f=0.5, weight 1.5x: rules S and P	False	results/prep/E19_failure_map/analysis.json	grid[74].pass_SP
+Fig6	b	design O, k=30, f=0.02, weight 0.5x: e_S mean	0.37363496831145987	results/prep/E19_failure_map/analysis.json	grid[75].e_S.mean
+Fig6	b	design O, k=30, f=0.02, weight 0.5x: rules S and P	False	results/prep/E19_failure_map/analysis.json	grid[75].pass_SP
+Fig6	b	design O, k=30, f=0.02, weight 1.0x: e_S mean	0.4217251606412189	results/prep/E19_failure_map/analysis.json	grid[76].e_S.mean
+Fig6	b	design O, k=30, f=0.02, weight 1.0x: rules S and P	False	results/prep/E19_failure_map/analysis.json	grid[76].pass_SP
+Fig6	b	design O, k=30, f=0.02, weight 1.5x: e_S mean	0.35479185739504365	results/prep/E19_failure_map/analysis.json	grid[77].e_S.mean
+Fig6	b	design O, k=30, f=0.02, weight 1.5x: rules S and P	False	results/prep/E19_failure_map/analysis.json	grid[77].pass_SP
+Fig6	b	design O, k=30, f=0.05, weight 0.5x: e_S mean	0.28012596278003776	results/prep/E19_failure_map/analysis.json	grid[78].e_S.mean
+Fig6	b	design O, k=30, f=0.05, weight 0.5x: rules S and P	False	results/prep/E19_failure_map/analysis.json	grid[78].pass_SP
+Fig6	b	design O, k=30, f=0.05, weight 1.0x: e_S mean	0.19830317438661188	results/prep/E19_failure_map/analysis.json	grid[79].e_S.mean
+Fig6	b	design O, k=30, f=0.05, weight 1.0x: rules S and P	True	results/prep/E19_failure_map/analysis.json	grid[79].pass_SP
+Fig6	b	design O, k=30, f=0.05, weight 1.5x: e_S mean	0.8326951316794273	results/prep/E19_failure_map/analysis.json	grid[80].e_S.mean
+Fig6	b	design O, k=30, f=0.05, weight 1.5x: rules S and P	False	results/prep/E19_failure_map/analysis.json	grid[80].pass_SP
+Fig6	b	design O, k=30, f=0.1, weight 0.5x: e_S mean	0.23668202755326143	results/prep/E19_failure_map/analysis.json	grid[81].e_S.mean
+Fig6	b	design O, k=30, f=0.1, weight 0.5x: rules S and P	True	results/prep/E19_failure_map/analysis.json	grid[81].pass_SP
+Fig6	b	design O, k=30, f=0.1, weight 1.0x: e_S mean	0.07086505776480197	results/prep/E19_failure_map/analysis.json	grid[82].e_S.mean
+Fig6	b	design O, k=30, f=0.1, weight 1.0x: rules S and P	True	results/prep/E19_failure_map/analysis.json	grid[82].pass_SP
+Fig6	b	design O, k=30, f=0.1, weight 1.5x: e_S mean	0.1595746100943735	results/prep/E19_failure_map/analysis.json	grid[83].e_S.mean
+Fig6	b	design O, k=30, f=0.1, weight 1.5x: rules S and P	True	results/prep/E19_failure_map/analysis.json	grid[83].pass_SP
+Fig6	b	design O, k=30, f=0.2, weight 0.5x: e_S mean	0.2689600300033907	results/prep/E19_failure_map/analysis.json	grid[84].e_S.mean
+Fig6	b	design O, k=30, f=0.2, weight 0.5x: rules S and P	False	results/prep/E19_failure_map/analysis.json	grid[84].pass_SP
+Fig6	b	design O, k=30, f=0.2, weight 1.0x: e_S mean	0.005790706485238389	results/prep/E19_failure_map/analysis.json	grid[85].e_S.mean
+Fig6	b	design O, k=30, f=0.2, weight 1.0x: rules S and P	True	results/prep/E19_failure_map/analysis.json	grid[85].pass_SP
+Fig6	b	design O, k=30, f=0.2, weight 1.5x: e_S mean	0.04429325627150607	results/prep/E19_failure_map/analysis.json	grid[86].e_S.mean
+Fig6	b	design O, k=30, f=0.2, weight 1.5x: rules S and P	True	results/prep/E19_failure_map/analysis.json	grid[86].pass_SP
+Fig6	b	design O, k=30, f=0.5, weight 0.5x: e_S mean	1.0	results/prep/E19_failure_map/analysis.json	grid[87].e_S.mean
+Fig6	b	design O, k=30, f=0.5, weight 0.5x: rules S and P	False	results/prep/E19_failure_map/analysis.json	grid[87].pass_SP
+Fig6	b	design O, k=30, f=0.5, weight 1.0x: e_S mean	-0.0010592192447013576	results/prep/E19_failure_map/analysis.json	grid[88].e_S.mean
+Fig6	b	design O, k=30, f=0.5, weight 1.0x: rules S and P	True	results/prep/E19_failure_map/analysis.json	grid[88].pass_SP
+Fig6	b	design O, k=30, f=0.5, weight 1.5x: e_S mean	0.4122498085620755	results/prep/E19_failure_map/analysis.json	grid[89].e_S.mean
+Fig6	b	design O, k=30, f=0.5, weight 1.5x: rules S and P	False	results/prep/E19_failure_map/analysis.json	grid[89].pass_SP
+Fig6	b	design O: settings where rules S and P held	15	results/prep/E19_failure_map/analysis.json	grid[*].pass_SP
+Fig6	c	rule limit 0.25 (mean)	0.25	code/protocol_b.py	rule S
+Fig6	c	k=10: f where 1/f = k - 1	0.1111111111111111	code/test_b.py	weighted_lists: a list ends where the summed weight reaches k - 1
+Fig6	c	E21 k=10, f=0.02, L: e_S mean of 20	0.20288973032762225	results/prep/E21/analysis.json	sim_grid[0].e_S.mean
+Fig6	c	E21 k=10, f=0.05, L: e_S mean of 20	0.08343185812520683	results/prep/E21/analysis.json	sim_grid[4].e_S.mean
+Fig6	c	E21 k=10, f=0.1, L: e_S mean of 20	0.05130809573226299	results/prep/E21/analysis.json	sim_grid[8].e_S.mean
+Fig6	c	E21 k=10, f=0.2, L: e_S mean of 20	0.012824948036765971	results/prep/E21/analysis.json	sim_grid[12].e_S.mean
+Fig6	c	E21 k=10, f=0.02, M5: e_S mean of 20	0.1505050293202765	results/prep/E21/analysis.json	sim_grid[2].e_S.mean
+Fig6	c	E21 k=10, f=0.05, M5: e_S mean of 20	0.048149515946016304	results/prep/E21/analysis.json	sim_grid[6].e_S.mean
+Fig6	c	E21 k=10, f=0.1, M5: e_S mean of 20	0.015544222877846844	results/prep/E21/analysis.json	sim_grid[10].e_S.mean
+Fig6	c	E21 k=10, f=0.2, M5: e_S mean of 20	0.0009312202016431971	results/prep/E21/analysis.json	sim_grid[14].e_S.mean
+Fig6	c	E21 k=10, f=0.02, F: e_S mean of 20	0.3085425382320103	results/prep/E21/analysis.json	sim_grid[1].e_S.mean
+Fig6	c	E21 k=10, f=0.05, F: e_S mean of 20	0.20125309707855688	results/prep/E21/analysis.json	sim_grid[5].e_S.mean
+Fig6	c	E21 k=10, f=0.1, F: e_S mean of 20	0.17335236444002927	results/prep/E21/analysis.json	sim_grid[9].e_S.mean
+Fig6	c	E21 k=10, f=0.2, F: e_S mean of 20	0.07681626955722862	results/prep/E21/analysis.json	sim_grid[13].e_S.mean
+Fig6	c	E21 k=10, f=0.02, U: e_S mean of 20	0.1145909510282382	results/prep/E21/analysis.json	sim_grid[3].e_S.mean
+Fig6	c	E21 k=10, f=0.05, U: e_S mean of 20	0.03944786104690856	results/prep/E21/analysis.json	sim_grid[7].e_S.mean
+Fig6	c	E21 k=10, f=0.1, U: e_S mean of 20	0.04405413748421445	results/prep/E21/analysis.json	sim_grid[11].e_S.mean
+Fig6	c	E21 k=10, f=0.2, U: e_S mean of 20	0.11076039721239042	results/prep/E21/analysis.json	sim_grid[15].e_S.mean
+Fig6	c	rule limit 0.25 (mean)	0.25	code/protocol_b.py	rule S
+Fig6	c	k=15: f where 1/f = k - 1	0.07142857142857142	code/test_b.py	weighted_lists: a list ends where the summed weight reaches k - 1
+Fig6	c	E21 k=15, f=0.02, L: e_S mean of 20	0.15159576622606608	results/prep/E21/analysis.json	sim_grid[16].e_S.mean
+Fig6	c	E21 k=15, f=0.05, L: e_S mean of 20	0.061746302479443724	results/prep/E21/analysis.json	sim_grid[20].e_S.mean
+Fig6	c	E21 k=15, f=0.1, L: e_S mean of 20	0.02680146508870655	results/prep/E21/analysis.json	sim_grid[24].e_S.mean
+Fig6	c	E21 k=15, f=0.2, L: e_S mean of 20	-0.001291853974551451	results/prep/E21/analysis.json	sim_grid[28].e_S.mean
+Fig6	c	E21 k=15, f=0.02, M5: e_S mean of 20	0.12131285248422656	results/prep/E21/analysis.json	sim_grid[18].e_S.mean
+Fig6	c	E21 k=15, f=0.05, M5: e_S mean of 20	0.03968217159113048	results/prep/E21/analysis.json	sim_grid[22].e_S.mean
+Fig6	c	E21 k=15, f=0.1, M5: e_S mean of 20	0.021339087056061436	results/prep/E21/analysis.json	sim_grid[26].e_S.mean
+Fig6	c	E21 k=15, f=0.2, M5: e_S mean of 20	-0.002788068799416332	results/prep/E21/analysis.json	sim_grid[30].e_S.mean
+Fig6	c	E21 k=15, f=0.02, F: e_S mean of 20	0.25864617365857995	results/prep/E21/analysis.json	sim_grid[17].e_S.mean
+Fig6	c	E21 k=15, f=0.05, F: e_S mean of 20	0.1736451623030853	results/prep/E21/analysis.json	sim_grid[21].e_S.mean
+Fig6	c	E21 k=15, f=0.1, F: e_S mean of 20	0.09301409956204972	results/prep/E21/analysis.json	sim_grid[25].e_S.mean
+Fig6	c	E21 k=15, f=0.2, F: e_S mean of 20	0.029775440505927377	results/prep/E21/analysis.json	sim_grid[29].e_S.mean
+Fig6	c	E21 k=15, f=0.02, U: e_S mean of 20	0.08104762514174843	results/prep/E21/analysis.json	sim_grid[19].e_S.mean
+Fig6	c	E21 k=15, f=0.05, U: e_S mean of 20	0.04580276107016538	results/prep/E21/analysis.json	sim_grid[23].e_S.mean
+Fig6	c	E21 k=15, f=0.1, U: e_S mean of 20	0.07551063526123375	results/prep/E21/analysis.json	sim_grid[27].e_S.mean
+Fig6	c	E21 k=15, f=0.2, U: e_S mean of 20	0.17032047293800168	results/prep/E21/analysis.json	sim_grid[31].e_S.mean
+Fig6	c	rule limit 0.25 (mean)	0.25	code/protocol_b.py	rule S
+Fig6	c	k=30: f where 1/f = k - 1	0.034482758620689655	code/test_b.py	weighted_lists: a list ends where the summed weight reaches k - 1
+Fig6	c	E21 k=30, f=0.02, L: e_S mean of 20	0.09255267347291864	results/prep/E21/analysis.json	sim_grid[32].e_S.mean
+Fig6	c	E21 k=30, f=0.05, L: e_S mean of 20	0.031656109277780294	results/prep/E21/analysis.json	sim_grid[36].e_S.mean
+Fig6	c	E21 k=30, f=0.1, L: e_S mean of 20	0.005021239810047441	results/prep/E21/analysis.json	sim_grid[40].e_S.mean
+Fig6	c	E21 k=30, f=0.2, L: e_S mean of 20	-0.008904396649834318	results/prep/E21/analysis.json	sim_grid[44].e_S.mean
+Fig6	c	E21 k=30, f=0.02, M5: e_S mean of 20	0.08434576792019147	results/prep/E21/analysis.json	sim_grid[34].e_S.mean
+Fig6	c	E21 k=30, f=0.05, M5: e_S mean of 20	0.029995869633984422	results/prep/E21/analysis.json	sim_grid[38].e_S.mean
+Fig6	c	E21 k=30, f=0.1, M5: e_S mean of 20	0.004756686569690886	results/prep/E21/analysis.json	sim_grid[42].e_S.mean
+Fig6	c	E21 k=30, f=0.2, M5: e_S mean of 20	-0.008904396649834318	results/prep/E21/analysis.json	sim_grid[46].e_S.mean
+Fig6	c	E21 k=30, f=0.02, F: e_S mean of 20	0.1917669252326218	results/prep/E21/analysis.json	sim_grid[33].e_S.mean
+Fig6	c	E21 k=30, f=0.05, F: e_S mean of 20	0.09125103783837833	results/prep/E21/analysis.json	sim_grid[37].e_S.mean
+Fig6	c	E21 k=30, f=0.1, F: e_S mean of 20	0.03026957489992026	results/prep/E21/analysis.json	sim_grid[41].e_S.mean
+Fig6	c	E21 k=30, f=0.2, F: e_S mean of 20	0.0008937321774733468	results/prep/E21/analysis.json	sim_grid[45].e_S.mean
+Fig6	c	E21 k=30, f=0.02, U: e_S mean of 20	0.06195678130099865	results/prep/E21/analysis.json	sim_grid[35].e_S.mean
+Fig6	c	E21 k=30, f=0.05, U: e_S mean of 20	0.0970907832097748	results/prep/E21/analysis.json	sim_grid[39].e_S.mean
+Fig6	c	E21 k=30, f=0.1, U: e_S mean of 20	0.1678616774651523	results/prep/E21/analysis.json	sim_grid[43].e_S.mean
+Fig6	c	E21 k=30, f=0.2, U: e_S mean of 20	0.2807831431732051	results/prep/E21/analysis.json	sim_grid[47].e_S.mean

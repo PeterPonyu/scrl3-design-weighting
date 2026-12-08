@@ -1,0 +1,188 @@
+figure	panel	label	value	file	json_path
+FigS4	a	cordblood nominal: S at 12,000 cells	0.047032945251332337	results/prep/E18/analysis.json	settings.nominal.common_fates.datasets.cordblood.vs_12k.12k_e_S
+FigS4	a	cordblood nominal: S at full size	0.05665082068549032	results/prep/E18/analysis.json	settings.nominal.common_fates.datasets.cordblood.e_S.value
+FigS4	a	cordblood nominal: P at 12,000 cells	0.17757066841703284	results/prep/E18/analysis.json	settings.nominal.common_fates.datasets.cordblood.vs_12k.12k_q
+FigS4	a	cordblood nominal: P at full size	0.020492337755288987	results/prep/E18/analysis.json	settings.nominal.common_fates.datasets.cordblood.q.value
+FigS4	a	cordblood nominal: K at 12,000 cells	0.06549253359851058	results/prep/E18/analysis.json	settings.nominal.common_fates.datasets.cordblood.vs_12k.12k_loss
+FigS4	a	cordblood nominal: K at full size	0.06885168033419273	results/prep/E18/analysis.json	settings.nominal.common_fates.datasets.cordblood.loss.value
+FigS4	a	cordblood exact: S at 12,000 cells	0.04585281618745607	results/prep/E18/analysis.json	settings.exact.common_fates.datasets.cordblood.vs_12k.12k_e_S
+FigS4	a	cordblood exact: S at full size	0.0562741308051917	results/prep/E18/analysis.json	settings.exact.common_fates.datasets.cordblood.e_S.value
+FigS4	a	cordblood exact: P at 12,000 cells	0.17572102981037643	results/prep/E18/analysis.json	settings.exact.common_fates.datasets.cordblood.vs_12k.12k_q
+FigS4	a	cordblood exact: P at full size	0.02054294803169049	results/prep/E18/analysis.json	settings.exact.common_fates.datasets.cordblood.q.value
+FigS4	a	cordblood exact: K at 12,000 cells	0.06572221291552736	results/prep/E18/analysis.json	settings.exact.common_fates.datasets.cordblood.vs_12k.12k_loss
+FigS4	a	cordblood exact: K at full size	0.06816191320217271	results/prep/E18/analysis.json	settings.exact.common_fates.datasets.cordblood.loss.value
+FigS4	a	cordblood: full-size cells	24885	results/prep/E18/snapshots.json	cordblood.cells
+FigS4	a	crest nominal: S at 12,000 cells	0.15056953986174496	results/prep/E18/analysis.json	settings.nominal.common_fates.datasets.crest.vs_12k.12k_e_S
+FigS4	a	crest nominal: S at full size	0.13223337156729761	results/prep/E18/analysis.json	settings.nominal.common_fates.datasets.crest.e_S.value
+FigS4	a	crest nominal: P at 12,000 cells	0.2694249950022212	results/prep/E18/analysis.json	settings.nominal.common_fates.datasets.crest.vs_12k.12k_q
+FigS4	a	crest nominal: P at full size	0.07598058537835127	results/prep/E18/analysis.json	settings.nominal.common_fates.datasets.crest.q.value
+FigS4	a	crest nominal: K at 12,000 cells	0.01144843989527274	results/prep/E18/analysis.json	settings.nominal.common_fates.datasets.crest.vs_12k.12k_loss
+FigS4	a	crest nominal: K at full size	-0.013365146684411577	results/prep/E18/analysis.json	settings.nominal.common_fates.datasets.crest.loss.value
+FigS4	a	crest exact: S at 12,000 cells	0.08258380307813441	results/prep/E18/analysis.json	settings.exact.common_fates.datasets.crest.vs_12k.12k_e_S
+FigS4	a	crest exact: S at full size	0.13195915084697843	results/prep/E18/analysis.json	settings.exact.common_fates.datasets.crest.e_S.value
+FigS4	a	crest exact: P at 12,000 cells	0.38434594089074825	results/prep/E18/analysis.json	settings.exact.common_fates.datasets.crest.vs_12k.12k_q
+FigS4	a	crest exact: P at full size	0.07730776971067671	results/prep/E18/analysis.json	settings.exact.common_fates.datasets.crest.q.value
+FigS4	a	crest exact: K at 12,000 cells	0.009563483389868297	results/prep/E18/analysis.json	settings.exact.common_fates.datasets.crest.vs_12k.12k_loss
+FigS4	a	crest exact: K at full size	-0.013180186516428992	results/prep/E18/analysis.json	settings.exact.common_fates.datasets.crest.loss.value
+FigS4	a	crest: full-size cells	47893	results/prep/E18/snapshots.json	crest.cells
+FigS4	a	ctm_lsk nominal: S at 12,000 cells	-0.025934493810011047	results/prep/E18/analysis.json	settings.nominal.common_fates.datasets.ctm_lsk.vs_12k.12k_e_S
+FigS4	a	ctm_lsk nominal: S at full size	0.01337243229245764	results/prep/E18/analysis.json	settings.nominal.common_fates.datasets.ctm_lsk.e_S.value
+FigS4	a	ctm_lsk nominal: P at 12,000 cells	0.1814719409791646	results/prep/E18/analysis.json	settings.nominal.common_fates.datasets.ctm_lsk.vs_12k.12k_q
+FigS4	a	ctm_lsk nominal: P at full size	0.09591164247743074	results/prep/E18/analysis.json	settings.nominal.common_fates.datasets.ctm_lsk.q.value
+FigS4	a	ctm_lsk nominal: K at 12,000 cells	-0.059096234304899554	results/prep/E18/analysis.json	settings.nominal.common_fates.datasets.ctm_lsk.vs_12k.12k_loss
+FigS4	a	ctm_lsk nominal: K at full size	-0.06566962936353987	results/prep/E18/analysis.json	settings.nominal.common_fates.datasets.ctm_lsk.loss.value
+FigS4	a	ctm_lsk exact: S at 12,000 cells	-0.026696129435143132	results/prep/E18/analysis.json	settings.exact.common_fates.datasets.ctm_lsk.vs_12k.12k_e_S
+FigS4	a	ctm_lsk exact: S at full size	0.002162014605925049	results/prep/E18/analysis.json	settings.exact.common_fates.datasets.ctm_lsk.e_S.value
+FigS4	a	ctm_lsk exact: P at 12,000 cells	0.17668431348039546	results/prep/E18/analysis.json	settings.exact.common_fates.datasets.ctm_lsk.vs_12k.12k_q
+FigS4	a	ctm_lsk exact: P at full size	0.0928330288264796	results/prep/E18/analysis.json	settings.exact.common_fates.datasets.ctm_lsk.q.value
+FigS4	a	ctm_lsk exact: K at 12,000 cells	-0.06315067274271009	results/prep/E18/analysis.json	settings.exact.common_fates.datasets.ctm_lsk.vs_12k.12k_loss
+FigS4	a	ctm_lsk exact: K at full size	-0.06460874372620379	results/prep/E18/analysis.json	settings.exact.common_fates.datasets.ctm_lsk.loss.value
+FigS4	a	ctm_lsk: full-size cells	61695	results/prep/E18/snapshots.json	ctm_lsk.cells
+FigS4	a	cytokine nominal: S at 12,000 cells	0.022884627626455746	results/prep/E18/analysis.json	settings.nominal.common_fates.datasets.cytokine.vs_12k.12k_e_S
+FigS4	a	cytokine nominal: S at full size	0.012427721180112336	results/prep/E18/analysis.json	settings.nominal.common_fates.datasets.cytokine.e_S.value
+FigS4	a	cytokine nominal: P at 12,000 cells	0.10542381681315756	results/prep/E18/analysis.json	settings.nominal.common_fates.datasets.cytokine.vs_12k.12k_q
+FigS4	a	cytokine nominal: P at full size	0.05315375049322808	results/prep/E18/analysis.json	settings.nominal.common_fates.datasets.cytokine.q.value
+FigS4	a	cytokine nominal: K at 12,000 cells	-0.014315884017818374	results/prep/E18/analysis.json	settings.nominal.common_fates.datasets.cytokine.vs_12k.12k_loss
+FigS4	a	cytokine nominal: K at full size	-0.010307126342770012	results/prep/E18/analysis.json	settings.nominal.common_fates.datasets.cytokine.loss.value
+FigS4	a	cytokine exact: S at 12,000 cells	0.02074376347100211	results/prep/E18/analysis.json	settings.exact.common_fates.datasets.cytokine.vs_12k.12k_e_S
+FigS4	a	cytokine exact: S at full size	0.010546200258648905	results/prep/E18/analysis.json	settings.exact.common_fates.datasets.cytokine.e_S.value
+FigS4	a	cytokine exact: P at 12,000 cells	0.10569135414236465	results/prep/E18/analysis.json	settings.exact.common_fates.datasets.cytokine.vs_12k.12k_q
+FigS4	a	cytokine exact: P at full size	0.05245248153156984	results/prep/E18/analysis.json	settings.exact.common_fates.datasets.cytokine.q.value
+FigS4	a	cytokine exact: K at 12,000 cells	-0.015170874019456071	results/prep/E18/analysis.json	settings.exact.common_fates.datasets.cytokine.vs_12k.12k_loss
+FigS4	a	cytokine exact: K at full size	-0.009887655873760006	results/prep/E18/analysis.json	settings.exact.common_fates.datasets.cytokine.loss.value
+FigS4	a	cytokine: full-size cells	65075	results/prep/E18/snapshots.json	cytokine.cells
+FigS4	a	invivo nominal: S at 12,000 cells	0.01619003652460219	results/prep/E24/analysis.json	settings.nominal.common_fates.datasets.invivo.vs_12k.12k_e_S
+FigS4	a	invivo nominal: S at full size	0.024148297933076792	results/prep/E24/analysis.json	settings.nominal.common_fates.datasets.invivo.e_S.value
+FigS4	a	invivo nominal: P at 12,000 cells	0.17448090251781895	results/prep/E24/analysis.json	settings.nominal.common_fates.datasets.invivo.vs_12k.12k_q
+FigS4	a	invivo nominal: P at full size	0.02401973450752852	results/prep/E24/analysis.json	settings.nominal.common_fates.datasets.invivo.q.value
+FigS4	a	invivo nominal: K at 12,000 cells	-0.08686824094914442	results/prep/E24/analysis.json	settings.nominal.common_fates.datasets.invivo.vs_12k.12k_loss
+FigS4	a	invivo nominal: K at full size	-0.0930239107008588	results/prep/E24/analysis.json	settings.nominal.common_fates.datasets.invivo.loss.value
+FigS4	a	invivo exact: S at 12,000 cells	0.019235488087645334	results/prep/E24/analysis.json	settings.exact.common_fates.datasets.invivo.vs_12k.12k_e_S
+FigS4	a	invivo exact: S at full size	0.022657319794012254	results/prep/E24/analysis.json	settings.exact.common_fates.datasets.invivo.e_S.value
+FigS4	a	invivo exact: P at 12,000 cells	0.17453940898471995	results/prep/E24/analysis.json	settings.exact.common_fates.datasets.invivo.vs_12k.12k_q
+FigS4	a	invivo exact: P at full size	0.024173064689376064	results/prep/E24/analysis.json	settings.exact.common_fates.datasets.invivo.q.value
+FigS4	a	invivo exact: K at 12,000 cells	-0.08800136172212443	results/prep/E24/analysis.json	settings.exact.common_fates.datasets.invivo.vs_12k.12k_loss
+FigS4	a	invivo exact: K at full size	-0.09513652970358162	results/prep/E24/analysis.json	settings.exact.common_fates.datasets.invivo.loss.value
+FigS4	a	invivo: full-size cells	182173	results/prep/E24/snapshots.json	invivo.cells
+FigS4	a	ctm_iep nominal: S at 12,000 cells	0.03520933519340364	results/prep/E26/analysis.json	settings.nominal.common_fates.datasets.ctm_iep.vs_12k.12k_e_S
+FigS4	a	ctm_iep nominal: S at full size	0.012571699581520213	results/prep/E26/analysis.json	settings.nominal.common_fates.datasets.ctm_iep.e_S.value
+FigS4	a	ctm_iep nominal: P at 12,000 cells	0.006642703640986549	results/prep/E26/analysis.json	settings.nominal.common_fates.datasets.ctm_iep.vs_12k.12k_q
+FigS4	a	ctm_iep nominal: P at full size	0.0016915120043485873	results/prep/E26/analysis.json	settings.nominal.common_fates.datasets.ctm_iep.q.value
+FigS4	a	ctm_iep nominal: K at 12,000 cells	-0.3720108228657386	results/prep/E26/analysis.json	settings.nominal.common_fates.datasets.ctm_iep.vs_12k.12k_loss
+FigS4	a	ctm_iep nominal: K at full size	-0.23180858041932048	results/prep/E26/analysis.json	settings.nominal.common_fates.datasets.ctm_iep.loss.value
+FigS4	a	ctm_iep exact: S at 12,000 cells	0.034589592916802074	results/prep/E26/analysis.json	settings.exact.common_fates.datasets.ctm_iep.vs_12k.12k_e_S
+FigS4	a	ctm_iep exact: S at full size	0.012503759631580713	results/prep/E26/analysis.json	settings.exact.common_fates.datasets.ctm_iep.e_S.value
+FigS4	a	ctm_iep exact: P at 12,000 cells	0.006650467603962413	results/prep/E26/analysis.json	settings.exact.common_fates.datasets.ctm_iep.vs_12k.12k_q
+FigS4	a	ctm_iep exact: P at full size	0.001694306162232571	results/prep/E26/analysis.json	settings.exact.common_fates.datasets.ctm_iep.q.value
+FigS4	a	ctm_iep exact: K at 12,000 cells	-0.37227306933892396	results/prep/E26/analysis.json	settings.exact.common_fates.datasets.ctm_iep.vs_12k.12k_loss
+FigS4	a	ctm_iep exact: K at full size	-0.2318324860349749	results/prep/E26/analysis.json	settings.exact.common_fates.datasets.ctm_iep.loss.value
+FigS4	a	ctm_iep: full-size cells	226614	results/prep/E26/snapshots.json	ctm_iep.cells
+FigS4	a	rule limit 0.01	0.01	code/protocol_b.py	rule K
+FigS4	a	rule limit 0.02	0.02	code/protocol_b.py	rule K
+FigS4	b	rule limit 0.25	0.25	code/protocol_b.py	rule S
+FigS4	b	rule limit 0.5	0.5	code/protocol_b.py	rule S
+FigS4	b	Pairs, 0.1 and 0.5, nominal: S mean	0.07239357850634164	results/prep/E20/analysis.json	real.nominal.arms.unequal_pairs.across.S.mean
+FigS4	b	Pairs, 0.1 and 0.5, nominal: S one-sided 95% upper	0.13196181482999808	results/prep/E20/analysis.json	real.nominal.arms.unequal_pairs.across.S.upper
+FigS4	b	Pairs, 0.1 and 0.5, exact: S mean	0.06981987964561741	results/prep/E20/analysis.json	real.exact.arms.unequal_pairs.across.S.mean
+FigS4	b	Pairs, 0.1 and 0.5, exact: S one-sided 95% upper	0.12762050298837604	results/prep/E20/analysis.json	real.exact.arms.unequal_pairs.across.S.upper
+FigS4	b	Pairs, 0.1 and 0.5, simulations: e_S mean	0.009041281152237485	results/prep/E20/analysis.json	sim.arms.unequal_pairs.e_S.mean
+FigS4	b	Pairs, 0.1 and 0.5, simulations: e_S one-sided 95% upper	0.02170837778393816	results/prep/E20/analysis.json	sim.arms.unequal_pairs.e_S.upper
+FigS4	b	Pairs, 0.1 and 0.5: datasets counted (nominal)	6	results/prep/E20/analysis.json	real.nominal.arms.unequal_pairs.counted
+FigS4	b	Pairs, 0.2 and 0.2, nominal: S mean	0.02592633906595257	results/prep/E20/analysis.json	real.nominal.arms.equal_pairs.across.S.mean
+FigS4	b	Pairs, 0.2 and 0.2, nominal: S one-sided 95% upper	0.051349990364475406	results/prep/E20/analysis.json	real.nominal.arms.equal_pairs.across.S.upper
+FigS4	b	Pairs, 0.2 and 0.2, exact: S mean	0.0269238768369445	results/prep/E20/analysis.json	real.exact.arms.equal_pairs.across.S.mean
+FigS4	b	Pairs, 0.2 and 0.2, exact: S one-sided 95% upper	0.052496307731519094	results/prep/E20/analysis.json	real.exact.arms.equal_pairs.across.S.upper
+FigS4	b	Pairs, 0.2 and 0.2, simulations: e_S mean	-0.05843304919130636	results/prep/E20/analysis.json	sim.arms.equal_pairs.e_S.mean
+FigS4	b	Pairs, 0.2 and 0.2, simulations: e_S one-sided 95% upper	-0.03993168604208921	results/prep/E20/analysis.json	sim.arms.equal_pairs.e_S.upper
+FigS4	b	Pairs, 0.2 and 0.2: datasets counted (nominal)	6	results/prep/E20/analysis.json	real.nominal.arms.equal_pairs.counted
+FigS4	b	Three, 0.1, 0.2, 0.5, nominal: S mean	0.011861107499808565	results/prep/E20/analysis.json	real.nominal.arms.triple.across.S.mean
+FigS4	b	Three, 0.1, 0.2, 0.5, nominal: S one-sided 95% upper	0.053197092910736356	results/prep/E20/analysis.json	real.nominal.arms.triple.across.S.upper
+FigS4	b	Three, 0.1, 0.2, 0.5, exact: S mean	0.009234333952587898	results/prep/E20/analysis.json	real.exact.arms.triple.across.S.mean
+FigS4	b	Three, 0.1, 0.2, 0.5, exact: S one-sided 95% upper	0.04926361410493843	results/prep/E20/analysis.json	real.exact.arms.triple.across.S.upper
+FigS4	b	Three, 0.1, 0.2, 0.5, simulations: e_S mean	-0.1462058688530458	results/prep/E20/analysis.json	sim.arms.triples.e_S.mean
+FigS4	b	Three, 0.1, 0.2, 0.5, simulations: e_S one-sided 95% upper	-0.09422859405030777	results/prep/E20/analysis.json	sim.arms.triples.e_S.upper
+FigS4	b	Three, 0.1, 0.2, 0.5: datasets counted (nominal)	5	results/prep/E20/analysis.json	real.nominal.arms.triple.counted
+FigS4	b	One, 0.1, nominal: S mean	0.07180845255711592	results/prep/E20/analysis.json	real.nominal.arms."singles_0.1".across.S.mean
+FigS4	b	One, 0.1, nominal: S one-sided 95% upper	0.1261865047464105	results/prep/E20/analysis.json	real.nominal.arms."singles_0.1".across.S.upper
+FigS4	b	One, 0.1, exact: S mean	0.06835858879955307	results/prep/E20/analysis.json	real.exact.arms."singles_0.1".across.S.mean
+FigS4	b	One, 0.1, exact: S one-sided 95% upper	0.12206429372303938	results/prep/E20/analysis.json	real.exact.arms."singles_0.1".across.S.upper
+FigS4	b	One, 0.1, simulations: e_S mean	0.026523739053374445	results/prep/E20/analysis.json	sim.arms."singles_0.1".e_S.mean
+FigS4	b	One, 0.1, simulations: e_S one-sided 95% upper	0.03772672872221444	results/prep/E20/analysis.json	sim.arms."singles_0.1".e_S.upper
+FigS4	b	One, 0.1: datasets counted (nominal)	6	results/prep/E20/analysis.json	real.nominal.arms.singles_0.1.counted
+FigS4	b	One, 0.2, nominal: S mean	0.04099199844125464	results/prep/E20/analysis.json	real.nominal.arms."singles_0.2".across.S.mean
+FigS4	b	One, 0.2, nominal: S one-sided 95% upper	0.08965912172173171	results/prep/E20/analysis.json	real.nominal.arms."singles_0.2".across.S.upper
+FigS4	b	One, 0.2, exact: S mean	0.02938488905098281	results/prep/E20/analysis.json	real.exact.arms."singles_0.2".across.S.mean
+FigS4	b	One, 0.2, exact: S one-sided 95% upper	0.05893396872814341	results/prep/E20/analysis.json	real.exact.arms."singles_0.2".across.S.upper
+FigS4	b	One, 0.2, simulations: e_S mean	-0.002378636845377021	results/prep/E20/analysis.json	sim.arms."singles_0.2".e_S.mean
+FigS4	b	One, 0.2, simulations: e_S one-sided 95% upper	0.0033632866362579726	results/prep/E20/analysis.json	sim.arms."singles_0.2".e_S.upper
+FigS4	b	One, 0.2: datasets counted (nominal)	6	results/prep/E20/analysis.json	real.nominal.arms.singles_0.2.counted
+FigS4	b	One, 0.5, nominal: S mean	0.013820877626229725	results/prep/E20/analysis.json	real.nominal.arms."singles_0.5".across.S.mean
+FigS4	b	One, 0.5, nominal: S one-sided 95% upper	0.04630834246563526	results/prep/E20/analysis.json	real.nominal.arms."singles_0.5".across.S.upper
+FigS4	b	One, 0.5, exact: S mean	0.02954105451795514	results/prep/E20/analysis.json	real.exact.arms."singles_0.5".across.S.mean
+FigS4	b	One, 0.5, exact: S one-sided 95% upper	0.08697230318678363	results/prep/E20/analysis.json	real.exact.arms."singles_0.5".across.S.upper
+FigS4	b	One, 0.5, simulations: e_S mean	-0.02641619122732471	results/prep/E20/analysis.json	sim.arms."singles_0.5".e_S.mean
+FigS4	b	One, 0.5, simulations: e_S one-sided 95% upper	-0.019759444898872974	results/prep/E20/analysis.json	sim.arms."singles_0.5".e_S.upper
+FigS4	b	One, 0.5: datasets counted (nominal)	5	results/prep/E20/analysis.json	real.nominal.arms.singles_0.5.counted
+FigS4	c	rule limit 1.0	1.0	code/protocol_b.py	rule P
+FigS4	c	Pairs, 0.1 and 0.5, nominal: P mean	0.1796600614153154	results/prep/E20/analysis.json	real.nominal.arms.unequal_pairs.across.P.mean
+FigS4	c	Pairs, 0.1 and 0.5, nominal: P one-sided 95% upper	0.311999479538149	results/prep/E20/analysis.json	real.nominal.arms.unequal_pairs.across.P.upper
+FigS4	c	Pairs, 0.1 and 0.5, exact: P mean	0.17559318072001304	results/prep/E20/analysis.json	real.exact.arms.unequal_pairs.across.P.mean
+FigS4	c	Pairs, 0.1 and 0.5, exact: P one-sided 95% upper	0.30493057202666796	results/prep/E20/analysis.json	real.exact.arms.unequal_pairs.across.P.upper
+FigS4	c	Pairs, 0.1 and 0.5, simulations: q mean	0.07398076215099864	results/prep/E20/analysis.json	sim.arms.unequal_pairs.q.mean
+FigS4	c	Pairs, 0.1 and 0.5, simulations: q one-sided 95% upper	0.0916345642491049	results/prep/E20/analysis.json	sim.arms.unequal_pairs.q.upper
+FigS4	c	Pairs, 0.2 and 0.2, nominal: P mean	0.17369013336036346	results/prep/E20/analysis.json	real.nominal.arms.equal_pairs.across.P.mean
+FigS4	c	Pairs, 0.2 and 0.2, nominal: P one-sided 95% upper	0.24668480748808755	results/prep/E20/analysis.json	real.nominal.arms.equal_pairs.across.P.upper
+FigS4	c	Pairs, 0.2 and 0.2, exact: P mean	0.1726346609116244	results/prep/E20/analysis.json	real.exact.arms.equal_pairs.across.P.mean
+FigS4	c	Pairs, 0.2 and 0.2, exact: P one-sided 95% upper	0.24577286355200098	results/prep/E20/analysis.json	real.exact.arms.equal_pairs.across.P.upper
+FigS4	c	Pairs, 0.2 and 0.2, simulations: q mean	0.036830173163222735	results/prep/E20/analysis.json	sim.arms.equal_pairs.q.mean
+FigS4	c	Pairs, 0.2 and 0.2, simulations: q one-sided 95% upper	0.05011860060431389	results/prep/E20/analysis.json	sim.arms.equal_pairs.q.upper
+FigS4	c	Three, 0.1, 0.2, 0.5, nominal: P mean	0.26496910896117026	results/prep/E20/analysis.json	real.nominal.arms.triple.across.P.mean
+FigS4	c	Three, 0.1, 0.2, 0.5, nominal: P one-sided 95% upper	0.4270699919330725	results/prep/E20/analysis.json	real.nominal.arms.triple.across.P.upper
+FigS4	c	Three, 0.1, 0.2, 0.5, exact: P mean	0.26039452646160377	results/prep/E20/analysis.json	real.exact.arms.triple.across.P.mean
+FigS4	c	Three, 0.1, 0.2, 0.5, exact: P one-sided 95% upper	0.4205308703274402	results/prep/E20/analysis.json	real.exact.arms.triple.across.P.upper
+FigS4	c	Three, 0.1, 0.2, 0.5, simulations: q mean	0.09881538453255144	results/prep/E20/analysis.json	sim.arms.triples.q.mean
+FigS4	c	Three, 0.1, 0.2, 0.5, simulations: q one-sided 95% upper	0.12348948526255157	results/prep/E20/analysis.json	sim.arms.triples.q.upper
+FigS4	c	One, 0.1, nominal: P mean	0.19320910965024082	results/prep/E20/analysis.json	real.nominal.arms."singles_0.1".across.P.mean
+FigS4	c	One, 0.1, nominal: P one-sided 95% upper	0.3540578465265968	results/prep/E20/analysis.json	real.nominal.arms."singles_0.1".across.P.upper
+FigS4	c	One, 0.1, exact: P mean	0.19199735577310295	results/prep/E20/analysis.json	real.exact.arms."singles_0.1".across.P.mean
+FigS4	c	One, 0.1, exact: P one-sided 95% upper	0.35306008035743597	results/prep/E20/analysis.json	real.exact.arms."singles_0.1".across.P.upper
+FigS4	c	One, 0.1, simulations: q mean	0.07281974861614547	results/prep/E20/analysis.json	sim.arms."singles_0.1".q.mean
+FigS4	c	One, 0.1, simulations: q one-sided 95% upper	0.0914559052520803	results/prep/E20/analysis.json	sim.arms."singles_0.1".q.upper
+FigS4	c	One, 0.2, nominal: P mean	0.15250250456173028	results/prep/E20/analysis.json	real.nominal.arms."singles_0.2".across.P.mean
+FigS4	c	One, 0.2, nominal: P one-sided 95% upper	0.2252613264422575	results/prep/E20/analysis.json	real.nominal.arms."singles_0.2".across.P.upper
+FigS4	c	One, 0.2, exact: P mean	0.1706054191520945	results/prep/E20/analysis.json	real.exact.arms."singles_0.2".across.P.mean
+FigS4	c	One, 0.2, exact: P one-sided 95% upper	0.27259863495284076	results/prep/E20/analysis.json	real.exact.arms."singles_0.2".across.P.upper
+FigS4	c	One, 0.2, simulations: q mean	0.037148297829253676	results/prep/E20/analysis.json	sim.arms."singles_0.2".q.mean
+FigS4	c	One, 0.2, simulations: q one-sided 95% upper	0.05025582843747624	results/prep/E20/analysis.json	sim.arms."singles_0.2".q.upper
+FigS4	c	One, 0.5, nominal: P mean	0.08114344806783247	results/prep/E20/analysis.json	real.nominal.arms."singles_0.5".across.P.mean
+FigS4	c	One, 0.5, nominal: P one-sided 95% upper	0.15961721355500474	results/prep/E20/analysis.json	real.nominal.arms."singles_0.5".across.P.upper
+FigS4	c	One, 0.5, exact: P mean	0.07952655274016311	results/prep/E20/analysis.json	real.exact.arms."singles_0.5".across.P.mean
+FigS4	c	One, 0.5, exact: P one-sided 95% upper	0.15580888265549342	results/prep/E20/analysis.json	real.exact.arms."singles_0.5".across.P.upper
+FigS4	c	One, 0.5, simulations: q mean	0.025114497309949857	results/prep/E20/analysis.json	sim.arms."singles_0.5".q.mean
+FigS4	c	One, 0.5, simulations: q one-sided 95% upper	0.03534699963536604	results/prep/E20/analysis.json	sim.arms."singles_0.5".q.upper
+FigS4	d	rule limit 0.01	0.01	code/protocol_b.py	rule K
+FigS4	d	rule limit 0.02	0.02	code/protocol_b.py	rule K
+FigS4	d	Pairs, 0.1 and 0.5, nominal: K mean	-0.10374728126127856	results/prep/E20/analysis.json	real.nominal.arms.unequal_pairs.across.K.mean
+FigS4	d	Pairs, 0.1 and 0.5, nominal: K one-sided 95% upper	0.06790592993999396	results/prep/E20/analysis.json	real.nominal.arms.unequal_pairs.across.K.upper
+FigS4	d	Pairs, 0.1 and 0.5, exact: K mean	-0.10304325612789274	results/prep/E20/analysis.json	real.exact.arms.unequal_pairs.across.K.mean
+FigS4	d	Pairs, 0.1 and 0.5, exact: K one-sided 95% upper	0.06982498726698673	results/prep/E20/analysis.json	real.exact.arms.unequal_pairs.across.K.upper
+FigS4	d	Pairs, 0.2 and 0.2, nominal: K mean	-0.051112336686847386	results/prep/E20/analysis.json	real.nominal.arms.equal_pairs.across.K.mean
+FigS4	d	Pairs, 0.2 and 0.2, nominal: K one-sided 95% upper	0.033333848409222495	results/prep/E20/analysis.json	real.nominal.arms.equal_pairs.across.K.upper
+FigS4	d	Pairs, 0.2 and 0.2, exact: K mean	-0.05271217746964163	results/prep/E20/analysis.json	real.exact.arms.equal_pairs.across.K.mean
+FigS4	d	Pairs, 0.2 and 0.2, exact: K one-sided 95% upper	0.0326750164748454	results/prep/E20/analysis.json	real.exact.arms.equal_pairs.across.K.upper
+FigS4	d	Three, 0.1, 0.2, 0.5, nominal: K mean	-0.31297963315532307	results/prep/E20/analysis.json	real.nominal.arms.triple.across.K.mean
+FigS4	d	Three, 0.1, 0.2, 0.5, nominal: K one-sided 95% upper	0.10472382584124484	results/prep/E20/analysis.json	real.nominal.arms.triple.across.K.upper
+FigS4	d	Three, 0.1, 0.2, 0.5, exact: K mean	-0.3155495220719945	results/prep/E20/analysis.json	real.exact.arms.triple.across.K.mean
+FigS4	d	Three, 0.1, 0.2, 0.5, exact: K one-sided 95% upper	0.10346367736486933	results/prep/E20/analysis.json	real.exact.arms.triple.across.K.upper
+FigS4	d	One, 0.1, nominal: K mean	-0.13892680751645184	results/prep/E20/analysis.json	real.nominal.arms."singles_0.1".across.K.mean
+FigS4	d	One, 0.1, nominal: K one-sided 95% upper	0.08532250015011489	results/prep/E20/analysis.json	real.nominal.arms."singles_0.1".across.K.upper
+FigS4	d	One, 0.1, exact: K mean	-0.13843264715494688	results/prep/E20/analysis.json	real.exact.arms."singles_0.1".across.K.mean
+FigS4	d	One, 0.1, exact: K one-sided 95% upper	0.08602165867386052	results/prep/E20/analysis.json	real.exact.arms."singles_0.1".across.K.upper
+FigS4	d	One, 0.2, nominal: K mean	-0.07589170144063627	results/prep/E20/analysis.json	real.nominal.arms."singles_0.2".across.K.mean
+FigS4	d	One, 0.2, nominal: K one-sided 95% upper	0.051284560918227765	results/prep/E20/analysis.json	real.nominal.arms."singles_0.2".across.K.upper
+FigS4	d	One, 0.2, exact: K mean	-0.0772183802529698	results/prep/E20/analysis.json	real.exact.arms."singles_0.2".across.K.mean
+FigS4	d	One, 0.2, exact: K one-sided 95% upper	0.04979065884361818	results/prep/E20/analysis.json	real.exact.arms."singles_0.2".across.K.upper
+FigS4	d	One, 0.5, nominal: K mean	-0.010097787212729959	results/prep/E20/analysis.json	real.nominal.arms."singles_0.5".across.K.mean
+FigS4	d	One, 0.5, nominal: K one-sided 95% upper	0.028843706491696788	results/prep/E20/analysis.json	real.nominal.arms."singles_0.5".across.K.upper
+FigS4	d	One, 0.5, exact: K mean	-0.009830311486931996	results/prep/E20/analysis.json	real.exact.arms."singles_0.5".across.K.mean
+FigS4	d	One, 0.5, exact: K one-sided 95% upper	0.03200958171247793	results/prep/E20/analysis.json	real.exact.arms."singles_0.5".across.K.upper

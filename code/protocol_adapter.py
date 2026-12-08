@@ -37,7 +37,7 @@ import numpy as np
 import pandas as pd
 import scipy.sparse as sp
 
-HARNESS = '/home/zeyufu/Desktop/labs/active/scrl2-paper'
+HARNESS = '../external-envs'
 INPUTS = os.path.join(HARNESS, 'results', 'benchmark', 'confirm', 'inputs')
 L = 12000
 ID = dict(invivo='C1', cytokine='C2', ctm_lsk='C3', ctm_iep='C4', crest='C5', cordblood='C8', rodriguez='B1')

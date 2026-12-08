@@ -1,0 +1,200 @@
+figure	panel	label	value	file	json_path
+FigS6	a	rule limit 0.25	0.25	code/protocol_b.py	rule S
+FigS6	a	rule limit 0.5	0.5	code/protocol_b.py	rule S
+FigS6	a	Palantir, nominal: datasets passing the guard	1	results/prep/E19_entrants/analysis.json	tools.palantir.nominal.counted
+FigS6	a	Palantir, exact: datasets passing the guard	1	results/prep/E19_entrants/analysis.json	tools.palantir.exact.counted
+FigS6	a	Waddington-OT, nominal: datasets passing the guard	6	results/prep/E19_entrants/analysis.json	tools.wot.nominal.counted
+FigS6	a	Waddington-OT, nominal: S mean	0.0005602458507702931	results/prep/E19_entrants/analysis.json	tools.wot.nominal.across_six.S.mean
+FigS6	a	Waddington-OT, nominal: S one-sided 95% upper	0.007216250053910872	results/prep/E19_entrants/analysis.json	tools.wot.nominal.across_six.S.upper
+FigS6	a	Waddington-OT, exact: datasets passing the guard	6	results/prep/E19_entrants/analysis.json	tools.wot.exact.counted
+FigS6	a	Waddington-OT, exact: S mean	0.0003657076084056402	results/prep/E19_entrants/analysis.json	tools.wot.exact.across_six.S.mean
+FigS6	a	Waddington-OT, exact: S one-sided 95% upper	0.006997967756402006	results/prep/E19_entrants/analysis.json	tools.wot.exact.across_six.S.upper
+FigS6	a	moscot, nominal: datasets passing the guard	6	results/prep/E19_entrants/analysis.json	tools.moscot.nominal.counted
+FigS6	a	moscot, nominal: S mean	0.5861843540690095	results/prep/E19_entrants/analysis.json	tools.moscot.nominal.across_six.S.mean
+FigS6	a	moscot, nominal: S one-sided 95% upper	0.7067474024698515	results/prep/E19_entrants/analysis.json	tools.moscot.nominal.across_six.S.upper
+FigS6	a	moscot, exact: datasets passing the guard	6	results/prep/E19_entrants/analysis.json	tools.moscot.exact.counted
+FigS6	a	moscot, exact: S mean	0.5857968599133142	results/prep/E19_entrants/analysis.json	tools.moscot.exact.across_six.S.mean
+FigS6	a	moscot, exact: S one-sided 95% upper	0.7064390437878036	results/prep/E19_entrants/analysis.json	tools.moscot.exact.across_six.S.upper
+FigS6	a	StationaryOT, nominal: datasets passing the guard	6	results/prep/E19_entrants/analysis.json	tools.statot.nominal.counted
+FigS6	a	StationaryOT, nominal: S mean	0.008138621472967024	results/prep/E19_entrants/analysis.json	tools.statot.nominal.across_six.S.mean
+FigS6	a	StationaryOT, nominal: S one-sided 95% upper	0.01765496896208392	results/prep/E19_entrants/analysis.json	tools.statot.nominal.across_six.S.upper
+FigS6	a	StationaryOT, exact: datasets passing the guard	6	results/prep/E19_entrants/analysis.json	tools.statot.exact.counted
+FigS6	a	StationaryOT, exact: S mean	0.00815831175530856	results/prep/E19_entrants/analysis.json	tools.statot.exact.across_six.S.mean
+FigS6	a	StationaryOT, exact: S one-sided 95% upper	0.017626135937217444	results/prep/E19_entrants/analysis.json	tools.statot.exact.across_six.S.upper
+FigS6	a	STEMNET, nominal: datasets passing the guard	4	results/prep/E19_entrants/analysis.json	tools.stemnet.nominal.counted
+FigS6	a	STEMNET, nominal: S mean	0.14158872099627695	results/prep/E19_entrants/analysis.json	tools.stemnet.nominal.across_six.S.mean
+FigS6	a	STEMNET, nominal: S one-sided 95% upper	0.30636849043976555	results/prep/E19_entrants/analysis.json	tools.stemnet.nominal.across_six.S.upper
+FigS6	a	STEMNET, exact: datasets passing the guard	4	results/prep/E19_entrants/analysis.json	tools.stemnet.exact.counted
+FigS6	a	STEMNET, exact: S mean	0.14306410117874774	results/prep/E19_entrants/analysis.json	tools.stemnet.exact.across_six.S.mean
+FigS6	a	STEMNET, exact: S one-sided 95% upper	0.3072065734535886	results/prep/E19_entrants/analysis.json	tools.stemnet.exact.across_six.S.upper
+FigS6	a	rule limit 1.0	1.0	code/protocol_b.py	rule P
+FigS6	a	Waddington-OT, nominal: P mean	0.05719507333351256	results/prep/E19_entrants/analysis.json	tools.wot.nominal.across_six.P.mean
+FigS6	a	Waddington-OT, nominal: P one-sided 95% upper	0.10183066368850341	results/prep/E19_entrants/analysis.json	tools.wot.nominal.across_six.P.upper
+FigS6	a	Waddington-OT, exact: P mean	0.057183192682107496	results/prep/E19_entrants/analysis.json	tools.wot.exact.across_six.P.mean
+FigS6	a	Waddington-OT, exact: P one-sided 95% upper	0.10180496412491538	results/prep/E19_entrants/analysis.json	tools.wot.exact.across_six.P.upper
+FigS6	a	moscot, nominal: P mean	0.5606221447711026	results/prep/E19_entrants/analysis.json	tools.moscot.nominal.across_six.P.mean
+FigS6	a	moscot, nominal: P one-sided 95% upper	0.8375122626093923	results/prep/E19_entrants/analysis.json	tools.moscot.nominal.across_six.P.upper
+FigS6	a	moscot, exact: P mean	0.5600617381617233	results/prep/E19_entrants/analysis.json	tools.moscot.exact.across_six.P.mean
+FigS6	a	moscot, exact: P one-sided 95% upper	0.8355759011156667	results/prep/E19_entrants/analysis.json	tools.moscot.exact.across_six.P.upper
+FigS6	a	StationaryOT, nominal: P mean	0.023713313632993557	results/prep/E19_entrants/analysis.json	tools.statot.nominal.across_six.P.mean
+FigS6	a	StationaryOT, nominal: P one-sided 95% upper	0.04699837937638508	results/prep/E19_entrants/analysis.json	tools.statot.nominal.across_six.P.upper
+FigS6	a	StationaryOT, exact: P mean	0.02371824094291865	results/prep/E19_entrants/analysis.json	tools.statot.exact.across_six.P.mean
+FigS6	a	StationaryOT, exact: P one-sided 95% upper	0.047149081464950254	results/prep/E19_entrants/analysis.json	tools.statot.exact.across_six.P.upper
+FigS6	a	STEMNET, nominal: P mean	-0.000892024035050322	results/prep/E19_entrants/analysis.json	tools.stemnet.nominal.across_six.P.mean
+FigS6	a	STEMNET, nominal: P one-sided 95% upper	0.27994902397635163	results/prep/E19_entrants/analysis.json	tools.stemnet.nominal.across_six.P.upper
+FigS6	a	STEMNET, exact: P mean	-0.0018510867557519836	results/prep/E19_entrants/analysis.json	tools.stemnet.exact.across_six.P.mean
+FigS6	a	STEMNET, exact: P one-sided 95% upper	0.28028147854248986	results/prep/E19_entrants/analysis.json	tools.stemnet.exact.across_six.P.upper
+FigS6	a	rule limit 0.01	0.01	code/protocol_b.py	rule K
+FigS6	a	rule limit 0.02	0.02	code/protocol_b.py	rule K
+FigS6	a	Waddington-OT, nominal: K mean	-0.029266174074680185	results/prep/E19_entrants/analysis.json	tools.wot.nominal.across_six.K.mean
+FigS6	a	Waddington-OT, nominal: K one-sided 95% upper	0.2580607904050948	results/prep/E19_entrants/analysis.json	tools.wot.nominal.across_six.K.upper
+FigS6	a	Waddington-OT, exact: K mean	-0.028093296011642246	results/prep/E19_entrants/analysis.json	tools.wot.exact.across_six.K.mean
+FigS6	a	Waddington-OT, exact: K one-sided 95% upper	0.2607664596923655	results/prep/E19_entrants/analysis.json	tools.wot.exact.across_six.K.upper
+FigS6	a	moscot, nominal: K mean	0.04553850530413576	results/prep/E19_entrants/analysis.json	tools.moscot.nominal.across_six.K.mean
+FigS6	a	moscot, nominal: K one-sided 95% upper	0.17191200074086546	results/prep/E19_entrants/analysis.json	tools.moscot.nominal.across_six.K.upper
+FigS6	a	moscot, exact: K mean	0.04609621402787303	results/prep/E19_entrants/analysis.json	tools.moscot.exact.across_six.K.mean
+FigS6	a	moscot, exact: K one-sided 95% upper	0.1734307189820808	results/prep/E19_entrants/analysis.json	tools.moscot.exact.across_six.K.upper
+FigS6	a	StationaryOT, nominal: K mean	-0.13969956260768032	results/prep/E19_entrants/analysis.json	tools.statot.nominal.across_six.K.mean
+FigS6	a	StationaryOT, nominal: K one-sided 95% upper	-0.02755156053141168	results/prep/E19_entrants/analysis.json	tools.statot.nominal.across_six.K.upper
+FigS6	a	StationaryOT, exact: K mean	-0.13816443360280437	results/prep/E19_entrants/analysis.json	tools.statot.exact.across_six.K.mean
+FigS6	a	StationaryOT, exact: K one-sided 95% upper	-0.025282793957165275	results/prep/E19_entrants/analysis.json	tools.statot.exact.across_six.K.upper
+FigS6	a	STEMNET, nominal: K mean	0.011837155444309105	results/prep/E19_entrants/analysis.json	tools.stemnet.nominal.across_six.K.mean
+FigS6	a	STEMNET, nominal: K one-sided 95% upper	0.5294660075298198	results/prep/E19_entrants/analysis.json	tools.stemnet.nominal.across_six.K.upper
+FigS6	a	STEMNET, exact: K mean	0.012300595567694944	results/prep/E19_entrants/analysis.json	tools.stemnet.exact.across_six.K.mean
+FigS6	a	STEMNET, exact: K one-sided 95% upper	0.5299705988529508	results/prep/E19_entrants/analysis.json	tools.stemnet.exact.across_six.K.upper
+FigS6	b	F, k 10, f 0.02: simulations below the locked cut	0	results/prep/E21/analysis.json	sim_paired_vs_L[0].wins_below_L
+FigS6	b	F, k 10, f 0.05: simulations below the locked cut	0	results/prep/E21/analysis.json	sim_paired_vs_L[1].wins_below_L
+FigS6	b	F, k 10, f 0.1: simulations below the locked cut	0	results/prep/E21/analysis.json	sim_paired_vs_L[2].wins_below_L
+FigS6	b	F, k 10, f 0.2: simulations below the locked cut	0	results/prep/E21/analysis.json	sim_paired_vs_L[3].wins_below_L
+FigS6	b	F, k 15, f 0.02: simulations below the locked cut	0	results/prep/E21/analysis.json	sim_paired_vs_L[4].wins_below_L
+FigS6	b	F, k 15, f 0.05: simulations below the locked cut	0	results/prep/E21/analysis.json	sim_paired_vs_L[5].wins_below_L
+FigS6	b	F, k 15, f 0.1: simulations below the locked cut	0	results/prep/E21/analysis.json	sim_paired_vs_L[6].wins_below_L
+FigS6	b	F, k 15, f 0.2: simulations below the locked cut	0	results/prep/E21/analysis.json	sim_paired_vs_L[7].wins_below_L
+FigS6	b	F, k 30, f 0.02: simulations below the locked cut	0	results/prep/E21/analysis.json	sim_paired_vs_L[8].wins_below_L
+FigS6	b	F, k 30, f 0.05: simulations below the locked cut	0	results/prep/E21/analysis.json	sim_paired_vs_L[9].wins_below_L
+FigS6	b	F, k 30, f 0.1: simulations below the locked cut	0	results/prep/E21/analysis.json	sim_paired_vs_L[10].wins_below_L
+FigS6	b	F, k 30, f 0.2: simulations below the locked cut	0	results/prep/E21/analysis.json	sim_paired_vs_L[11].wins_below_L
+FigS6	b	M5, k 10, f 0.02: simulations below the locked cut	20	results/prep/E21/analysis.json	sim_paired_vs_L[12].wins_below_L
+FigS6	b	M5, k 10, f 0.05: simulations below the locked cut	20	results/prep/E21/analysis.json	sim_paired_vs_L[13].wins_below_L
+FigS6	b	M5, k 10, f 0.1: simulations below the locked cut	20	results/prep/E21/analysis.json	sim_paired_vs_L[14].wins_below_L
+FigS6	b	M5, k 10, f 0.2: simulations below the locked cut	20	results/prep/E21/analysis.json	sim_paired_vs_L[15].wins_below_L
+FigS6	b	M5, k 15, f 0.02: simulations below the locked cut	20	results/prep/E21/analysis.json	sim_paired_vs_L[16].wins_below_L
+FigS6	b	M5, k 15, f 0.05: simulations below the locked cut	20	results/prep/E21/analysis.json	sim_paired_vs_L[17].wins_below_L
+FigS6	b	M5, k 15, f 0.1: simulations below the locked cut	20	results/prep/E21/analysis.json	sim_paired_vs_L[18].wins_below_L
+FigS6	b	M5, k 15, f 0.2: simulations below the locked cut	19	results/prep/E21/analysis.json	sim_paired_vs_L[19].wins_below_L
+FigS6	b	M5, k 30, f 0.02: simulations below the locked cut	20	results/prep/E21/analysis.json	sim_paired_vs_L[20].wins_below_L
+FigS6	b	M5, k 30, f 0.05: simulations below the locked cut	20	results/prep/E21/analysis.json	sim_paired_vs_L[21].wins_below_L
+FigS6	b	M5, k 30, f 0.1: simulations below the locked cut	19	results/prep/E21/analysis.json	sim_paired_vs_L[22].wins_below_L
+FigS6	b	M5, k 30, f 0.2: simulations below the locked cut	0	results/prep/E21/analysis.json	sim_paired_vs_L[23].wins_below_L
+FigS6	b	U, k 10, f 0.02: simulations below the locked cut	20	results/prep/E21/analysis.json	sim_paired_vs_L[24].wins_below_L
+FigS6	b	U, k 10, f 0.05: simulations below the locked cut	18	results/prep/E21/analysis.json	sim_paired_vs_L[25].wins_below_L
+FigS6	b	U, k 10, f 0.1: simulations below the locked cut	12	results/prep/E21/analysis.json	sim_paired_vs_L[26].wins_below_L
+FigS6	b	U, k 10, f 0.2: simulations below the locked cut	5	results/prep/E21/analysis.json	sim_paired_vs_L[27].wins_below_L
+FigS6	b	U, k 15, f 0.02: simulations below the locked cut	20	results/prep/E21/analysis.json	sim_paired_vs_L[28].wins_below_L
+FigS6	b	U, k 15, f 0.05: simulations below the locked cut	14	results/prep/E21/analysis.json	sim_paired_vs_L[29].wins_below_L
+FigS6	b	U, k 15, f 0.1: simulations below the locked cut	6	results/prep/E21/analysis.json	sim_paired_vs_L[30].wins_below_L
+FigS6	b	U, k 15, f 0.2: simulations below the locked cut	4	results/prep/E21/analysis.json	sim_paired_vs_L[31].wins_below_L
+FigS6	b	U, k 30, f 0.02: simulations below the locked cut	15	results/prep/E21/analysis.json	sim_paired_vs_L[32].wins_below_L
+FigS6	b	U, k 30, f 0.05: simulations below the locked cut	6	results/prep/E21/analysis.json	sim_paired_vs_L[33].wins_below_L
+FigS6	b	U, k 30, f 0.1: simulations below the locked cut	4	results/prep/E21/analysis.json	sim_paired_vs_L[34].wins_below_L
+FigS6	b	U, k 30, f 0.2: simulations below the locked cut	0	results/prep/E21/analysis.json	sim_paired_vs_L[35].wins_below_L
+FigS6	c	f 0.02, L: In vivo e_S	0.15150572781562804	results/prep/E21/analysis.json	real_descriptive."0.02".variants.L.datasets.invivo.e_S.value
+FigS6	c	f 0.02, L: Cytokine e_S	0.04630528763010208	results/prep/E21/analysis.json	real_descriptive."0.02".variants.L.datasets.cytokine.e_S.value
+FigS6	c	f 0.02, L: LSK e_S	0.1647873555051986	results/prep/E21/analysis.json	real_descriptive."0.02".variants.L.datasets.ctm_lsk.e_S.value
+FigS6	c	f 0.02, L: iEP e_S	0.23988254376818732	results/prep/E21/analysis.json	real_descriptive."0.02".variants.L.datasets.ctm_iep.e_S.value
+FigS6	c	f 0.02, L: CREST e_S	0.49601389470061913	results/prep/E21/analysis.json	real_descriptive."0.02".variants.L.datasets.crest.e_S.value
+FigS6	c	f 0.02, L: Cord blood e_S	0.0227220176842059	results/prep/E21/analysis.json	real_descriptive."0.02".variants.L.datasets.cordblood.e_S.value
+FigS6	c	f 0.02, L: mean e_S over 6 datasets	0.1868694711839902	computed	mean of the values above
+FigS6	c	f 0.02, L: one-sided 95% upper	0.3278372161461398	computed	mean + t(0.95, n-1) SD / sqrt(n)
+FigS6	c	f 0.05, L: In vivo e_S	0.08077326157855902	results/prep/E21/analysis.json	real_descriptive."0.05".variants.L.datasets.invivo.e_S.value
+FigS6	c	f 0.05, L: Cytokine e_S	0.027641777231654605	results/prep/E21/analysis.json	real_descriptive."0.05".variants.L.datasets.cytokine.e_S.value
+FigS6	c	f 0.05, L: LSK e_S	0.051236033275682026	results/prep/E21/analysis.json	real_descriptive."0.05".variants.L.datasets.ctm_lsk.e_S.value
+FigS6	c	f 0.05, L: iEP e_S	0.11233863062145852	results/prep/E21/analysis.json	real_descriptive."0.05".variants.L.datasets.ctm_iep.e_S.value
+FigS6	c	f 0.05, L: CREST e_S	0.3433494296258295	results/prep/E21/analysis.json	real_descriptive."0.05".variants.L.datasets.crest.e_S.value
+FigS6	c	f 0.05, L: Cord blood e_S	0.17378870075186428	results/prep/E21/analysis.json	real_descriptive."0.05".variants.L.datasets.cordblood.e_S.value
+FigS6	c	f 0.05, L: mean e_S over 6 datasets	0.13152130551417465	computed	mean of the values above
+FigS6	c	f 0.05, L: one-sided 95% upper	0.22663337264762057	computed	mean + t(0.95, n-1) SD / sqrt(n)
+FigS6	c	f 0.02, F: In vivo e_S	0.1644029648583903	results/prep/E21/analysis.json	real_descriptive."0.02".variants.F.datasets.invivo.e_S.value
+FigS6	c	f 0.02, F: Cytokine e_S	0.05136982953545204	results/prep/E21/analysis.json	real_descriptive."0.02".variants.F.datasets.cytokine.e_S.value
+FigS6	c	f 0.02, F: LSK e_S	0.16613205686358054	results/prep/E21/analysis.json	real_descriptive."0.02".variants.F.datasets.ctm_lsk.e_S.value
+FigS6	c	f 0.02, F: iEP e_S	0.2409725997853412	results/prep/E21/analysis.json	real_descriptive."0.02".variants.F.datasets.ctm_iep.e_S.value
+FigS6	c	f 0.02, F: CREST e_S	0.4970439821311658	results/prep/E21/analysis.json	real_descriptive."0.02".variants.F.datasets.crest.e_S.value
+FigS6	c	f 0.02, F: Cord blood e_S	0.023394243757833916	results/prep/E21/analysis.json	real_descriptive."0.02".variants.F.datasets.cordblood.e_S.value
+FigS6	c	f 0.02, F: mean e_S over 6 datasets	0.19055261282196062	computed	mean of the values above
+FigS6	c	f 0.02, F: one-sided 95% upper	0.33067845935089146	computed	mean + t(0.95, n-1) SD / sqrt(n)
+FigS6	c	f 0.05, F: In vivo e_S	0.11309345287782402	results/prep/E21/analysis.json	real_descriptive."0.05".variants.F.datasets.invivo.e_S.value
+FigS6	c	f 0.05, F: Cytokine e_S	0.04659849548807605	results/prep/E21/analysis.json	real_descriptive."0.05".variants.F.datasets.cytokine.e_S.value
+FigS6	c	f 0.05, F: LSK e_S	0.06211566550343688	results/prep/E21/analysis.json	real_descriptive."0.05".variants.F.datasets.ctm_lsk.e_S.value
+FigS6	c	f 0.05, F: iEP e_S	0.12322177658584998	results/prep/E21/analysis.json	real_descriptive."0.05".variants.F.datasets.ctm_iep.e_S.value
+FigS6	c	f 0.05, F: CREST e_S	0.3466615806794737	results/prep/E21/analysis.json	real_descriptive."0.05".variants.F.datasets.crest.e_S.value
+FigS6	c	f 0.05, F: Cord blood e_S	0.2021639980116689	results/prep/E21/analysis.json	real_descriptive."0.05".variants.F.datasets.cordblood.e_S.value
+FigS6	c	f 0.05, F: mean e_S over 6 datasets	0.14897582819105493	computed	mean of the values above
+FigS6	c	f 0.05, F: one-sided 95% upper	0.2404963441614985	computed	mean + t(0.95, n-1) SD / sqrt(n)
+FigS6	c	f 0.02, M5: In vivo e_S	0.11766455504201309	results/prep/E21/analysis.json	real_descriptive."0.02".variants.M5.datasets.invivo.e_S.value
+FigS6	c	f 0.02, M5: Cytokine e_S	0.04331189265060692	results/prep/E21/analysis.json	real_descriptive."0.02".variants.M5.datasets.cytokine.e_S.value
+FigS6	c	f 0.02, M5: LSK e_S	0.16464165273530548	results/prep/E21/analysis.json	real_descriptive."0.02".variants.M5.datasets.ctm_lsk.e_S.value
+FigS6	c	f 0.02, M5: iEP e_S	0.23983042410705874	results/prep/E21/analysis.json	real_descriptive."0.02".variants.M5.datasets.ctm_iep.e_S.value
+FigS6	c	f 0.02, M5: CREST e_S	0.49576467520925915	results/prep/E21/analysis.json	real_descriptive."0.02".variants.M5.datasets.crest.e_S.value
+FigS6	c	f 0.02, M5: Cord blood e_S	0.0032657457130295074	results/prep/E21/analysis.json	real_descriptive."0.02".variants.M5.datasets.cordblood.e_S.value
+FigS6	c	f 0.02, M5: mean e_S over 6 datasets	0.17741315757621215	computed	mean of the values above
+FigS6	c	f 0.02, M5: one-sided 95% upper	0.3233185608872968	computed	mean + t(0.95, n-1) SD / sqrt(n)
+FigS6	c	f 0.05, M5: In vivo e_S	0.032368649561813956	results/prep/E21/analysis.json	real_descriptive."0.05".variants.M5.datasets.invivo.e_S.value
+FigS6	c	f 0.05, M5: Cytokine e_S	0.0225804372867413	results/prep/E21/analysis.json	real_descriptive."0.05".variants.M5.datasets.cytokine.e_S.value
+FigS6	c	f 0.05, M5: LSK e_S	0.04220020421993992	results/prep/E21/analysis.json	real_descriptive."0.05".variants.M5.datasets.ctm_lsk.e_S.value
+FigS6	c	f 0.05, M5: iEP e_S	0.11062993791228139	results/prep/E21/analysis.json	real_descriptive."0.05".variants.M5.datasets.ctm_iep.e_S.value
+FigS6	c	f 0.05, M5: CREST e_S	0.33483717403881746	results/prep/E21/analysis.json	real_descriptive."0.05".variants.M5.datasets.crest.e_S.value
+FigS6	c	f 0.05, M5: Cord blood e_S	0.03834154447565319	results/prep/E21/analysis.json	real_descriptive."0.05".variants.M5.datasets.cordblood.e_S.value
+FigS6	c	f 0.05, M5: mean e_S over 6 datasets	0.0968263245825412	computed	mean of the values above
+FigS6	c	f 0.05, M5: one-sided 95% upper	0.1961659820322994	computed	mean + t(0.95, n-1) SD / sqrt(n)
+FigS6	c	f 0.02, U: In vivo e_S	0.26711162839758934	results/prep/E21/analysis.json	real_descriptive."0.02".variants.U.datasets.invivo.e_S.value
+FigS6	c	f 0.02, U: Cytokine e_S	0.04001993171568908	results/prep/E21/analysis.json	real_descriptive."0.02".variants.U.datasets.cytokine.e_S.value
+FigS6	c	f 0.02, U: LSK e_S	0.16358773830510598	results/prep/E21/analysis.json	real_descriptive."0.02".variants.U.datasets.ctm_lsk.e_S.value
+FigS6	c	f 0.02, U: iEP e_S	0.23903502767391066	results/prep/E21/analysis.json	real_descriptive."0.02".variants.U.datasets.ctm_iep.e_S.value
+FigS6	c	f 0.02, U: CREST e_S	0.4870997808350045	results/prep/E21/analysis.json	real_descriptive."0.02".variants.U.datasets.crest.e_S.value
+FigS6	c	f 0.02, U: Cord blood e_S	0.01875258773922814	results/prep/E21/analysis.json	real_descriptive."0.02".variants.U.datasets.cordblood.e_S.value
+FigS6	c	f 0.02, U: mean e_S over 6 datasets	0.2026011157777546	computed	mean of the values above
+FigS6	c	f 0.02, U: one-sided 95% upper	0.34422117206950065	computed	mean + t(0.95, n-1) SD / sqrt(n)
+FigS6	c	f 0.05, U: In vivo e_S	0.2787417125681735	results/prep/E21/analysis.json	real_descriptive."0.05".variants.U.datasets.invivo.e_S.value
+FigS6	c	f 0.05, U: Cytokine e_S	0.0536257349435401	results/prep/E21/analysis.json	real_descriptive."0.05".variants.U.datasets.cytokine.e_S.value
+FigS6	c	f 0.05, U: LSK e_S	0.01808316080413349	results/prep/E21/analysis.json	real_descriptive."0.05".variants.U.datasets.ctm_lsk.e_S.value
+FigS6	c	f 0.05, U: iEP e_S	0.10102844634033706	results/prep/E21/analysis.json	real_descriptive."0.05".variants.U.datasets.ctm_iep.e_S.value
+FigS6	c	f 0.05, U: CREST e_S	0.29750575994042394	results/prep/E21/analysis.json	real_descriptive."0.05".variants.U.datasets.crest.e_S.value
+FigS6	c	f 0.05, U: Cord blood e_S	0.01603715254019232	results/prep/E21/analysis.json	real_descriptive."0.05".variants.U.datasets.cordblood.e_S.value
+FigS6	c	f 0.05, U: mean e_S over 6 datasets	0.12750366118946674	computed	mean of the values above
+FigS6	c	f 0.05, U: one-sided 95% upper	0.23306487339060206	computed	mean + t(0.95, n-1) SD / sqrt(n)
+FigS6	d	rule limit 0.25	0.25	code/protocol_b.py	rule S
+FigS6	d	rule limit 0.5	0.5	code/protocol_b.py	rule S
+FigS6	d	Divided, nominal: S mean	0.5861848334422792	results/prep/E22/analysis.json	readouts.scaled.nominal.across_six.S.mean
+FigS6	d	Divided, nominal: S one-sided 95% upper	0.7067479903894156	results/prep/E22/analysis.json	readouts.scaled.nominal.across_six.S.upper
+FigS6	d	Divided, exact: S mean	0.5857985830741698	results/prep/E22/analysis.json	readouts.scaled.exact.across_six.S.mean
+FigS6	d	Divided, exact: S one-sided 95% upper	0.7064418766748188	results/prep/E22/analysis.json	readouts.scaled.exact.across_six.S.upper
+FigS6	d	Not divided, nominal: S mean	0.595950788717429	results/prep/E22/analysis.json	readouts.unscaled.nominal.across_six.S.mean
+FigS6	d	Not divided, nominal: S one-sided 95% upper	0.7284292041589676	results/prep/E22/analysis.json	readouts.unscaled.nominal.across_six.S.upper
+FigS6	d	Not divided, exact: S mean	0.5951421075927649	results/prep/E22/analysis.json	readouts.unscaled.exact.across_six.S.mean
+FigS6	d	Not divided, exact: S one-sided 95% upper	0.727400551978895	results/prep/E22/analysis.json	readouts.unscaled.exact.across_six.S.upper
+FigS6	d	rule limit 1.0	1.0	code/protocol_b.py	rule P
+FigS6	d	Divided, nominal: P mean	0.5606312189424174	results/prep/E22/analysis.json	readouts.scaled.nominal.across_six.P.mean
+FigS6	d	Divided, nominal: P one-sided 95% upper	0.8375306224697997	results/prep/E22/analysis.json	readouts.scaled.nominal.across_six.P.upper
+FigS6	d	Divided, exact: P mean	0.5600700182000866	results/prep/E22/analysis.json	readouts.scaled.exact.across_six.P.mean
+FigS6	d	Divided, exact: P one-sided 95% upper	0.8355937135301856	results/prep/E22/analysis.json	readouts.scaled.exact.across_six.P.upper
+FigS6	d	Not divided, nominal: P mean	0.8233938721391895	results/prep/E22/analysis.json	readouts.unscaled.nominal.across_six.P.mean
+FigS6	d	Not divided, nominal: P one-sided 95% upper	1.4006850476743664	results/prep/E22/analysis.json	readouts.unscaled.nominal.across_six.P.upper
+FigS6	d	Not divided, exact: P mean	0.8182030991334527	results/prep/E22/analysis.json	readouts.unscaled.exact.across_six.P.mean
+FigS6	d	Not divided, exact: P one-sided 95% upper	1.3855619036471696	results/prep/E22/analysis.json	readouts.unscaled.exact.across_six.P.upper
+FigS6	e	In vivo: largest readout difference	0.015847982644079384	results/prep/E22/analysis.json	verify_m1.datasets.invivo.max_abs_diff
+FigS6	e	In vivo: 99th percentile	0.0037646774743671507	results/prep/E22/analysis.json	verify_m1.datasets.invivo.p99_abs_diff
+FigS6	e	Cytokine: largest readout difference	0.007228842687516723	results/prep/E22/analysis.json	verify_m1.datasets.cytokine.max_abs_diff
+FigS6	e	Cytokine: 99th percentile	0.001237541917164747	results/prep/E22/analysis.json	verify_m1.datasets.cytokine.p99_abs_diff
+FigS6	e	LSK: largest readout difference	0.0002938120704116254	results/prep/E22/analysis.json	verify_m1.datasets.ctm_lsk.max_abs_diff
+FigS6	e	LSK: 99th percentile	6.171530670454062e-05	results/prep/E22/analysis.json	verify_m1.datasets.ctm_lsk.p99_abs_diff
+FigS6	e	iEP: largest readout difference	0.3043840357477674	results/prep/E22/analysis.json	verify_m1.datasets.ctm_iep.max_abs_diff
+FigS6	e	iEP: 99th percentile	0.0005570711729796155	results/prep/E22/analysis.json	verify_m1.datasets.ctm_iep.p99_abs_diff
+FigS6	e	CREST: largest readout difference	0.4023117513092086	results/prep/E22/analysis.json	verify_m1.datasets.crest.max_abs_diff
+FigS6	e	CREST: 99th percentile	4.47047153559233e-05	results/prep/E22/analysis.json	verify_m1.datasets.crest.p99_abs_diff
+FigS6	e	Cord blood: largest readout difference	0.0329794846354321	results/prep/E22/analysis.json	verify_m1.datasets.cordblood.max_abs_diff
+FigS6	e	Cord blood: 99th percentile	0.0011486376578504248	results/prep/E22/analysis.json	verify_m1.datasets.cordblood.p99_abs_diff
+FigS6	e	Palantir: largest difference, forced weighted code	0.0	results/prep/E22/forced_m1_check.json	tools.palantir.max_abs_diff
+FigS6	e	Waddington-OT: largest difference, forced weighted code	3.3306690738754696e-16	results/prep/E22/forced_m1_check.json	tools.wot.max_abs_diff
+FigS6	e	moscot: largest difference, forced weighted code	0.0	results/prep/E22/forced_m1_check.json	tools.moscot.max_abs_diff
+FigS6	e	StationaryOT: largest difference, forced weighted code	1.2212453270876722e-15	results/prep/E22/forced_m1_check.json	tools.statot.max_abs_diff
+FigS6	e	STEMNET: largest difference, forced weighted code	0.0	results/prep/E22/forced_m1_check.json	tools.stemnet.max_abs_diff

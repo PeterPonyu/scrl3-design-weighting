@@ -12,7 +12,7 @@ from scipy.sparse.csgraph import dijkstra
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
-sys.path.insert(1, '/home/zeyufu/Desktop/labs/active/scrl2-paper/analysis/matrix')
+sys.path.insert(1, '../external-envs/analysis/matrix')
 import jumplib as J  # noqa: E402
 
 FAILED = []

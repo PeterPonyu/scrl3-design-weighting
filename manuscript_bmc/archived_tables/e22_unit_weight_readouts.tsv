@@ -1,0 +1,7 @@
+Dataset	Largest_difference	p99_difference	Same_cells_without_value
+In vivo (LARRY)	0.015848	0.003765	yes
+Cytokine (LARRY)	0.007229	0.001238	yes
+CellTag-multi LSK	0.000294	0.000062	yes
+CellTag-multi iEP	0.304384	0.000557	no
+CREST	0.402312	0.000045	no
+Cord blood	0.032979	0.001149	no

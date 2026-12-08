@@ -13,7 +13,7 @@
 set -uo pipefail
 cd "$(dirname "${BASH_SOURCE[0]}")/.."
 [ "${1:-}" = selftest ] && { sleep 20; exit 0; }
-PY=/home/zeyufu/Desktop/labs/active/scrl2-paper/env/matrix/bin/python
+PY=../external-envs/env/matrix/bin/python
 LOG=results/protocol/point5.log
 mkdir -p results/protocol
 step() {                                    # step <label> <script> <arguments...>

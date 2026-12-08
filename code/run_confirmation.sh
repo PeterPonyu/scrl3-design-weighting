@@ -3,8 +3,8 @@
 # the pin, then two lines side by side (each at 4 threads, nice 19, on its own four cores), then the analysis.
 # Each `run` resumes at its first unit not yet written. Start it as its own systemd user unit (systemd-oomd).
 set -u
-cd /home/zeyufu/Desktop/labs/active/scrl3-design || exit 1
-PY=/home/zeyufu/Desktop/labs/active/scrl2-paper/env/matrix/bin/python
+cd . || exit 1
+PY=../external-envs/env/matrix/bin/python
 OUT=results/protocol/confirmation
 mkdir -p "$OUT"
 LOG="$OUT/run.log"

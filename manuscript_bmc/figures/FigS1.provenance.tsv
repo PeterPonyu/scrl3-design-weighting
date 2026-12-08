@@ -1,0 +1,192 @@
+figure	panel	label	value	file	json_path
+FigS1	S	E1|GA: S mean over 6 datasets	0.04099199844125464	results/prep/analysis.json	analyses."E1|GA".across.S.mean
+FigS1	S	E1|GA: S one-sided 95% upper	0.08965912172173171	results/prep/analysis.json	analyses."E1|GA".across.S.upper
+FigS1	P	E1|GA: P mean over 6 datasets	0.15250250456173028	results/prep/analysis.json	analyses."E1|GA".across.P.mean
+FigS1	P	E1|GA: P one-sided 95% upper	0.2252613264422575	results/prep/analysis.json	analyses."E1|GA".across.P.upper
+FigS1	K	E1|GA: K mean over 6 datasets	-0.07589170144063627	results/prep/analysis.json	analyses."E1|GA".across.K.mean
+FigS1	K	E1|GA: K one-sided 95% upper	0.051284560918227765	results/prep/analysis.json	analyses."E1|GA".across.K.upper
+FigS1	S	E1|CR-CK: S mean over 6 datasets	0.04396972506203081	results/prep/analysis.json	analyses."E1|CR-CK".across.S.mean
+FigS1	S	E1|CR-CK: S one-sided 95% upper	0.08298452382244273	results/prep/analysis.json	analyses."E1|CR-CK".across.S.upper
+FigS1	P	E1|CR-CK: P mean over 6 datasets	0.19391787171434102	results/prep/analysis.json	analyses."E1|CR-CK".across.P.mean
+FigS1	P	E1|CR-CK: P one-sided 95% upper	0.39216953573935626	results/prep/analysis.json	analyses."E1|CR-CK".across.P.upper
+FigS1	K	E1|CR-CK: K mean over 6 datasets	-0.061977409199772036	results/prep/analysis.json	analyses."E1|CR-CK".across.K.mean
+FigS1	K	E1|CR-CK: K one-sided 95% upper	0.06227740969268005	results/prep/analysis.json	analyses."E1|CR-CK".across.K.upper
+FigS1	S	E1|CR-PT: S mean over 5 datasets	0.11078984137382179	results/prep/analysis.json	analyses."E1|CR-PT".across.S.mean
+FigS1	S	E1|CR-PT: S one-sided 95% upper	0.16989342294693727	results/prep/analysis.json	analyses."E1|CR-PT".across.S.upper
+FigS1	P	E1|CR-PT: P mean over 5 datasets	0.10947043557610234	results/prep/analysis.json	analyses."E1|CR-PT".across.P.mean
+FigS1	P	E1|CR-PT: P one-sided 95% upper	0.19654014979512507	results/prep/analysis.json	analyses."E1|CR-PT".across.P.upper
+FigS1	K	E1|CR-PT: K mean over 5 datasets	-0.07286311534618908	results/prep/analysis.json	analyses."E1|CR-PT".across.K.mean
+FigS1	K	E1|CR-PT: K one-sided 95% upper	0.04710823290085629	results/prep/analysis.json	analyses."E1|CR-PT".across.K.upper
+FigS1	S	E9_pca|GA: S mean over 6 datasets	1.0474336591272435	results/prep/analysis.json	analyses."E9_pca|GA".across.S.mean
+FigS1	S	E9_pca|GA: S one-sided 95% upper	1.1275172291622633	results/prep/analysis.json	analyses."E9_pca|GA".across.S.upper
+FigS1	P	E9_pca|GA: P mean over 6 datasets	1.3761565448606545	results/prep/analysis.json	analyses."E9_pca|GA".across.P.mean
+FigS1	P	E9_pca|GA: P one-sided 95% upper	4.467338930929318	results/prep/analysis.json	analyses."E9_pca|GA".across.P.upper
+FigS1	K	E9_pca|GA: K mean over 6 datasets	0.008147220954211675	results/prep/analysis.json	analyses."E9_pca|GA".across.K.mean
+FigS1	K	E9_pca|GA: K one-sided 95% upper	0.024779327483209237	results/prep/analysis.json	analyses."E9_pca|GA".across.K.upper
+FigS1	S	E9_lists|GA: S mean over 6 datasets	1.762772757495701	results/prep/analysis.json	analyses."E9_lists|GA".across.S.mean
+FigS1	S	E9_lists|GA: S one-sided 95% upper	2.2968523827977725	results/prep/analysis.json	analyses."E9_lists|GA".across.S.upper
+FigS1	P	E9_lists|GA: P mean over 6 datasets	-0.023075961687478354	results/prep/analysis.json	analyses."E9_lists|GA".across.P.mean
+FigS1	P	E9_lists|GA: P one-sided 95% upper	-0.001379832036555683	results/prep/analysis.json	analyses."E9_lists|GA".across.P.upper
+FigS1	K	E9_lists|GA: K mean over 6 datasets	0.028379146847920672	results/prep/analysis.json	analyses."E9_lists|GA".across.K.mean
+FigS1	K	E9_lists|GA: K one-sided 95% upper	0.07741598838615175	results/prep/analysis.json	analyses."E9_lists|GA".across.K.upper
+FigS1	S	E9_walk|GA: S mean over 6 datasets	0.18433027334426447	results/prep/analysis.json	analyses."E9_walk|GA".across.S.mean
+FigS1	S	E9_walk|GA: S one-sided 95% upper	0.3319044108200908	results/prep/analysis.json	analyses."E9_walk|GA".across.S.upper
+FigS1	P	E9_walk|GA: P mean over 6 datasets	0.18655264194541762	results/prep/analysis.json	analyses."E9_walk|GA".across.P.mean
+FigS1	P	E9_walk|GA: P one-sided 95% upper	0.36701161072603394	results/prep/analysis.json	analyses."E9_walk|GA".across.P.upper
+FigS1	K	E9_walk|GA: K mean over 6 datasets	-0.049300913781387984	results/prep/analysis.json	analyses."E9_walk|GA".across.K.mean
+FigS1	K	E9_walk|GA: K one-sided 95% upper	0.09733435439204796	results/prep/analysis.json	analyses."E9_walk|GA".across.K.upper
+FigS1	S	E12_walk_pca|GA: S mean over 6 datasets	0.08867547203799707	results/prep/analysis.json	analyses."E12_walk_pca|GA".across.S.mean
+FigS1	S	E12_walk_pca|GA: S one-sided 95% upper	0.16706920687642407	results/prep/analysis.json	analyses."E12_walk_pca|GA".across.S.upper
+FigS1	P	E12_walk_pca|GA: P mean over 6 datasets	0.13620925363015313	results/prep/analysis.json	analyses."E12_walk_pca|GA".across.P.mean
+FigS1	P	E12_walk_pca|GA: P one-sided 95% upper	0.2538344162795526	results/prep/analysis.json	analyses."E12_walk_pca|GA".across.P.upper
+FigS1	K	E12_walk_pca|GA: K mean over 6 datasets	-0.060145922523908636	results/prep/analysis.json	analyses."E12_walk_pca|GA".across.K.mean
+FigS1	K	E12_walk_pca|GA: K one-sided 95% upper	0.0824587040254762	results/prep/analysis.json	analyses."E12_walk_pca|GA".across.K.upper
+FigS1	S	E12_walk_lists|GA: S mean over 6 datasets	0.09162796817243672	results/prep/analysis.json	analyses."E12_walk_lists|GA".across.S.mean
+FigS1	S	E12_walk_lists|GA: S one-sided 95% upper	0.18302233488540953	results/prep/analysis.json	analyses."E12_walk_lists|GA".across.S.upper
+FigS1	P	E12_walk_lists|GA: P mean over 6 datasets	0.18990750635378828	results/prep/analysis.json	analyses."E12_walk_lists|GA".across.P.mean
+FigS1	P	E12_walk_lists|GA: P one-sided 95% upper	0.3102371947282955	results/prep/analysis.json	analyses."E12_walk_lists|GA".across.P.upper
+FigS1	K	E12_walk_lists|GA: K mean over 6 datasets	-0.0664532697543928	results/prep/analysis.json	analyses."E12_walk_lists|GA".across.K.mean
+FigS1	K	E12_walk_lists|GA: K one-sided 95% upper	0.06489737827939294	results/prep/analysis.json	analyses."E12_walk_lists|GA".across.K.upper
+FigS1	S	E12_pca_lists|GA: S mean over 6 datasets	1.8223779048180342	results/prep/analysis.json	analyses."E12_pca_lists|GA".across.S.mean
+FigS1	S	E12_pca_lists|GA: S one-sided 95% upper	2.30225893679213	results/prep/analysis.json	analyses."E12_pca_lists|GA".across.S.upper
+FigS1	P	E12_pca_lists|GA: P mean over 6 datasets	-0.0570715456294164	results/prep/analysis.json	analyses."E12_pca_lists|GA".across.P.mean
+FigS1	P	E12_pca_lists|GA: P one-sided 95% upper	0.015636534404063575	results/prep/analysis.json	analyses."E12_pca_lists|GA".across.P.upper
+FigS1	K	E12_pca_lists|GA: K mean over 6 datasets	0.03560265089417267	results/prep/analysis.json	analyses."E12_pca_lists|GA".across.K.mean
+FigS1	K	E12_pca_lists|GA: K one-sided 95% upper	0.09345664651701338	results/prep/analysis.json	analyses."E12_pca_lists|GA".across.K.upper
+FigS1	S	E2_0.5|GA: S mean over 6 datasets	0.1907408447023251	results/prep/analysis.json	analyses."E2_0.5|GA".across.S.mean
+FigS1	S	E2_0.5|GA: S one-sided 95% upper	0.24148899830619863	results/prep/analysis.json	analyses."E2_0.5|GA".across.S.upper
+FigS1	P	E2_0.5|GA: P mean over 6 datasets	0.12878590372106516	results/prep/analysis.json	analyses."E2_0.5|GA".across.P.mean
+FigS1	P	E2_0.5|GA: P one-sided 95% upper	0.24972377111221836	results/prep/analysis.json	analyses."E2_0.5|GA".across.P.upper
+FigS1	K	E2_0.5|GA: K mean over 6 datasets	-0.1313463434130868	results/prep/analysis.json	analyses."E2_0.5|GA".across.K.mean
+FigS1	K	E2_0.5|GA: K one-sided 95% upper	0.05645082226280526	results/prep/analysis.json	analyses."E2_0.5|GA".across.K.upper
+FigS1	S	E2_0.75|GA: S mean over 6 datasets	0.10666419103378784	results/prep/analysis.json	analyses."E2_0.75|GA".across.S.mean
+FigS1	S	E2_0.75|GA: S one-sided 95% upper	0.1640331468443907	results/prep/analysis.json	analyses."E2_0.75|GA".across.S.upper
+FigS1	P	E2_0.75|GA: P mean over 6 datasets	0.13655105292971959	results/prep/analysis.json	analyses."E2_0.75|GA".across.P.mean
+FigS1	P	E2_0.75|GA: P one-sided 95% upper	0.20780498115269713	results/prep/analysis.json	analyses."E2_0.75|GA".across.P.upper
+FigS1	K	E2_0.75|GA: K mean over 6 datasets	-0.10219342113368218	results/prep/analysis.json	analyses."E2_0.75|GA".across.K.mean
+FigS1	K	E2_0.75|GA: K one-sided 95% upper	0.052920278620795264	results/prep/analysis.json	analyses."E2_0.75|GA".across.K.upper
+FigS1	S	E2_1.25|GA: S mean over 6 datasets	0.02185334261585378	results/prep/analysis.json	analyses."E2_1.25|GA".across.S.mean
+FigS1	S	E2_1.25|GA: S one-sided 95% upper	0.056674079264164526	results/prep/analysis.json	analyses."E2_1.25|GA".across.S.upper
+FigS1	P	E2_1.25|GA: P mean over 6 datasets	0.25543581954563865	results/prep/analysis.json	analyses."E2_1.25|GA".across.P.mean
+FigS1	P	E2_1.25|GA: P one-sided 95% upper	0.4556077345556736	results/prep/analysis.json	analyses."E2_1.25|GA".across.P.upper
+FigS1	K	E2_1.25|GA: K mean over 6 datasets	-0.053376632676803114	results/prep/analysis.json	analyses."E2_1.25|GA".across.K.mean
+FigS1	K	E2_1.25|GA: K one-sided 95% upper	0.04845620389118469	results/prep/analysis.json	analyses."E2_1.25|GA".across.K.upper
+FigS1	S	E2_1.5|GA: S mean over 6 datasets	0.06796801228842489	results/prep/analysis.json	analyses."E2_1.5|GA".across.S.mean
+FigS1	S	E2_1.5|GA: S one-sided 95% upper	0.14691919731178454	results/prep/analysis.json	analyses."E2_1.5|GA".across.S.upper
+FigS1	P	E2_1.5|GA: P mean over 6 datasets	0.2524625143033911	results/prep/analysis.json	analyses."E2_1.5|GA".across.P.mean
+FigS1	P	E2_1.5|GA: P one-sided 95% upper	0.4668641851935159	results/prep/analysis.json	analyses."E2_1.5|GA".across.P.upper
+FigS1	K	E2_1.5|GA: K mean over 6 datasets	-0.03203808603029807	results/prep/analysis.json	analyses."E2_1.5|GA".across.K.mean
+FigS1	K	E2_1.5|GA: K one-sided 95% upper	0.053839549129357143	results/prep/analysis.json	analyses."E2_1.5|GA".across.K.upper
+FigS1	S	E13_0.5|GA: S mean over 6 datasets	0.24670840736640853	results/prep/analysis.json	analyses."E13_0.5|GA".across.S.mean
+FigS1	S	E13_0.5|GA: S one-sided 95% upper	0.29107196574632616	results/prep/analysis.json	analyses."E13_0.5|GA".across.S.upper
+FigS1	P	E13_0.5|GA: P mean over 6 datasets	0.09552985504437532	results/prep/analysis.json	analyses."E13_0.5|GA".across.P.mean
+FigS1	P	E13_0.5|GA: P one-sided 95% upper	0.16176423214048274	results/prep/analysis.json	analyses."E13_0.5|GA".across.P.upper
+FigS1	K	E13_0.5|GA: K mean over 6 datasets	-0.06435950991394371	results/prep/analysis.json	analyses."E13_0.5|GA".across.K.mean
+FigS1	K	E13_0.5|GA: K one-sided 95% upper	0.031881032512192556	results/prep/analysis.json	analyses."E13_0.5|GA".across.K.upper
+FigS1	S	E13_0.75|GA: S mean over 6 datasets	0.08221755275884052	results/prep/analysis.json	analyses."E13_0.75|GA".across.S.mean
+FigS1	S	E13_0.75|GA: S one-sided 95% upper	0.1162275699315593	results/prep/analysis.json	analyses."E13_0.75|GA".across.S.upper
+FigS1	P	E13_0.75|GA: P mean over 6 datasets	0.11290777386232342	results/prep/analysis.json	analyses."E13_0.75|GA".across.P.mean
+FigS1	P	E13_0.75|GA: P one-sided 95% upper	0.17697370110894164	results/prep/analysis.json	analyses."E13_0.75|GA".across.P.upper
+FigS1	K	E13_0.75|GA: K mean over 6 datasets	-0.07597923873460188	results/prep/analysis.json	analyses."E13_0.75|GA".across.K.mean
+FigS1	K	E13_0.75|GA: K one-sided 95% upper	0.042140262596495864	results/prep/analysis.json	analyses."E13_0.75|GA".across.K.upper
+FigS1	S	E13_1.0|GA: S mean over 6 datasets	0.04099318748496479	results/prep/analysis.json	analyses."E13_1.0|GA".across.S.mean
+FigS1	S	E13_1.0|GA: S one-sided 95% upper	0.08967044219193387	results/prep/analysis.json	analyses."E13_1.0|GA".across.S.upper
+FigS1	P	E13_1.0|GA: P mean over 6 datasets	0.15249942255652116	results/prep/analysis.json	analyses."E13_1.0|GA".across.P.mean
+FigS1	P	E13_1.0|GA: P one-sided 95% upper	0.22525099769504647	results/prep/analysis.json	analyses."E13_1.0|GA".across.P.upper
+FigS1	K	E13_1.0|GA: K mean over 6 datasets	-0.07589343518249073	results/prep/analysis.json	analyses."E13_1.0|GA".across.K.mean
+FigS1	K	E13_1.0|GA: K one-sided 95% upper	0.05128214655925184	results/prep/analysis.json	analyses."E13_1.0|GA".across.K.upper
+FigS1	S	E13_1.25|GA: S mean over 6 datasets	0.032355252355379845	results/prep/analysis.json	analyses."E13_1.25|GA".across.S.mean
+FigS1	S	E13_1.25|GA: S one-sided 95% upper	0.0956236905195477	results/prep/analysis.json	analyses."E13_1.25|GA".across.S.upper
+FigS1	P	E13_1.25|GA: P mean over 6 datasets	0.20920403369549798	results/prep/analysis.json	analyses."E13_1.25|GA".across.P.mean
+FigS1	P	E13_1.25|GA: P one-sided 95% upper	0.3251356738215032	results/prep/analysis.json	analyses."E13_1.25|GA".across.P.upper
+FigS1	K	E13_1.25|GA: K mean over 6 datasets	-0.07434760153488935	results/prep/analysis.json	analyses."E13_1.25|GA".across.K.mean
+FigS1	K	E13_1.25|GA: K one-sided 95% upper	0.05797826381153863	results/prep/analysis.json	analyses."E13_1.25|GA".across.K.upper
+FigS1	S	E13_1.5|GA: S mean over 6 datasets	0.05612027738688999	results/prep/analysis.json	analyses."E13_1.5|GA".across.S.mean
+FigS1	S	E13_1.5|GA: S one-sided 95% upper	0.14858155041837856	results/prep/analysis.json	analyses."E13_1.5|GA".across.S.upper
+FigS1	P	E13_1.5|GA: P mean over 6 datasets	0.2795638481050804	results/prep/analysis.json	analyses."E13_1.5|GA".across.P.mean
+FigS1	P	E13_1.5|GA: P one-sided 95% upper	0.46851927132593846	results/prep/analysis.json	analyses."E13_1.5|GA".across.P.upper
+FigS1	K	E13_1.5|GA: K mean over 6 datasets	-0.06815231334708714	results/prep/analysis.json	analyses."E13_1.5|GA".across.K.mean
+FigS1	K	E13_1.5|GA: K one-sided 95% upper	0.06849860641603935	results/prep/analysis.json	analyses."E13_1.5|GA".across.K.upper
+FigS1	S	E16: S mean over 6 datasets	0.02938488905098281	results/prep/E16/analysis.json	variants.exact.across_six.S.mean
+FigS1	S	E16: S one-sided 95% upper	0.05893396872814341	results/prep/E16/analysis.json	variants.exact.across_six.S.upper
+FigS1	P	E16: P mean over 6 datasets	0.1706054191520945	results/prep/E16/analysis.json	variants.exact.across_six.P.mean
+FigS1	P	E16: P one-sided 95% upper	0.27259863495284076	results/prep/E16/analysis.json	variants.exact.across_six.P.upper
+FigS1	K	E16: K mean over 6 datasets	-0.0772183802529698	results/prep/E16/analysis.json	variants.exact.across_six.K.mean
+FigS1	K	E16: K one-sided 95% upper	0.04979065884361818	results/prep/E16/analysis.json	variants.exact.across_six.K.upper
+FigS1	S	E3_0.1|GA: S mean over 6 datasets	0.07402883465661733	results/prep/analysis.json	analyses."E3_0.1|GA".across.S.mean
+FigS1	S	E3_0.1|GA: S one-sided 95% upper	0.13341877878897918	results/prep/analysis.json	analyses."E3_0.1|GA".across.S.upper
+FigS1	P	E3_0.1|GA: P mean over 6 datasets	0.19320910965024082	results/prep/analysis.json	analyses."E3_0.1|GA".across.P.mean
+FigS1	P	E3_0.1|GA: P one-sided 95% upper	0.3540578465265968	results/prep/analysis.json	analyses."E3_0.1|GA".across.P.upper
+FigS1	K	E3_0.1|GA: K mean over 6 datasets	-0.13892680751645184	results/prep/analysis.json	analyses."E3_0.1|GA".across.K.mean
+FigS1	K	E3_0.1|GA: K one-sided 95% upper	0.08532250015011489	results/prep/analysis.json	analyses."E3_0.1|GA".across.K.upper
+FigS1	S	E3_0.5|GA: S mean over 6 datasets	0.0036909239357174896	results/prep/analysis.json	analyses."E3_0.5|GA".across.S.mean
+FigS1	S	E3_0.5|GA: S one-sided 95% upper	0.053463968365427016	results/prep/analysis.json	analyses."E3_0.5|GA".across.S.upper
+FigS1	P	E3_0.5|GA: P mean over 6 datasets	0.10996221755940161	results/prep/analysis.json	analyses."E3_0.5|GA".across.P.mean
+FigS1	P	E3_0.5|GA: P one-sided 95% upper	0.19386787480119774	results/prep/analysis.json	analyses."E3_0.5|GA".across.P.upper
+FigS1	K	E3_0.5|GA: K mean over 6 datasets	-0.008726644230094205	results/prep/analysis.json	analyses."E3_0.5|GA".across.K.mean
+FigS1	K	E3_0.5|GA: K one-sided 95% upper	0.021453687738922457	results/prep/analysis.json	analyses."E3_0.5|GA".across.K.upper
+FigS1	S	E4_0.9|GA: S mean over 6 datasets	0.040145595021349754	results/prep/analysis.json	analyses."E4_0.9|GA".across.S.mean
+FigS1	S	E4_0.9|GA: S one-sided 95% upper	0.11053184777241334	results/prep/analysis.json	analyses."E4_0.9|GA".across.S.upper
+FigS1	P	E4_0.9|GA: P mean over 6 datasets	0.16070432430145334	results/prep/analysis.json	analyses."E4_0.9|GA".across.P.mean
+FigS1	P	E4_0.9|GA: P one-sided 95% upper	0.2759426127816997	results/prep/analysis.json	analyses."E4_0.9|GA".across.P.upper
+FigS1	K	E4_0.9|GA: K mean over 6 datasets	-0.07140736295006035	results/prep/analysis.json	analyses."E4_0.9|GA".across.K.mean
+FigS1	K	E4_0.9|GA: K one-sided 95% upper	0.05432559682925271	results/prep/analysis.json	analyses."E4_0.9|GA".across.K.upper
+FigS1	S	E4_0.8|GA: S mean over 6 datasets	0.042345295044027516	results/prep/analysis.json	analyses."E4_0.8|GA".across.S.mean
+FigS1	S	E4_0.8|GA: S one-sided 95% upper	0.11741126178358896	results/prep/analysis.json	analyses."E4_0.8|GA".across.S.upper
+FigS1	P	E4_0.8|GA: P mean over 6 datasets	0.14255693563427874	results/prep/analysis.json	analyses."E4_0.8|GA".across.P.mean
+FigS1	P	E4_0.8|GA: P one-sided 95% upper	0.22399693271150212	results/prep/analysis.json	analyses."E4_0.8|GA".across.P.upper
+FigS1	K	E4_0.8|GA: K mean over 6 datasets	-0.07176726386366994	results/prep/analysis.json	analyses."E4_0.8|GA".across.K.mean
+FigS1	K	E4_0.8|GA: K one-sided 95% upper	0.0468183420217136	results/prep/analysis.json	analyses."E4_0.8|GA".across.K.upper
+FigS1	S	E5_0.25_label|GA: S mean over 6 datasets	0.09733830114758668	results/prep/analysis.json	analyses."E5_0.25_label|GA".across.S.mean
+FigS1	S	E5_0.25_label|GA: S one-sided 95% upper	0.16344558323586938	results/prep/analysis.json	analyses."E5_0.25_label|GA".across.S.upper
+FigS1	P	E5_0.25_label|GA: P mean over 6 datasets	0.14306264294736223	results/prep/analysis.json	analyses."E5_0.25_label|GA".across.P.mean
+FigS1	P	E5_0.25_label|GA: P one-sided 95% upper	0.2164597719188917	results/prep/analysis.json	analyses."E5_0.25_label|GA".across.P.upper
+FigS1	K	E5_0.25_label|GA: K mean over 6 datasets	-0.08464192544663361	results/prep/analysis.json	analyses."E5_0.25_label|GA".across.K.mean
+FigS1	K	E5_0.25_label|GA: K one-sided 95% upper	0.033900678069715015	results/prep/analysis.json	analyses."E5_0.25_label|GA".across.K.upper
+FigS1	S	E5_0.25_gate|GA: S mean over 6 datasets	0.04053244427972282	results/prep/analysis.json	analyses."E5_0.25_gate|GA".across.S.mean
+FigS1	S	E5_0.25_gate|GA: S one-sided 95% upper	0.09122992217608838	results/prep/analysis.json	analyses."E5_0.25_gate|GA".across.S.upper
+FigS1	P	E5_0.25_gate|GA: P mean over 6 datasets	0.14939187850415112	results/prep/analysis.json	analyses."E5_0.25_gate|GA".across.P.mean
+FigS1	P	E5_0.25_gate|GA: P one-sided 95% upper	0.2351126717987643	results/prep/analysis.json	analyses."E5_0.25_gate|GA".across.P.upper
+FigS1	K	E5_0.25_gate|GA: K mean over 6 datasets	-0.07465706345925555	results/prep/analysis.json	analyses."E5_0.25_gate|GA".across.K.mean
+FigS1	K	E5_0.25_gate|GA: K one-sided 95% upper	0.05258101479799984	results/prep/analysis.json	analyses."E5_0.25_gate|GA".across.K.upper
+FigS1	S	E5_0.5_label|GA: S mean over 6 datasets	0.15469656522122313	results/prep/analysis.json	analyses."E5_0.5_label|GA".across.S.mean
+FigS1	S	E5_0.5_label|GA: S one-sided 95% upper	0.2482376298990236	results/prep/analysis.json	analyses."E5_0.5_label|GA".across.S.upper
+FigS1	P	E5_0.5_label|GA: P mean over 6 datasets	0.14184062064798977	results/prep/analysis.json	analyses."E5_0.5_label|GA".across.P.mean
+FigS1	P	E5_0.5_label|GA: P one-sided 95% upper	0.23563535380992529	results/prep/analysis.json	analyses."E5_0.5_label|GA".across.P.upper
+FigS1	K	E5_0.5_label|GA: K mean over 6 datasets	-0.08636886415329287	results/prep/analysis.json	analyses."E5_0.5_label|GA".across.K.mean
+FigS1	K	E5_0.5_label|GA: K one-sided 95% upper	0.03660016764459571	results/prep/analysis.json	analyses."E5_0.5_label|GA".across.K.upper
+FigS1	S	E5_0.5_gate|GA: S mean over 6 datasets	0.027814457545317195	results/prep/analysis.json	analyses."E5_0.5_gate|GA".across.S.mean
+FigS1	S	E5_0.5_gate|GA: S one-sided 95% upper	0.05642280396846017	results/prep/analysis.json	analyses."E5_0.5_gate|GA".across.S.upper
+FigS1	P	E5_0.5_gate|GA: P mean over 6 datasets	0.19375025174607388	results/prep/analysis.json	analyses."E5_0.5_gate|GA".across.P.mean
+FigS1	P	E5_0.5_gate|GA: P one-sided 95% upper	0.38522947966683085	results/prep/analysis.json	analyses."E5_0.5_gate|GA".across.P.upper
+FigS1	K	E5_0.5_gate|GA: K mean over 6 datasets	-0.08313367657935626	results/prep/analysis.json	analyses."E5_0.5_gate|GA".across.K.mean
+FigS1	K	E5_0.5_gate|GA: K one-sided 95% upper	0.054548128721516	results/prep/analysis.json	analyses."E5_0.5_gate|GA".across.K.upper
+FigS1	S	E11|GA: S mean over 6 datasets	0.02308795709359295	results/prep/analysis.json	analyses."E11|GA".across.S.mean
+FigS1	S	E11|GA: S one-sided 95% upper	0.05874453284414004	results/prep/analysis.json	analyses."E11|GA".across.S.upper
+FigS1	P	E11|GA: P mean over 6 datasets	0.14581097041689894	results/prep/analysis.json	analyses."E11|GA".across.P.mean
+FigS1	P	E11|GA: P one-sided 95% upper	0.25727668399928677	results/prep/analysis.json	analyses."E11|GA".across.P.upper
+FigS1	K	E11|GA: K mean over 6 datasets	-0.0796833681775366	results/prep/analysis.json	analyses."E11|GA".across.K.mean
+FigS1	K	E11|GA: K one-sided 95% upper	0.046895915760088586	results/prep/analysis.json	analyses."E11|GA".across.K.upper
+FigS1	S	E15|TMD: S mean over 6 datasets	0.23802198581711442	results/prep/analysis.json	analyses."E15|TMD".across.S.mean
+FigS1	S	E15|TMD: S one-sided 95% upper	0.31421319115596125	results/prep/analysis.json	analyses."E15|TMD".across.S.upper
+FigS1	P	E15|TMD: P mean over 6 datasets	0.08153292098266855	results/prep/analysis.json	analyses."E15|TMD".across.P.mean
+FigS1	P	E15|TMD: P one-sided 95% upper	0.1694378453303422	results/prep/analysis.json	analyses."E15|TMD".across.P.upper
+FigS1	K	E15|TMD: K mean over 6 datasets	-0.05279742759482942	results/prep/analysis.json	analyses."E15|TMD".across.K.mean
+FigS1	K	E15|TMD: K one-sided 95% upper	0.03785724432701911	results/prep/analysis.json	analyses."E15|TMD".across.K.upper
+FigS1	S	E17|nominal: S mean over 6 datasets	0.06868398727727554	results/prep/E17/analysis.json	settings.nominal.by_R.24.across_six.S.mean
+FigS1	S	E17|nominal: S one-sided 95% upper	0.13322702276005305	results/prep/E17/analysis.json	settings.nominal.by_R.24.across_six.S.upper
+FigS1	P	E17|nominal: P mean over 6 datasets	0.13107909830709352	results/prep/E17/analysis.json	settings.nominal.by_R.24.across_six.P.mean
+FigS1	P	E17|nominal: P one-sided 95% upper	0.20346818362819485	results/prep/E17/analysis.json	settings.nominal.by_R.24.across_six.P.upper
+FigS1	K	E17|nominal: K mean over 6 datasets	-0.0766436843781995	results/prep/E17/analysis.json	settings.nominal.by_R.24.across_six.K.mean
+FigS1	K	E17|nominal: K one-sided 95% upper	0.04680859305421538	results/prep/E17/analysis.json	settings.nominal.by_R.24.across_six.K.upper
+FigS1	S	E17|exact: S mean over 6 datasets	0.06367156517588302	results/prep/E17/analysis.json	settings.exact.by_R.24.across_six.S.mean
+FigS1	S	E17|exact: S one-sided 95% upper	0.1232178182516986	results/prep/E17/analysis.json	settings.exact.by_R.24.across_six.S.upper
+FigS1	P	E17|exact: P mean over 6 datasets	0.1353911558246176	results/prep/E17/analysis.json	settings.exact.by_R.24.across_six.P.mean
+FigS1	P	E17|exact: P one-sided 95% upper	0.21573866747875253	results/prep/E17/analysis.json	settings.exact.by_R.24.across_six.P.upper
+FigS1	K	E17|exact: K mean over 6 datasets	-0.07774161057414898	results/prep/E17/analysis.json	settings.exact.by_R.24.across_six.K.mean
+FigS1	K	E17|exact: K one-sided 95% upper	0.0456834675372509	results/prep/E17/analysis.json	settings.exact.by_R.24.across_six.K.upper
+FigS1	S	rule limit 0.25	0.25	code/protocol_b.py	rule S
+FigS1	S	rule limit 0.5	0.5	code/protocol_b.py	rule S
+FigS1	P	rule limit 1.0	1.0	code/protocol_b.py	rule P
+FigS1	K	rule limit 0.01	0.01	code/protocol_b.py	rule K
+FigS1	K	rule limit 0.02	0.02	code/protocol_b.py	rule K
